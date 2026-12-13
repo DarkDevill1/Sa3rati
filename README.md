@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/icon.png" width="96" alt="سعراتي" />
+🥗
 
 # سعراتي · Sa3rati
 
@@ -21,13 +21,13 @@ Type what you ate in Egyptian Arabic — it parses, matches, and logs it. No acc
 
 <table>
   <tr>
-    <td align="center"><img src="docs/screenshots/today-light.png" width="220" alt="شاشة اليوم — فاتح" /><br /><b>اليوم (فاتح)</b></td>
-    <td align="center"><img src="docs/screenshots/today-dark.png" width="220" alt="شاشة اليوم — داكن" /><br /><b>اليوم (داكن)</b></td>
-    <td align="center"><img src="docs/screenshots/add-entry-preview.png" width="220" alt="معاينة فورية أثناء الكتابة" /><br /><b>معاينة فورية</b></td>
+    <td align="center"><img src="screenshots/today-light.png" width="220" alt="شاشة اليوم — فاتح" /><br /><b>اليوم (فاتح)</b></td>
+    <td align="center"><img src="screenshots/today-dark.png" width="220" alt="شاشة اليوم — داكن" /><br /><b>اليوم (داكن)</b></td>
+    <td align="center"><img src="screenshots/add-entry-preview.png" width="220" alt="معاينة فورية أثناء الكتابة" /><br /><b>معاينة فورية</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="docs/screenshots/weekly-report.png" width="220" alt="التقرير الأسبوعي" /><br /><b>التقرير الأسبوعي</b></td>
-    <td align="center"><img src="docs/screenshots/settings.png" width="220" alt="الإعدادات" /><br /><b>الإعدادات</b></td>
+    <td align="center"><img src="screenshots/weekly-report.png" width="220" alt="التقرير الأسبوعي" /><br /><b>التقرير الأسبوعي</b></td>
+    <td align="center"><img src="screenshots/settings.png" width="220" alt="الإعدادات" /><br /><b>الإعدادات</b></td>
     <td align="center" valign="middle">اكتب زي ما بتتكلم:<br /><br /><code>٣ اوراك فراخ مشوية فحم<br />و ٥ قطع شيش طاووق صغيره<br />و رز ٣٠٠جم</code><br /><br />⬅️ 1703 سعرة · 165.6 جم بروتين</td>
   </tr>
 </table>
