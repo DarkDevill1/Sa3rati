@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">سعراتي</string>
+    <string name="title_activity_main">سعراتي</string>
+    <string name="package_name">com.sa3rati.app</string>
+    <string name="custom_url_scheme">com.sa3rati.app</string>
+</resources>

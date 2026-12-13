@@ -1,0 +1,7940 @@
+[
+ {
+  "name_ar": "شوكولاتة مالتيزرز",
+  "category": "حلويات",
+  "kcal_100g": 503.4,
+  "protein_100g": 8.24,
+  "default_g": 43.7,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "مالتيزرز",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Maltesers cashier",
+   "Maltesers Maltesers cashier",
+   "مالتيزرز شوكولاتة",
+   "شوكولاته مالتيزرز",
+   "شوكولاتة مالتيزرز جاهز",
+   "Maltesers cashier Bonbons"
+  ]
+ },
+ {
+  "name_ar": "زبادو جهينة",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 74.1,
+  "protein_100g": 2.73,
+  "default_g": 440,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "جهينة",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Zabado",
+   "juhayna Zabado",
+   "جهينة زبادو",
+   "زبادو جهينه",
+   "زبادو جهينة جاهز",
+   "Zabado en:Drinking yogurt"
+  ]
+ },
+ {
+  "name_ar": "طحينة البوادي",
+  "category": "مكسرات وبذور",
+  "kcal_100g": 652.0,
+  "protein_100g": 18.9,
+  "default_g": 30,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "البوادي",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "TAHINA",
+   "El bawadi TAHINA",
+   "البوادي طحينة",
+   "طحينه البوادي",
+   "طحينة البوادي جاهز"
+  ]
+ },
+ {
+  "name_ar": "كورن فليكس لايون بالكراميل والشوكولاتة نستله",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 406.7,
+  "protein_100g": 8.1,
+  "default_g": 30,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "نستله",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Lion Caramel & Chocolate",
+   "Nestlé Lion Caramel & Chocolate",
+   "نستله كورن فليكس لايون بالكراميل والشوكولاتة",
+   "كورن فليكس لايون بالكراميل والشوكولاته نستله",
+   "كورن فليكس لايون بالكراميل والشوكولاتة نستله جاهز",
+   "Lion Caramel & Chocolate Cereals with caramel"
+  ]
+ },
+ {
+  "name_ar": "لبنة سوتاش",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 203.0,
+  "protein_100g": 4.4,
+  "default_g": 100,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "سوتاش",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Labne",
+   "Sütaş Labne",
+   "سوتاش لبنة",
+   "لبنه سوتاش",
+   "لبنة سوتاش جاهز",
+   "Labne en:Labneh"
+  ]
+ },
+ {
+  "name_ar": "مشروب شعير بافاريا بالتفاح",
+  "category": "مشروبات",
+  "kcal_100g": 31.0,
+  "protein_100g": 0.1,
+  "default_g": 330,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "بافاريا",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Bavaria Smalt Apple",
+   "Bavaria Smalt Bavaria Smalt Apple",
+   "بافاريا مشروب شعير بالتفاح",
+   "مشروب شعير بافاريا بالتفاح جاهز",
+   "Bavaria Smalt Apple Non-alcoholic malt drinks"
+  ]
+ },
+ {
+  "name_ar": "مشروب شعير بافاريا أصلي",
+  "category": "مشروبات",
+  "kcal_100g": 19.0,
+  "protein_100g": 0.3,
+  "default_g": 330,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "بافاريا",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Bavaria Smalt Original",
+   "Bavaria Smalt Bavaria Smalt Original",
+   "بافاريا مشروب شعير أصلي",
+   "مشروب شعير بافاريا اصلي",
+   "مشروب شعير بافاريا أصلي جاهز",
+   "Bavaria Smalt Original Non-alcoholic malt drinks"
+  ]
+ },
+ {
+  "name_ar": "نودلز كيلوجز بنكهة اللحم",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 432.0,
+  "protein_100g": 8.4,
+  "default_g": 70,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "كيلوجز",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Noodles beef flavor",
+   "Kellogg’s Noodles beef flavor",
+   "كيلوجز نودلز بنكهة اللحم",
+   "نودلز كيلوجز بنكهه اللحم",
+   "نودلز كيلوجز بنكهة اللحم جاهز",
+   "Noodles beef flavor Soups"
+  ]
+ },
+ {
+  "name_ar": "شوكولاتة بيضاء كريسب شوسور",
+  "category": "حلويات",
+  "kcal_100g": 578.0,
+  "protein_100g": 9.5,
+  "default_g": 40,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "شوسور",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Weisse Crisp",
+   "Choceur Weisse Crisp",
+   "شوسور شوكولاتة بيضاء كريسب",
+   "شوكولاته بيضاء كريسب شوسور",
+   "شوكولاتة بيضاء كريسب شوسور جاهز",
+   "Weisse Crisp White chocolates"
+  ]
+ },
+ {
+  "name_ar": "بافاريا سمالت زنجبيل وليمون أخضر",
+  "category": "مشروبات",
+  "kcal_100g": 31.0,
+  "protein_100g": 0.1,
+  "default_g": 330,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "بافاريا",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Bavaria Smalt Ginger Lime",
+   "Bavaria Bavaria Smalt Ginger Lime",
+   "بافاريا سمالت زنجبيل وليمون اخضر",
+   "بافاريا سمالت زنجبيل وليمون أخضر جاهز",
+   "Bavaria Smalt Ginger Lime Non-alcoholic malt drinks"
+  ]
+ },
+ {
+  "name_ar": "بافاريا سمالت مانجو باشن فروت",
+  "category": "مشروبات",
+  "kcal_100g": 31.0,
+  "protein_100g": 0.1,
+  "default_g": 330,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "بافاريا",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Bavaria Smalt Mango Passion Fruit",
+   "Bavaria Bavaria Smalt Mango Passion Fruit",
+   "بافاريا سمالت مانجو باشن فروت جاهز",
+   "Bavaria Smalt Mango Passion Fruit Non-alcoholic malt drinks"
+  ]
+ },
+ {
+  "name_ar": "رقائق سانتيه أكتيف",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 370.0,
+  "protein_100g": 11.0,
+  "default_g": 40,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "سانتيه",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Santé active flakes",
+   "رقائق سانتيه اكتيف",
+   "رقائق سانتيه أكتيف جاهز",
+   "Santé active flakes Breakfast cereals"
+  ]
+ },
+ {
+  "name_ar": "بسكويت شوفان ماكفيتيز جولدن",
+  "category": "حلويات",
+  "kcal_100g": 471.0,
+  "protein_100g": 7.3,
+  "default_g": 40,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ماكفيتيز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Golden Oat",
+   "McVitie's Golden Oat",
+   "ماكفيتيز بسكويت شوفان جولدن",
+   "بسكويت شوفان ماكفيتيز جولدن جاهز",
+   "Golden Oat Oatmeal biscuits"
+  ]
+ },
+ {
+  "name_ar": "شطة بودرة إيسترن",
+  "category": "أخرى",
+  "kcal_100g": 55.0,
+  "protein_100g": 2.32,
+  "default_g": 10,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "إيسترن",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Chilli powder",
+   "Eastern Chilli powder",
+   "إيسترن شطة بودرة",
+   "شطه بودره ايسترن",
+   "شطة بودرة إيسترن جاهز",
+   "Chilli powder en:Chilli powder"
+  ]
+ },
+ {
+  "name_ar": "أكل أطفال سيريلاك",
+  "category": "منتجات معبأة",
+  "kcal_100g": 425.0,
+  "protein_100g": 13.0,
+  "default_g": 50,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "سيريلاك",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Cerelac",
+   "اكل اطفال سيريلاك",
+   "أكل أطفال سيريلاك جاهز"
+  ]
+ },
+ {
+  "name_ar": "زيت زيتون بكر ممتاز إيليا",
+  "category": "زيوت ودهون",
+  "kcal_100g": 823.0,
+  "protein_100g": 0.0,
+  "default_g": 14,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "إيليا",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Iliaaa extra virgin olive oil",
+   "Iliaa Iliaaa extra virgin olive oil",
+   "إيليا زيت زيتون بكر ممتاز",
+   "زيت زيتون بكر ممتاز ايليا",
+   "زيت زيتون بكر ممتاز إيليا جاهز",
+   "Iliaaa extra virgin olive oil Virgin olive oils"
+  ]
+ },
+ {
+  "name_ar": "عصير أناناس طبيعي جهينة",
+  "category": "مشروبات",
+  "kcal_100g": 50.0,
+  "protein_100g": 0.1,
+  "default_g": 235,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "جهينة",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Pure 100% Natural Juice",
+   "Juhayna Pure 100% Natural Juice",
+   "جهينة عصير أناناس طبيعي",
+   "عصير اناناس طبيعي جهينه",
+   "عصير أناناس طبيعي جهينة جاهز",
+   "Pure 100% Natural Juice Pineapple juices"
+  ]
+ },
+ {
+  "name_ar": "بافاريا سمالت فراولة",
+  "category": "مشروبات",
+  "kcal_100g": 31.0,
+  "protein_100g": 0.1,
+  "default_g": 250,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "بافاريا",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Bavaria Smalt Strawberry",
+   "Bavaria Bavaria Smalt Strawberry",
+   "بافاريا سمالت فراوله",
+   "بافاريا سمالت فراولة جاهز",
+   "Bavaria Smalt Strawberry Non-alcoholic malt drinks"
+  ]
+ },
+ {
+  "name_ar": "شوفان بروتين نباتي كاي بالتوت والكريمة",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 372.0,
+  "protein_100g": 30.0,
+  "default_g": 100,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "كاي",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "KAYY vegan protein mixed berries and cream",
+   "KAYY KAYY vegan protein mixed berries and cream",
+   "كاي شوفان بروتين نباتي بالتوت والكريمة",
+   "شوفان بروتين نباتي كاي بالتوت والكريمه",
+   "شوفان بروتين نباتي كاي بالتوت والكريمة جاهز",
+   "KAYY vegan protein mixed berries and cream en:instant-oatmeal"
+  ]
+ },
+ {
+  "name_ar": "زبدة فول سوداني فيت نتس",
+  "category": "مكسرات وبذور",
+  "kcal_100g": 622.0,
+  "protein_100g": 21.9,
+  "default_g": 32,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "فيت نتس",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Peanut butter",
+   "Fitnuts Peanut butter",
+   "فيت نتس زبدة فول سوداني",
+   "زبده فول سوداني فيت نتس",
+   "زبدة فول سوداني فيت نتس جاهز",
+   "Peanut butter Peanut butters"
+  ]
+ },
+ {
+  "name_ar": "بار لوز وكاجو وجوز هند سكرانش",
+  "category": "حلويات",
+  "kcal_100g": 582.0,
+  "protein_100g": 17.5,
+  "default_g": 40,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "سكرانش",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Almond, Cashew, And Coconut",
+   "Scrunch Almond, Cashew, And Coconut",
+   "سكرانش بار لوز وكاجو وجوز هند",
+   "بار لوز وكاجو وجوز هند سكرانش جاهز"
+  ]
+ },
+ {
+  "name_ar": "جبنة موتزاريلا تشيزا",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 294.0,
+  "protein_100g": 21.4,
+  "default_g": 30,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "تشيزا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Mozerella",
+   "Cheesa Mozerella",
+   "تشيزا جبنة موتزاريلا",
+   "جبنه موتزاريلا تشيزا",
+   "جبنة موتزاريلا تشيزا جاهز"
+  ]
+ },
+ {
+  "name_ar": "شيبسي ليز",
+  "category": "منتجات معبأة",
+  "kcal_100g": 495.0,
+  "protein_100g": 8.1,
+  "default_g": 80,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "ليز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Lay's",
+   "Lay's Lay's",
+   "ليز شيبسي",
+   "شيبسي ليز جاهز",
+   "Lay's Potato crisps"
+  ]
+ },
+ {
+  "name_ar": "زبدة فول سوداني كريمي لينو",
+  "category": "مكسرات وبذور",
+  "kcal_100g": 594.0,
+  "protein_100g": 22.0,
+  "default_g": 32,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "لينو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "peanut butter creamy",
+   "Lino peanut butter creamy",
+   "لينو زبدة فول سوداني كريمي",
+   "زبده فول سوداني كريمي لينو",
+   "زبدة فول سوداني كريمي لينو جاهز",
+   "peanut butter creamy Peanut butters"
+  ]
+ },
+ {
+  "name_ar": "شيبسي لايون كباب",
+  "category": "منتجات معبأة",
+  "kcal_100g": 554.0,
+  "protein_100g": 5.2,
+  "default_g": 50,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "لايون",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "شيبس كباب Lion 44gm",
+   "شيبسي لايون كباب جاهز",
+   "شيبسي لايون كباب معبأ",
+   "منتج شيبسي لايون كباب"
+  ]
+ },
+ {
+  "name_ar": "مارشميلو هاريبو تشامالوز",
+  "category": "حلويات",
+  "kcal_100g": 337.0,
+  "protein_100g": 5.8,
+  "default_g": 40,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "هاريبو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Haribo Chamallows Party",
+   "Haribo Haribo Chamallows Party",
+   "هاريبو مارشميلو تشامالوز",
+   "مارشميلو هاريبو تشامالوز جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين أبو عوف بالقهوة والشوكولاتة",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 371.4,
+  "protein_100g": 28.57,
+  "default_g": 70,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "أبو عوف",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Protein bar",
+   "Abu Auf - Coffe & chocolate Protein bar",
+   "أبو عوف بار بروتين بالقهوة والشوكولاتة",
+   "بار بروتين ابو عوف بالقهوه والشوكولاته",
+   "بار بروتين أبو عوف بالقهوة والشوكولاتة جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين واي أيزوليت زيرو",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 310.0,
+  "protein_100g": 34.3,
+  "default_g": 70,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "زيرو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Iso whey protien bar",
+   "Zero Iso whey protien bar",
+   "زيرو بار بروتين واي أيزوليت",
+   "بار بروتين واي ايزوليت زيرو",
+   "بار بروتين واي أيزوليت زيرو جاهز"
+  ]
+ },
+ {
+  "name_ar": "شوكولاتة دارك بالنعناع باتلرز",
+  "category": "حلويات",
+  "kcal_100g": 546.0,
+  "protein_100g": 8.8,
+  "default_g": 40,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "باتلرز",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Mint crunch dark chocolate",
+   "Butlers Mint crunch dark chocolate",
+   "باتلرز شوكولاتة دارك بالنعناع",
+   "شوكولاته دارك بالنعناع باتلرز",
+   "شوكولاتة دارك بالنعناع باتلرز جاهز"
+  ]
+ },
+ {
+  "name_ar": "شيبسي رنيم",
+  "category": "منتجات معبأة",
+  "kcal_100g": 493.0,
+  "protein_100g": 8.5,
+  "default_g": 40,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "رنيم",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Chips",
+   "Ranim Chips",
+   "رنيم شيبسي",
+   "شيبسي رنيم جاهز"
+  ]
+ },
+ {
+  "name_ar": "كون آيس كريم فانيليا وندرفيل",
+  "category": "حلويات",
+  "kcal_100g": 213.9,
+  "protein_100g": 2.25,
+  "default_g": 105,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "وندرفيل",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Wonderville vanilla icecream cone",
+   "Wonderville Wonderville vanilla icecream cone",
+   "وندرفيل كون آيس كريم فانيليا",
+   "كون آيس كريم فانيليا وندرفيل جاهز"
+  ]
+ },
+ {
+  "name_ar": "لبن تريتس بالموز بيتي",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 65.0,
+  "protein_100g": 2.2,
+  "default_g": 200,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "بيتي",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Treats Banana Flavored Milk",
+   "Beyti Treats Banana Flavored Milk",
+   "بيتي لبن تريتس بالموز",
+   "لبن تريتس بالموز بيتي جاهز"
+  ]
+ },
+ {
+  "name_ar": "مشروب طاقة ريد بول جوز هند وتوت",
+  "category": "مشروبات",
+  "kcal_100g": 45.0,
+  "protein_100g": 0.0,
+  "default_g": 250,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "ريد بول",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "RedBull coconut and berry",
+   "RedBull RedBull coconut and berry",
+   "ريد بول مشروب طاقة جوز هند وتوت",
+   "مشروب طاقه ريد بول جوز هند وتوت",
+   "مشروب طاقة ريد بول جوز هند وتوت جاهز",
+   "RedBull coconut and berry Energy drinks"
+  ]
+ },
+ {
+  "name_ar": "بسكويت بيسكريم ديو ماكفيتيز",
+  "category": "حلويات",
+  "kcal_100g": 520.0,
+  "protein_100g": 5.0,
+  "default_g": 20,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ماكفيتيز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "biskrem duo",
+   "McVitie's biskrem duo",
+   "ماكفيتيز بسكويت بيسكريم ديو",
+   "بسكويت بيسكريم ديو ماكفيتيز جاهز",
+   "biskrem duo Biscuits"
+  ]
+ },
+ {
+  "name_ar": "كشري تيك تيك",
+  "category": "أطباق مصرية رئيسية",
+  "kcal_100g": 376.0,
+  "protein_100g": 10.8,
+  "default_g": 155,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "تيك تيك",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Tik tik koshary",
+   "Tiktik Tik tik koshary",
+   "تيك تيك كشري",
+   "كشري تيك تيك جاهز"
+  ]
+ },
+ {
+  "name_ar": "شيبسي دوريتوس",
+  "category": "منتجات معبأة",
+  "kcal_100g": 492.0,
+  "protein_100g": 6.6,
+  "default_g": 40,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "دوريتوس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Doritos",
+   "Doritos Doritos",
+   "دوريتوس شيبسي",
+   "شيبسي دوريتوس جاهز"
+  ]
+ },
+ {
+  "name_ar": "آيس كريم كيت كات نستله",
+  "category": "حلويات",
+  "kcal_100g": 221.8,
+  "protein_100g": 2.45,
+  "default_g": 110,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "نستله",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Kitkat icecream",
+   "Nestlé Kitkat icecream",
+   "نستله آيس كريم كيت كات",
+   "آيس كريم كيت كات نستله جاهز"
+  ]
+ },
+ {
+  "name_ar": "شيبسي لايون كاتشب",
+  "category": "منتجات معبأة",
+  "kcal_100g": 555.0,
+  "protein_100g": 6.7,
+  "default_g": 40,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "لايون",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Chips Ketchup",
+   "Lion Chips Ketchup",
+   "لايون شيبسي كاتشب",
+   "شيبسي لايون كاتشب جاهز",
+   "Chips Ketchup Ketchup crisps"
+  ]
+ },
+ {
+  "name_ar": "مشروب شعير بيريل",
+  "category": "مشروبات",
+  "kcal_100g": 19.8,
+  "protein_100g": 0.7,
+  "default_g": 330,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "بيريل",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "BIRELL",
+   "Birell BIRELL",
+   "بيريل مشروب شعير",
+   "مشروب شعير بيريل جاهز",
+   "BIRELL Beers"
+  ]
+ },
+ {
+  "name_ar": "جبنة بريزيدن كريمي",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 268.0,
+  "protein_100g": 6.0,
+  "default_g": 30,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "بريزيدن",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "President cheese creamy and milky taste",
+   "President President cheese creamy and milky taste",
+   "بريزيدن جبنة كريمي",
+   "جبنه بريزيدن كريمي",
+   "جبنة بريزيدن كريمي جاهز",
+   "President cheese creamy and milky taste Cheeses"
+  ]
+ },
+ {
+  "name_ar": "قهوة فرنساوي لايت العميد",
+  "category": "مشروبات",
+  "kcal_100g": 401.7,
+  "protein_100g": 1.95,
+  "default_g": 10,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "العميد",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "French Coffee Light",
+   "Alameed Coffee Roasters & Mills French Coffee Light",
+   "العميد قهوة فرنساوي لايت",
+   "قهوه فرنساوي لايت العميد",
+   "قهوة فرنساوي لايت العميد جاهز",
+   "French Coffee Light Ground coffees"
+  ]
+ },
+ {
+  "name_ar": "نودلز إندومي فراخ بلدي",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 447.0,
+  "protein_100g": 10.0,
+  "default_g": 50,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "إندومي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "indomie instant noodles balady chicken",
+   "Indomie indomie instant noodles balady chicken",
+   "إندومي نودلز فراخ بلدي",
+   "نودلز اندومي فراخ بلدي",
+   "نودلز إندومي فراخ بلدي جاهز",
+   "indomie instant noodles balady chicken Instant noodles"
+  ]
+ },
+ {
+  "name_ar": "شيبسي فراخ كرانشي",
+  "category": "منتجات معبأة",
+  "kcal_100g": 500.0,
+  "protein_100g": 7.8,
+  "default_g": 40,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "كرانشي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Chicken chips",
+   "Crunchy Chicken chips",
+   "كرانشي شيبسي فراخ",
+   "شيبسي فراخ كرانشي جاهز",
+   "Chicken chips Crisps"
+  ]
+ },
+ {
+  "name_ar": "شيبسي ليز جورميه",
+  "category": "منتجات معبأة",
+  "kcal_100g": 510.0,
+  "protein_100g": 8.0,
+  "default_g": 50,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "ليز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Gourmet",
+   "Lay's Gourmet",
+   "ليز شيبسي جورميه",
+   "شيبسي ليز جورميه جاهز"
+  ]
+ },
+ {
+  "name_ar": "جبنة كريمي المراعي",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 333.0,
+  "protein_100g": 6.67,
+  "default_g": 30,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "المراعي",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "cream cheese",
+   "Almarai cream cheese",
+   "المراعي جبنة كريمي",
+   "جبنه كريمي المراعي",
+   "جبنة كريمي المراعي جاهز",
+   "cream cheese Cheese spreads"
+  ]
+ },
+ {
+  "name_ar": "مشروب كيوي وليمون ونعناع دومتي",
+  "category": "مشروبات",
+  "kcal_100g": 46.0,
+  "protein_100g": 0.0,
+  "default_g": 250,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "دومتي",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Boisson kiwi citron menthe",
+   "Domty Boisson kiwi citron menthe",
+   "دومتي مشروب كيوي وليمون ونعناع",
+   "مشروب كيوي وليمون ونعناع دومتي جاهز",
+   "Boisson kiwi citron menthe Juices and nectars"
+  ]
+ },
+ {
+  "name_ar": "صوص طماطم بالريحان رودولفي",
+  "category": "منتجات معبأة",
+  "kcal_100g": 70.0,
+  "protein_100g": 1.4,
+  "default_g": 15,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "رودولفي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Sugo con basilico",
+   "Rodolfi Sugo con basilico",
+   "رودولفي صوص طماطم بالريحان",
+   "صوص طماطم بالريحان رودولفي جاهز",
+   "Sugo con basilico en:Groceries"
+  ]
+ },
+ {
+  "name_ar": "زبادي خوخ دانون",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 90.0,
+  "protein_100g": 3.0,
+  "default_g": 170,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "دانون",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Tastey peach",
+   "Danone Tastey peach",
+   "دانون زبادي خوخ",
+   "زبادي خوخ دانون جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبدة فول سوداني كرانشي هيرو",
+  "category": "مكسرات وبذور",
+  "kcal_100g": 593.8,
+  "protein_100g": 21.88,
+  "default_g": 32,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "هيرو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Peanut Butter Crunchy",
+   "Hero Peanut Butter Crunchy",
+   "هيرو زبدة فول سوداني كرانشي",
+   "زبده فول سوداني كرانشي هيرو",
+   "زبدة فول سوداني كرانشي هيرو جاهز",
+   "Peanut Butter Crunchy Peanut butters"
+  ]
+ },
+ {
+  "name_ar": "مشروب غازي بيبسي",
+  "category": "مشروبات",
+  "kcal_100g": 41.0,
+  "protein_100g": 0.0,
+  "default_g": 250,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "بيبسي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Pepsi",
+   "مشروب غازي بيبسي جاهز",
+   "مشروب غازي بيبسي معبأ",
+   "منتج مشروب غازي بيبسي"
+  ]
+ },
+ {
+  "name_ar": "زبدة فول سوداني هابي بيو",
+  "category": "مكسرات وبذور",
+  "kcal_100g": 610.0,
+  "protein_100g": 25.9,
+  "default_g": 20,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "هابي بيو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Purée de cacahouète",
+   "Happy bio Purée de cacahouète",
+   "هابي بيو زبدة فول سوداني",
+   "زبده فول سوداني هابي بيو",
+   "زبدة فول سوداني هابي بيو جاهز"
+  ]
+ },
+ {
+  "name_ar": "عصير كوكتيل طبيعي جهينة",
+  "category": "مشروبات",
+  "kcal_100g": 52.0,
+  "protein_100g": 0.5,
+  "default_g": 250,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "جهينة",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Pure",
+   "Juhayna Pure",
+   "جهينة عصير كوكتيل طبيعي",
+   "عصير كوكتيل طبيعي جهينه",
+   "عصير كوكتيل طبيعي جهينة جاهز",
+   "Pure en:Cocktail juice"
+  ]
+ },
+ {
+  "name_ar": "كورن فليكس بالزبيب نوتري فيت",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 322.0,
+  "protein_100g": 10.17,
+  "default_g": 59,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "نوتري فيت",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Raisin cereal,nutri fit",
+   "Nutrifit Raisin cereal,nutri fit",
+   "نوتري فيت كورن فليكس بالزبيب",
+   "كورن فليكس بالزبيب نوتري فيت جاهز"
+  ]
+ },
+ {
+  "name_ar": "مشروب غازي ميرندا",
+  "category": "مشروبات",
+  "kcal_100g": 46.0,
+  "protein_100g": 0.0,
+  "default_g": 320,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "ميرندا",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Mirinda",
+   "Mirinda Mirinda",
+   "ميرندا مشروب غازي",
+   "مشروب غازي ميرندا جاهز",
+   "Mirinda Carbonated soft drinks without fruit juice with sugar"
+  ]
+ },
+ {
+  "name_ar": "لبن ميكس كراميل جهينة",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 72.0,
+  "protein_100g": 3.0,
+  "default_g": 200,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "جهينة",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "juhayna Mix caramel milk",
+   "Juhayna juhayna Mix caramel milk",
+   "جهينة لبن ميكس كراميل",
+   "لبن ميكس كراميل جهينه",
+   "لبن ميكس كراميل جهينة جاهز"
+  ]
+ },
+ {
+  "name_ar": "شوكولاتة ديلايتس تيفاني",
+  "category": "حلويات",
+  "kcal_100g": 462.0,
+  "protein_100g": 6.9,
+  "default_g": 40,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "تيفاني",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "DELIGHTS",
+   "Tiffany DELIGHTS",
+   "تيفاني شوكولاتة ديلايتس",
+   "شوكولاته ديلايتس تيفاني",
+   "شوكولاتة ديلايتس تيفاني جاهز",
+   "DELIGHTS Confectioneries"
+  ]
+ },
+ {
+  "name_ar": "لبن تريتس بالشوكولاتة المراعي",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 73.0,
+  "protein_100g": 2.6,
+  "default_g": 200,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "المراعي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Treats Chocolate Milk",
+   "Almarai Treats Chocolate Milk",
+   "المراعي لبن تريتس بالشوكولاتة",
+   "لبن تريتس بالشوكولاته المراعي",
+   "لبن تريتس بالشوكولاتة المراعي جاهز",
+   "Treats Chocolate Milk Milk chocolates"
+  ]
+ },
+ {
+  "name_ar": "مشروب صن توب تفاح",
+  "category": "مشروبات",
+  "kcal_100g": 65.0,
+  "protein_100g": 0.0,
+  "default_g": 250,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "صن توب",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Suntop apple",
+   "مشروب صن توب تفاح جاهز",
+   "مشروب صن توب تفاح معبأ",
+   "منتج مشروب صن توب تفاح"
+  ]
+ },
+ {
+  "name_ar": "فول مقشر بالشطة حدائق كاليفورنيا",
+  "category": "بقوليات",
+  "kcal_100g": 107.7,
+  "protein_100g": 7.0,
+  "default_g": 130,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "حدائق كاليفورنيا",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Fava Beans Peeled With Chili",
+   "California Garden Fava Beans Peeled With Chili",
+   "حدائق كاليفورنيا فول مقشر بالشطة",
+   "فول مقشر بالشطه حدائق كاليفورنيا",
+   "فول مقشر بالشطة حدائق كاليفورنيا جاهز",
+   "Fava Beans Peeled With Chili Canned common beans"
+  ]
+ },
+ {
+  "name_ar": "بسكويت دايجستيف ميني شوكولاتة دارك ماكفيتيز",
+  "category": "حلويات",
+  "kcal_100g": 495.0,
+  "protein_100g": 6.0,
+  "default_g": 40,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ماكفيتيز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Digestive Minis Dark Chocolate",
+   "McVitie's Digestive Minis Dark Chocolate",
+   "ماكفيتيز بسكويت دايجستيف ميني شوكولاتة دارك",
+   "بسكويت دايجستيف ميني شوكولاته دارك ماكفيتيز",
+   "بسكويت دايجستيف ميني شوكولاتة دارك ماكفيتيز جاهز"
+  ]
+ },
+ {
+  "name_ar": "سميد جرينز",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 362.0,
+  "protein_100g": 9.4,
+  "default_g": 50,
+  "serving_label": null,
+  "state": "raw",
+  "brand": "جرينز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Semolina",
+   "Green's Semolina",
+   "جرينز سميد"
+  ]
+ },
+ {
+  "name_ar": "ستريبس فراخ حلواني",
+  "category": "دواجن",
+  "kcal_100g": 223.0,
+  "protein_100g": 15.0,
+  "default_g": 100,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "حلواني",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "ستريبس الدجاج",
+   "Halwani Broa ستريبس الدجاج",
+   "حلواني ستريبس فراخ",
+   "ستريبس فراخ حلواني جاهز",
+   "ستريبس الدجاج Chickens"
+  ]
+ },
+ {
+  "name_ar": "فيليه فراخ حار شهد",
+  "category": "دواجن",
+  "kcal_100g": 180.0,
+  "protein_100g": 15.0,
+  "default_g": 150,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "شهد",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "شهد فيليه الدجاج الحار",
+   "Shahd شهد فيليه الدجاج الحار",
+   "شهد فيليه فراخ حار",
+   "فيليه فراخ حار شهد جاهز"
+  ]
+ },
+ {
+  "name_ar": "لحم مفروم نباتي لاس فيجان",
+  "category": "منتجات معبأة",
+  "kcal_100g": 174.0,
+  "protein_100g": 12.8,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "لاس فيجان",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "لاس فيجان لحم مفروم",
+   "Las Vegan لاس فيجان لحم مفروم",
+   "لاس فيجان لحم مفروم نباتي",
+   "لحم مفروم نباتي لاس فيجان جاهز"
+  ]
+ },
+ {
+  "name_ar": "برجر نباتي لاس فيجان",
+  "category": "منتجات معبأة",
+  "kcal_100g": 184.0,
+  "protein_100g": 12.4,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "لاس فيجان",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "لاس فيجان برجر ٤٠٠ جرام",
+   "LAS VEGAB لاس فيجان برجر ٤٠٠ جرام",
+   "لاس فيجان برجر نباتي",
+   "برجر نباتي لاس فيجان جاهز"
+  ]
+ },
+ {
+  "name_ar": "مشروب زبادي مركز كوكيز آند كريم هاي برو",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 71.9,
+  "protein_100g": 7.69,
+  "default_g": 260,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "هاي برو",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Cookies And Cream, Concentrated Yogurt, Drink",
+   "Dan GoPro Hipro Cookies And Cream, Concentrated Yogurt, Drink",
+   "هاي برو مشروب زبادي مركز كوكيز آند كريم",
+   "مشروب زبادي مركز كوكيز آند كريم هاي برو جاهز",
+   "Cookies And Cream, Concentrated Yogurt, Drink Yogurts"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين بوست ذا جود هابيتس",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 358.3,
+  "protein_100g": 30.0,
+  "default_g": 60,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ذا جود هابيتس",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Boost Protein Bar",
+   "The Good Habits Boost Protein Bar",
+   "ذا جود هابيتس بار بروتين بوست",
+   "بار بروتين بوست ذا جود هابيتس جاهز"
+  ]
+ },
+ {
+  "name_ar": "عسل أسود الرشيدي الميزان",
+  "category": "حلويات",
+  "kcal_100g": 300.0,
+  "protein_100g": 0.0,
+  "default_g": 20,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "الرشيدي الميزان",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Molasses",
+   "El Rashid El Mizan Molasses",
+   "الرشيدي الميزان عسل أسود",
+   "عسل اسود الرشيدي الميزان",
+   "عسل أسود الرشيدي الميزان جاهز",
+   "Molasses Molasses"
+  ]
+ },
+ {
+  "name_ar": "مشروب غازي ماونتن ديو",
+  "category": "مشروبات",
+  "kcal_100g": 48.0,
+  "protein_100g": 0.0,
+  "default_g": 250,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "ماونتن ديو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Mountain Dew",
+   "مشروب غازي ماونتن ديو جاهز",
+   "Mountain Dew Sodas"
+  ]
+ },
+ {
+  "name_ar": "هوهوز جونيور",
+  "category": "حلويات",
+  "kcal_100g": 400.0,
+  "protein_100g": 4.2,
+  "default_g": 40,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "هوهوز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Junior HoHos",
+   "HOHOs Junior HoHos",
+   "هوهوز جونيور جاهز"
+  ]
+ },
+ {
+  "name_ar": "شوكولاتة جالاكسي فلوت بالفانيليا",
+  "category": "حلويات",
+  "kcal_100g": 515.6,
+  "protein_100g": 7.11,
+  "default_g": 22.5,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "جالاكسي",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "جالاكسي فلوت 2 صباع بالفانيليا",
+   "Galaxy جالاكسي فلوت 2 صباع بالفانيليا",
+   "جالاكسي شوكولاتة فلوت بالفانيليا",
+   "شوكولاته جالاكسي فلوت بالفانيليا",
+   "شوكولاتة جالاكسي فلوت بالفانيليا جاهز",
+   "جالاكسي فلوت 2 صباع بالفانيليا Candy chocolate bars"
+  ]
+ },
+ {
+  "name_ar": "شوكولاتة ديري ميلك أوريو كادبوري",
+  "category": "حلويات",
+  "kcal_100g": 557.1,
+  "protein_100g": 6.0,
+  "default_g": 35,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "كادبوري",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Dairy mulk oreo",
+   "Cadbury Dairy mulk oreo",
+   "كادبوري شوكولاتة ديري ميلك أوريو",
+   "شوكولاته ديري ميلك اوريو كادبوري",
+   "شوكولاتة ديري ميلك أوريو كادبوري جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين فراولة أون",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 343.0,
+  "protein_100g": 28.6,
+  "default_g": 70,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "أون",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Own strawberry",
+   "Own Own strawberry",
+   "أون بار بروتين فراولة",
+   "بار بروتين فراوله اون",
+   "بار بروتين فراولة أون جاهز"
+  ]
+ },
+ {
+  "name_ar": "شوكولاتة دارك سكرانش",
+  "category": "حلويات",
+  "kcal_100g": 549.0,
+  "protein_100g": 8.57,
+  "default_g": 35,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "سكرانش",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Scrunch dark chocolate",
+   "Belgian Chocolate Scrunch dark chocolate",
+   "شوكولاته دارك سكرانش",
+   "شوكولاتة دارك سكرانش جاهز"
+  ]
+ },
+ {
+  "name_ar": "ستروب وافل شوكولاتة كلاس إيه",
+  "category": "حلويات",
+  "kcal_100g": 433.0,
+  "protein_100g": 14.0,
+  "default_g": 30,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "كلاس إيه",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Stroop wafel chocolate",
+   "Class A Stroop wafel chocolate",
+   "كلاس إيه ستروب وافل شوكولاتة",
+   "ستروب وافل شوكولاته كلاس ايه",
+   "ستروب وافل شوكولاتة كلاس إيه جاهز",
+   "Stroop wafel chocolate Confectioneries"
+  ]
+ },
+ {
+  "name_ar": "مشروب فواكه مشكلة صن توب",
+  "category": "مشروبات",
+  "kcal_100g": 55.0,
+  "protein_100g": 0.0,
+  "default_g": 250,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "صن توب",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "mixed fruit drink",
+   "Sun Top mixed fruit drink",
+   "صن توب مشروب فواكه مشكلة",
+   "مشروب فواكه مشكله صن توب",
+   "مشروب فواكه مشكلة صن توب جاهز"
+  ]
+ },
+ {
+  "name_ar": "مشروب غازي في سفن",
+  "category": "مشروبات",
+  "kcal_100g": 45.0,
+  "protein_100g": 0.0,
+  "default_g": 300,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "في سفن",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "V7",
+   "V7 V7",
+   "في سفن مشروب غازي",
+   "مشروب غازي في سفن جاهز"
+  ]
+ },
+ {
+  "name_ar": "عيش عربي ريتش بيك",
+  "category": "خبز ومخبوزات",
+  "kcal_100g": 273.0,
+  "protein_100g": 9.0,
+  "default_g": 60,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ريتش بيك",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Arabic bread",
+   "Rich bake Arabic bread",
+   "ريتش بيك عيش عربي",
+   "عيش عربي ريتش بيك جاهز"
+  ]
+ },
+ {
+  "name_ar": "بافس بروتين هريسة وليمون هالو",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 400.0,
+  "protein_100g": 20.0,
+  "default_g": 40,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "هالو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Harrisa And Lime Protein Puffs",
+   "Halo Harrisa And Lime Protein Puffs",
+   "هالو بافس بروتين هريسة وليمون",
+   "بافس بروتين هريسه وليمون هالو",
+   "بافس بروتين هريسة وليمون هالو جاهز"
+  ]
+ },
+ {
+  "name_ar": "لبن بالشوكولاتة بيتي",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 75.0,
+  "protein_100g": 2.6,
+  "default_g": 200,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "بيتي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Chocolate Milk",
+   "Beyti Chocolate Milk",
+   "بيتي لبن بالشوكولاتة",
+   "لبن بالشوكولاته بيتي",
+   "لبن بالشوكولاتة بيتي جاهز",
+   "Chocolate Milk Chocolate milks"
+  ]
+ },
+ {
+  "name_ar": "زبدة فول سوداني بروتين إضافي فيت نتس",
+  "category": "مكسرات وبذور",
+  "kcal_100g": 671.9,
+  "protein_100g": 43.75,
+  "default_g": 32,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "فيت نتس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Extra Protein Peanut Butter",
+   "Fitnuts Extra Protein Peanut Butter",
+   "فيت نتس زبدة فول سوداني بروتين إضافي",
+   "زبده فول سوداني بروتين اضافي فيت نتس",
+   "زبدة فول سوداني بروتين إضافي فيت نتس جاهز",
+   "Extra Protein Peanut Butter Peanut butters"
+  ]
+ },
+ {
+  "name_ar": "شوكولاتة لايون بالفول السوداني نستله",
+  "category": "حلويات",
+  "kcal_100g": 507.0,
+  "protein_100g": 8.7,
+  "default_g": 41,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "نستله",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Lion Peanut",
+   "Nestlé Lion Peanut",
+   "نستله شوكولاتة لايون بالفول السوداني",
+   "شوكولاته لايون بالفول السوداني نستله",
+   "شوكولاتة لايون بالفول السوداني نستله جاهز",
+   "Lion Peanut en:coated-chocolate-bar-without-biscuit"
+  ]
+ },
+ {
+  "name_ar": "تانج برتقال",
+  "category": "مشروبات",
+  "kcal_100g": 351.0,
+  "protein_100g": 1.4,
+  "default_g": 25,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "تانج",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Tang orange",
+   "Tang Tang orange",
+   "تانج برتقال جاهز"
+  ]
+ },
+ {
+  "name_ar": "كاتشب دورا",
+  "category": "منتجات معبأة",
+  "kcal_100g": 124.0,
+  "protein_100g": 2.1,
+  "default_g": 15,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "دورا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Duura ketchup",
+   "كاتشب دورا جاهز",
+   "Duura ketchup Ketchup"
+  ]
+ },
+ {
+  "name_ar": "رز أبيض مصري",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 346.0,
+  "protein_100g": 6.8,
+  "default_g": 50,
+  "serving_label": null,
+  "state": "raw",
+  "brand": "إيجيبشن رايس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "White rice",
+   "Egyptian Rice White rice",
+   "رز ابيض مصري",
+   "White rice Rices"
+  ]
+ },
+ {
+  "name_ar": "زبادي يوناني جهينة 2% دسم",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 67.2,
+  "protein_100g": 8.33,
+  "default_g": 180,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "جهينة",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Greek Yogurt 2% Fat",
+   "Juhayna Greek Yogurt 2% Fat",
+   "جهينة زبادي يوناني 2% دسم",
+   "زبادي يوناني جهينه 2% دسم",
+   "زبادي يوناني جهينة 2% دسم جاهز",
+   "Greek Yogurt 2% Fat Yogurts"
+  ]
+ },
+ {
+  "name_ar": "نودلز سوبا",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 364.0,
+  "protein_100g": 12.4,
+  "default_g": 80,
+  "serving_label": null,
+  "state": "ready",
+  "brand": null,
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Soba noodles",
+   "نودلز سوبا جاهز",
+   "Soba noodles en:soba"
+  ]
+ },
+ {
+  "name_ar": "مشروب غازي بالفيتامينات في سفن",
+  "category": "مشروبات",
+  "kcal_100g": 45.0,
+  "protein_100g": 0.0,
+  "default_g": 250,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "في سفن",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Vitamin sparkling drink",
+   "V7 Vitamin sparkling drink",
+   "في سفن مشروب غازي بالفيتامينات",
+   "مشروب غازي بالفيتامينات في سفن جاهز",
+   "Vitamin sparkling drink st:vitamin drink"
+  ]
+ },
+ {
+  "name_ar": "جرانولا مكسرات أبو عوف",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 429.0,
+  "protein_100g": 10.7,
+  "default_g": 28,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "أبو عوف",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Granola nuts",
+   "Abu Auf Granola nuts",
+   "أبو عوف جرانولا مكسرات",
+   "جرانولا مكسرات ابو عوف",
+   "جرانولا مكسرات أبو عوف جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبادي يوناني جهينة 0.2% دسم",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 50.0,
+  "protein_100g": 8.33,
+  "default_g": 180,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "جهينة",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Greek Yogurt 0.2% Fat",
+   "Juhayna Greek Yogurt 0.2% Fat",
+   "جهينة زبادي يوناني 0.2% دسم",
+   "زبادي يوناني جهينه 0.2% دسم",
+   "زبادي يوناني جهينة 0.2% دسم جاهز",
+   "Greek Yogurt 0.2% Fat Greek-style yogurts"
+  ]
+ },
+ {
+  "name_ar": "مربى فراولة جورميه كيتشن",
+  "category": "حلويات",
+  "kcal_100g": 260.0,
+  "protein_100g": 0.0,
+  "default_g": 30,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "جورميه كيتشن",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Strawberry Extra Jam",
+   "Gourmet kitchen Strawberry Extra Jam",
+   "جورميه كيتشن مربى فراولة",
+   "مربى فراوله جورميه كيتشن",
+   "مربى فراولة جورميه كيتشن جاهز",
+   "Strawberry Extra Jam Strawberry jams"
+  ]
+ },
+ {
+  "name_ar": "زيت زيتون مونيني",
+  "category": "زيوت ودهون",
+  "kcal_100g": 824.0,
+  "protein_100g": 0.0,
+  "default_g": 14,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "مونيني",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Monini oil",
+   "Monini Monini oil",
+   "مونيني زيت زيتون",
+   "زيت زيتون مونيني جاهز"
+  ]
+ },
+ {
+  "name_ar": "جبنة رومي طبيعي الزهر",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 423.0,
+  "protein_100g": 26.0,
+  "default_g": 30,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "الزهر",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Natural Romy Cheese",
+   "El Zahar Natural Romy Cheese",
+   "الزهر جبنة رومي طبيعي",
+   "جبنه رومي طبيعي الزهر",
+   "جبنة رومي طبيعي الزهر جاهز",
+   "Natural Romy Cheese Cow cheeses"
+  ]
+ },
+ {
+  "name_ar": "حلاوة طحينية البوادي",
+  "category": "حلويات",
+  "kcal_100g": 530.0,
+  "protein_100g": 10.3,
+  "default_g": 50,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "البوادي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Halawa",
+   "El Bawadi Halawa",
+   "البوادي حلاوة طحينية",
+   "حلاوه طحينيه البوادي",
+   "حلاوة طحينية البوادي جاهز"
+  ]
+ },
+ {
+  "name_ar": "رايب جهينة شاي أخضر بالليمون",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 72.3,
+  "protein_100g": 2.73,
+  "default_g": 440,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "جهينة",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Rayeb Green Tea Lemon S",
+   "Juhayna Rayeb Green Tea Lemon S",
+   "جهينة رايب شاي أخضر بالليمون",
+   "رايب جهينه شاي اخضر بالليمون",
+   "رايب جهينة شاي أخضر بالليمون جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين أورجانيك نيشن",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 398.6,
+  "protein_100g": 37.14,
+  "default_g": 70,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "أورجانيك نيشن",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Organic nation",
+   "Organic Nation Organic nation",
+   "أورجانيك نيشن بار بروتين",
+   "بار بروتين اورجانيك نيشن",
+   "بار بروتين أورجانيك نيشن جاهز"
+  ]
+ },
+ {
+  "name_ar": "تونة دولفين",
+  "category": "أسماك ومأكولات بحرية",
+  "kcal_100g": 170.0,
+  "protein_100g": 26.0,
+  "default_g": 100,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "دولفين",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Tuna",
+   "Dolohin Tuna",
+   "دولفين تونة",
+   "تونه دولفين",
+   "تونة دولفين جاهز"
+  ]
+ },
+ {
+  "name_ar": "بسكويت شاي أولكر",
+  "category": "حلويات",
+  "kcal_100g": 452.0,
+  "protein_100g": 6.8,
+  "default_g": 60,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "أولكر",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Ulker teabiscuit",
+   "بسكويت شاي اولكر",
+   "بسكويت شاي أولكر جاهز"
+  ]
+ },
+ {
+  "name_ar": "رز أبيض ابن الأصول",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 346.0,
+  "protein_100g": 6.8,
+  "default_g": 50,
+  "serving_label": null,
+  "state": "raw",
+  "brand": "ابن الاصول",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "ارز ابيض رتبة ثانية",
+   "ابن الاصول ارز ابيض رتبة ثانية",
+   "ابن الاصول رز أبيض ابن الأصول",
+   "رز ابيض ابن الاصول"
+  ]
+ },
+ {
+  "name_ar": "رز بني مطبوخ امتنان",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 112.0,
+  "protein_100g": 2.31,
+  "default_g": 150,
+  "serving_label": null,
+  "state": "cooked",
+  "brand": "امتنان",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Brown Rice",
+   "Imtenan Brown Rice",
+   "امتنان رز بني مطبوخ"
+  ]
+ },
+ {
+  "name_ar": "مشروب زبادي فراولة يو جو المراعي",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 88.0,
+  "protein_100g": 2.7,
+  "default_g": 425,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "المراعي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Yo Go Strawberry Yogurt Drink",
+   "Almarai Yo Go Strawberry Yogurt Drink",
+   "المراعي مشروب زبادي فراولة يو جو",
+   "مشروب زبادي فراوله يو جو المراعي",
+   "مشروب زبادي فراولة يو جو المراعي جاهز"
+  ]
+ },
+ {
+  "name_ar": "شيبسي تايجر إكسلنس سويت تشيلي تايلاندي",
+  "category": "منتجات معبأة",
+  "kcal_100g": 530.0,
+  "protein_100g": 7.0,
+  "default_g": 70,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "تايجر",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Tiger Excellence Potato Chips, Thai Sweet Chili",
+   "Tiger Tiger Excellence Potato Chips, Thai Sweet Chili",
+   "تايجر شيبسي إكسلنس سويت تشيلي تايلاندي",
+   "شيبسي تايجر اكسلنس سويت تشيلي تايلاندي",
+   "شيبسي تايجر إكسلنس سويت تشيلي تايلاندي جاهز",
+   "Tiger Excellence Potato Chips, Thai Sweet Chili Potato crisps"
+  ]
+ },
+ {
+  "name_ar": "شيبسي بيج شيبس كيتل",
+  "category": "منتجات معبأة",
+  "kcal_100g": 512.1,
+  "protein_100g": 7.0,
+  "default_g": 40,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "بيج شيبس",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "big chips (kettle cooked)",
+   "big chips big chips (kettle cooked)",
+   "بيج شيبس شيبسي كيتل",
+   "شيبسي بيج شيبس كيتل جاهز",
+   "big chips (kettle cooked) Potato crisps"
+  ]
+ },
+ {
+  "name_ar": "زبادي يوناني ديلايتس يوبوليس",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 124.7,
+  "protein_100g": 6.67,
+  "default_g": 150,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "يوبوليس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Greek Delights",
+   "Yopolis Greek Delights",
+   "يوبوليس زبادي يوناني ديلايتس",
+   "زبادي يوناني ديلايتس يوبوليس جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبادي يوناني أصيل ذا ميلك مان",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 98.2,
+  "protein_100g": 7.06,
+  "default_g": 170,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "ذا ميلك مان",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "GREEK AUTHENTIC YOGURT",
+   "the Milkman GREEK AUTHENTIC YOGURT",
+   "ذا ميلك مان زبادي يوناني أصيل",
+   "زبادي يوناني اصيل ذا ميلك مان",
+   "زبادي يوناني أصيل ذا ميلك مان جاهز",
+   "GREEK AUTHENTIC YOGURT Yogurts"
+  ]
+ },
+ {
+  "name_ar": "زبادو جهينة خوخ",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 74.1,
+  "protein_100g": 2.73,
+  "default_g": 220,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "جهينة",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Zabado Peach",
+   "Juhayna Zabado Peach",
+   "جهينة زبادو خوخ",
+   "زبادو جهينه خوخ",
+   "زبادو جهينة خوخ جاهز"
+  ]
+ },
+ {
+  "name_ar": "كاتشب قليل السكر وادي فود",
+  "category": "منتجات معبأة",
+  "kcal_100g": 93.0,
+  "protein_100g": 2.0,
+  "default_g": 15,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "وادي فود",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Low sugar ketchup",
+   "Wadi Foods Low sugar ketchup",
+   "وادي فود كاتشب قليل السكر",
+   "كاتشب قليل السكر وادي فود جاهز",
+   "Low sugar ketchup Ketchup"
+  ]
+ },
+ {
+  "name_ar": "رز أبيض مصري بريدفاست",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 360.0,
+  "protein_100g": 6.8,
+  "default_g": 50,
+  "serving_label": null,
+  "state": "raw",
+  "brand": "بريدفاست",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "white Egyptian Rice",
+   "Breadfast white Egyptian Rice",
+   "بريدفاست رز أبيض مصري",
+   "رز ابيض مصري بريدفاست"
+  ]
+ },
+ {
+  "name_ar": "شيبسي سبادز بالملح",
+  "category": "منتجات معبأة",
+  "kcal_100g": 530.0,
+  "protein_100g": 6.5,
+  "default_g": 67,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "سبادز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Spuds salt flavored chips",
+   "Spuds Spuds salt flavored chips",
+   "سبادز شيبسي بالملح",
+   "شيبسي سبادز بالملح جاهز",
+   "Spuds salt flavored chips Potato crisps"
+  ]
+ },
+ {
+  "name_ar": "ويفر فانيليا بيسكو",
+  "category": "حلويات",
+  "kcal_100g": 550.0,
+  "protein_100g": 4.5,
+  "default_g": 40,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "بيسكو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Vanilla Wafers",
+   "Bisco Vanilla Wafers",
+   "بيسكو ويفر فانيليا",
+   "ويفر فانيليا بيسكو جاهز",
+   "Vanilla Wafers Biscuits"
+  ]
+ },
+ {
+  "name_ar": "مشروب طاقة مانجو وخوخ تويست",
+  "category": "مشروبات",
+  "kcal_100g": 44.0,
+  "protein_100g": 0.0,
+  "default_g": 250,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "تويست",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Mango Peach Energy Drink",
+   "Twist Mango Peach Energy Drink",
+   "تويست مشروب طاقة مانجو وخوخ",
+   "مشروب طاقه مانجو وخوخ تويست",
+   "مشروب طاقة مانجو وخوخ تويست جاهز",
+   "Mango Peach Energy Drink Energy drinks"
+  ]
+ },
+ {
+  "name_ar": "شوكولاتة بلجيكية بالهوني كومب سكرانش",
+  "category": "حلويات",
+  "kcal_100g": 549.0,
+  "protein_100g": 8.57,
+  "default_g": 35,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "سكرانش",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Belgian Chocolate With Honeycomb",
+   "Scrunch Belgian Chocolate With Honeycomb",
+   "سكرانش شوكولاتة بلجيكية بالهوني كومب",
+   "شوكولاته بلجيكيه بالهوني كومب سكرانش",
+   "شوكولاتة بلجيكية بالهوني كومب سكرانش جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبادي يوناني جهينة توت مشكل",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 88.9,
+  "protein_100g": 6.67,
+  "default_g": 180,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "جهينة",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Greek Mixed Berries Yoghurt",
+   "Juhayna Greek Mixed Berries Yoghurt",
+   "جهينة زبادي يوناني توت مشكل",
+   "زبادي يوناني جهينه توت مشكل",
+   "زبادي يوناني جهينة توت مشكل جاهز",
+   "Greek Mixed Berries Yoghurt Greek-style yogurts"
+  ]
+ },
+ {
+  "name_ar": "بسكويت شوفان بيمبو",
+  "category": "حلويات",
+  "kcal_100g": 460.0,
+  "protein_100g": 6.0,
+  "default_g": 40,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "بيمبو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Oat biscuits",
+   "Bimbo Oat biscuits",
+   "بسكويت شوفان بيمبو جاهز",
+   "Oat biscuits en:Food"
+  ]
+ },
+ {
+  "name_ar": "جبنة إسطنيولي مزارع دينا",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 260.0,
+  "protein_100g": 5.0,
+  "default_g": 30,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "مزارع دينا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "جنينة إسطنيولي",
+   "مزارع دينا جنينة إسطنيولي",
+   "مزارع دينا جبنة إسطنيولي",
+   "جبنه اسطنيولي مزارع دينا",
+   "جبنة إسطنيولي مزارع دينا جاهز"
+  ]
+ },
+ {
+  "name_ar": "تورتيلا ردة دامفي",
+  "category": "خبز ومخبوزات",
+  "kcal_100g": 250.0,
+  "protein_100g": 7.78,
+  "default_g": 90,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "دامفي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Bran Tortilla",
+   "Damfi Breadway Selections Bran Tortilla",
+   "دامفي تورتيلا ردة",
+   "تورتيلا رده دامفي",
+   "تورتيلا ردة دامفي جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبادي يوناني فراولة ذا ميلك مان",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 92.4,
+  "protein_100g": 5.88,
+  "default_g": 170,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "ذا ميلك مان",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Greek Strawberry Yogurt",
+   "The Milkman Greek Strawberry Yogurt",
+   "ذا ميلك مان زبادي يوناني فراولة",
+   "زبادي يوناني فراوله ذا ميلك مان",
+   "زبادي يوناني فراولة ذا ميلك مان جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبدة فول سوداني هيرو",
+  "category": "مكسرات وبذور",
+  "kcal_100g": 546.9,
+  "protein_100g": 21.88,
+  "default_g": 32,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "هيرو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Peanut Butter",
+   "Hero Peanut Butter",
+   "هيرو زبدة فول سوداني",
+   "زبده فول سوداني هيرو",
+   "زبدة فول سوداني هيرو جاهز"
+  ]
+ },
+ {
+  "name_ar": "شوكولاتة دارك باللوز كورونا",
+  "category": "حلويات",
+  "kcal_100g": 542.2,
+  "protein_100g": 5.9,
+  "default_g": 40,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "كورونا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Dark almond chocolate",
+   "Corona Dark almond chocolate",
+   "كورونا شوكولاتة دارك باللوز",
+   "شوكولاته دارك باللوز كورونا",
+   "شوكولاتة دارك باللوز كورونا جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين براوني ماصل ديفيلوبمنت",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 347.0,
+  "protein_100g": 30.0,
+  "default_g": 70,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ماصل ديفيلوبمنت",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Brownies Proprotein Bar",
+   "Muscle Development Brownies Proprotein Bar",
+   "ماصل ديفيلوبمنت بار بروتين براوني",
+   "بار بروتين براوني ماصل ديفيلوبمنت جاهز"
+  ]
+ },
+ {
+  "name_ar": "شيبسي سبادز لايم فيوجن",
+  "category": "منتجات معبأة",
+  "kcal_100g": 510.0,
+  "protein_100g": 6.5,
+  "default_g": 40,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "سبادز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Potato Chips Lime Fusion",
+   "Spuds Potato Chips Lime Fusion",
+   "سبادز شيبسي لايم فيوجن",
+   "شيبسي سبادز لايم فيوجن جاهز",
+   "Potato Chips Lime Fusion Potato crisps"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين شوكولاتة وبندق ريفويل",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 355.0,
+  "protein_100g": 33.3,
+  "default_g": 60,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ريفويل",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Chocolate Hazelnut Protein Bar",
+   "Refuel Chocolate Hazelnut Protein Bar",
+   "ريفويل بار بروتين شوكولاتة وبندق",
+   "بار بروتين شوكولاته وبندق ريفويل",
+   "بار بروتين شوكولاتة وبندق ريفويل جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين لايت بايت",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 380.0,
+  "protein_100g": 28.6,
+  "default_g": 70,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "لايت بايت",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Protein Bar",
+   "Lite bite Protein Bar",
+   "لايت بايت بار بروتين",
+   "بار بروتين لايت بايت جاهز"
+  ]
+ },
+ {
+  "name_ar": "واي بروتين أدفانسد إيه إس إن",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 363.6,
+  "protein_100g": 75.76,
+  "default_g": 33,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "إيه إس إن",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Advanced Whey Protein",
+   "ASN Advanced Whey Protein",
+   "إيه إس إن واي بروتين أدفانسد",
+   "واي بروتين ادفانسد ايه اس ان",
+   "واي بروتين أدفانسد إيه إس إن جاهز"
+  ]
+ },
+ {
+  "name_ar": "كيك رز مملح أبو عوف",
+  "category": "منتجات معبأة",
+  "kcal_100g": 357.1,
+  "protein_100g": 8.57,
+  "default_g": 7,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "أبو عوف",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Abu Auf Salted Rice Cake",
+   "Abu Auf Abu Auf Salted Rice Cake",
+   "أبو عوف كيك رز مملح",
+   "كيك رز مملح ابو عوف",
+   "كيك رز مملح أبو عوف جاهز"
+  ]
+ },
+ {
+  "name_ar": "تورتيلا بريدفاست",
+  "category": "خبز ومخبوزات",
+  "kcal_100g": 302.0,
+  "protein_100g": 8.33,
+  "default_g": 90,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "بريدفاست",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Tortilla",
+   "Breakfast Tortilla",
+   "بريدفاست تورتيلا",
+   "تورتيلا بريدفاست جاهز"
+  ]
+ },
+ {
+  "name_ar": "صدور فراخ مطبوخة سموك هاوس",
+  "category": "دواجن",
+  "kcal_100g": 157.0,
+  "protein_100g": 31.0,
+  "default_g": 150,
+  "serving_label": "قطعة",
+  "state": "cooked",
+  "brand": "سموك هاوس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Fully Cooked Chicken Breasts",
+   "Smoke House Fully Cooked Chicken Breasts",
+   "سموك هاوس صدور فراخ مطبوخة",
+   "صدور فراخ مطبوخه سموك هاوس"
+  ]
+ },
+ {
+  "name_ar": "زبادي يوناني جهينة فراولة",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 91.1,
+  "protein_100g": 6.7,
+  "default_g": 180,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "جهينة",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "GREEK Yogurt Strawberry",
+   "Juhayna GREEK Yogurt Strawberry",
+   "جهينة زبادي يوناني فراولة",
+   "زبادي يوناني جهينه فراوله",
+   "زبادي يوناني جهينة فراولة جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبادي دايت ريفي",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 51.3,
+  "protein_100g": 3.6,
+  "default_g": 150,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "ريفي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Diet Yogurt - Reefy",
+   "زبادي دايت ريفي جاهز",
+   "زبادي دايت ريفي معبأ",
+   "منتج زبادي دايت ريفي"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين فيت",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 329.0,
+  "protein_100g": 25.7,
+  "default_g": 70,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "فيت",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Fit Bar",
+   "Fit Fit Bar",
+   "فيت بار بروتين",
+   "بار بروتين فيت جاهز"
+  ]
+ },
+ {
+  "name_ar": "فيليه فراخ حار بالبقسماط أطياب",
+  "category": "دواجن",
+  "kcal_100g": 190.0,
+  "protein_100g": 15.0,
+  "default_g": 100,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "أطياب",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Hot breaded chicken fillet",
+   "Atyab Hot breaded chicken fillet",
+   "أطياب فيليه فراخ حار بالبقسماط",
+   "فيليه فراخ حار بالبقسماط اطياب",
+   "فيليه فراخ حار بالبقسماط أطياب جاهز"
+  ]
+ },
+ {
+  "name_ar": "شوفان بروتين كاي",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 372.0,
+  "protein_100g": 30.0,
+  "default_g": 100,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "كاي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Protein Oat",
+   "Kayy Protein Oat",
+   "كاي شوفان بروتين",
+   "شوفان بروتين كاي جاهز",
+   "Protein Oat Dietary supplements"
+  ]
+ },
+ {
+  "name_ar": "شيبسي بيج شيبس",
+  "category": "منتجات معبأة",
+  "kcal_100g": 530.0,
+  "protein_100g": 7.0,
+  "default_g": 40,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "بيج شيبس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Chips",
+   "Big chips Chips",
+   "بيج شيبس شيبسي",
+   "شيبسي بيج شيبس جاهز"
+  ]
+ },
+ {
+  "name_ar": "شوكولاتة باللوز المملح كورونا",
+  "category": "حلويات",
+  "kcal_100g": 534.4,
+  "protein_100g": 12.3,
+  "default_g": 40,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "كورونا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Salted almond chocolate",
+   "Corona Salted almond chocolate",
+   "كورونا شوكولاتة باللوز المملح",
+   "شوكولاته باللوز المملح كورونا",
+   "شوكولاتة باللوز المملح كورونا جاهز"
+  ]
+ },
+ {
+  "name_ar": "كتاكيتو إكسترا",
+  "category": "حلويات",
+  "kcal_100g": 505.0,
+  "protein_100g": 11.3,
+  "default_g": 40,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "كتاكيتو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Extra",
+   "Katakito Extra",
+   "كتاكيتو اكسترا",
+   "كتاكيتو إكسترا جاهز"
+  ]
+ },
+ {
+  "name_ar": "مشروب غازي ماكسي",
+  "category": "مشروبات",
+  "kcal_100g": 43.0,
+  "protein_100g": 0.0,
+  "default_g": 100,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "ماكسي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Maxi",
+   "Maxi Maxi",
+   "ماكسي مشروب غازي",
+   "مشروب غازي ماكسي جاهز",
+   "Maxi Sodas"
+  ]
+ },
+ {
+  "name_ar": "شوكولاتة دارك كورونا",
+  "category": "حلويات",
+  "kcal_100g": 542.2,
+  "protein_100g": 5.9,
+  "default_g": 40,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "كورونا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Corona Dark",
+   "Corona Corona Dark",
+   "كورونا شوكولاتة دارك",
+   "شوكولاته دارك كورونا",
+   "شوكولاتة دارك كورونا جاهز"
+  ]
+ },
+ {
+  "name_ar": "نودلز شوفان بنكهة الكباب كاي",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 416.0,
+  "protein_100g": 8.0,
+  "default_g": 70,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "كاي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Oat Noodle - Kabab Flavor",
+   "Kayy Oat Noodle - Kabab Flavor",
+   "كاي نودلز شوفان بنكهة الكباب",
+   "نودلز شوفان بنكهه الكباب كاي",
+   "نودلز شوفان بنكهة الكباب كاي جاهز"
+  ]
+ },
+ {
+  "name_ar": "ميكس جبنة بشاميل ماجي",
+  "category": "منتجات معبأة",
+  "kcal_100g": 338.0,
+  "protein_100g": 12.5,
+  "default_g": 30,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ماجي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Bashamel Cheese Mix",
+   "Maggi Bashamel Cheese Mix",
+   "ماجي ميكس جبنة بشاميل",
+   "ميكس جبنه بشاميل ماجي",
+   "ميكس جبنة بشاميل ماجي جاهز"
+  ]
+ },
+ {
+  "name_ar": "صدر فراخ مدخن ديليمور",
+  "category": "دواجن",
+  "kcal_100g": 118.0,
+  "protein_100g": 18.0,
+  "default_g": 100,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ديليمور",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Smoked Chicken Breast",
+   "Delimore Smoked Chicken Breast",
+   "ديليمور صدر فراخ مدخن",
+   "صدر فراخ مدخن ديليمور جاهز"
+  ]
+ },
+ {
+  "name_ar": "سناك عدس مستردة وعسل أبو عوف",
+  "category": "منتجات معبأة",
+  "kcal_100g": 388.3,
+  "protein_100g": 17.5,
+  "default_g": 60,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "أبو عوف",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Lentil Snacks Honey Mustard Flavor",
+   "Abu Auf Lentil Snacks Honey Mustard Flavor",
+   "أبو عوف سناك عدس مستردة وعسل",
+   "سناك عدس مسترده وعسل ابو عوف",
+   "سناك عدس مستردة وعسل أبو عوف جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبادي يوناني دبل زيرو توت مشكل يوبوليس",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 65.5,
+  "protein_100g": 7.33,
+  "default_g": 150,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "يوبوليس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Double Zero Mixed Berries",
+   "Yopolis Double Zero Mixed Berries",
+   "يوبوليس زبادي يوناني دبل زيرو توت مشكل",
+   "زبادي يوناني دبل زيرو توت مشكل يوبوليس جاهز"
+  ]
+ },
+ {
+  "name_ar": "عيش طري مزجج ريتش بيك",
+  "category": "خبز ومخبوزات",
+  "kcal_100g": 290.0,
+  "protein_100g": 12.0,
+  "default_g": 70,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ريتش بيك",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Glazed Soft Bun",
+   "Rich Bake Glazed Soft Bun",
+   "ريتش بيك عيش طري مزجج",
+   "عيش طري مزجج ريتش بيك جاهز",
+   "Glazed Soft Bun Breads"
+  ]
+ },
+ {
+  "name_ar": "آيس كريم ميجا فراولة وفانيليا كرانش نستله",
+  "category": "حلويات",
+  "kcal_100g": 241.0,
+  "protein_100g": 2.59,
+  "default_g": 85,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ميجا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Strawberry Vanilla Crunch",
+   "Mega - Nestle Strawberry Vanilla Crunch",
+   "ميجا آيس كريم فراولة وفانيليا كرانش نستله",
+   "آيس كريم ميجا فراوله وفانيليا كرانش نستله",
+   "آيس كريم ميجا فراولة وفانيليا كرانش نستله جاهز"
+  ]
+ },
+ {
+  "name_ar": "بسكويت شوفان ماكفيتيز",
+  "category": "حلويات",
+  "kcal_100g": 471.0,
+  "protein_100g": 7.3,
+  "default_g": 60,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ماكفيتيز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Oat biscuits",
+   "Mcvitiee Oat biscuits",
+   "ماكفيتيز بسكويت شوفان",
+   "بسكويت شوفان ماكفيتيز جاهز"
+  ]
+ },
+ {
+  "name_ar": "تورتيلا دقيق قمح ريتش بيك",
+  "category": "خبز ومخبوزات",
+  "kcal_100g": 277.8,
+  "protein_100g": 7.78,
+  "default_g": 90,
+  "serving_label": "قطعة",
+  "state": "raw",
+  "brand": "ريتش بيك",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Wheat Flour Tortilla",
+   "Rich Bake Wheat Flour Tortilla",
+   "ريتش بيك تورتيلا دقيق قمح"
+  ]
+ },
+ {
+  "name_ar": "لبن لمار فراولة",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 72.0,
+  "protein_100g": 2.7,
+  "default_g": 200,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "لمار",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "لمار فراوله ٢٠٠ ملل",
+   "Lamar لمار فراوله ٢٠٠ ملل",
+   "لمار لبن فراولة",
+   "لبن لمار فراوله",
+   "لبن لمار فراولة جاهز"
+  ]
+ },
+ {
+  "name_ar": "آيس كريم فانيليا فرايداي",
+  "category": "حلويات",
+  "kcal_100g": 212.0,
+  "protein_100g": 2.87,
+  "default_g": 117,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "فرايداي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "5G Vanilla",
+   "Friday 5G Vanilla",
+   "فرايداي آيس كريم فانيليا",
+   "آيس كريم فانيليا فرايداي جاهز"
+  ]
+ },
+ {
+  "name_ar": "قطع بروتين زيرو",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 300.0,
+  "protein_100g": 33.3,
+  "default_g": 30,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "زيرو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Protein Bites",
+   "Zero Protein Bites",
+   "زيرو قطع بروتين",
+   "قطع بروتين زيرو جاهز"
+  ]
+ },
+ {
+  "name_ar": "لبن شوفان جهينة",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 49.6,
+  "protein_100g": 0.38,
+  "default_g": 250,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "جهينة",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Oat Milk",
+   "Juhayna Oat Milk",
+   "جهينة لبن شوفان",
+   "لبن شوفان جهينه",
+   "لبن شوفان جهينة جاهز",
+   "Oat Milk Oat-based drinks"
+  ]
+ },
+ {
+  "name_ar": "ودجز بطاطس متبلة فارم فريتس",
+  "category": "منتجات معبأة",
+  "kcal_100g": 138.0,
+  "protein_100g": 2.7,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "فارم فريتس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Seasoned Wedges",
+   "Farm Frites Seasoned Wedges",
+   "فارم فريتس ودجز بطاطس متبلة",
+   "ودجز بطاطس متبله فارم فريتس",
+   "ودجز بطاطس متبلة فارم فريتس جاهز"
+  ]
+ },
+ {
+  "name_ar": "شيبسي تايجر إكسلنس خل بلسميك وملح البحر",
+  "category": "منتجات معبأة",
+  "kcal_100g": 530.0,
+  "protein_100g": 7.0,
+  "default_g": 40,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "تايجر",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Tiger Excellence Balsamic Vinegar And Sea Salt",
+   "Tiger Tiger Excellence Balsamic Vinegar And Sea Salt",
+   "تايجر شيبسي إكسلنس خل بلسميك وملح البحر",
+   "شيبسي تايجر اكسلنس خل بلسميك وملح البحر",
+   "شيبسي تايجر إكسلنس خل بلسميك وملح البحر جاهز",
+   "Tiger Excellence Balsamic Vinegar And Sea Salt Crisps"
+  ]
+ },
+ {
+  "name_ar": "بافاريا سمالت أناناس",
+  "category": "مشروبات",
+  "kcal_100g": 31.0,
+  "protein_100g": 0.1,
+  "default_g": 500,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "بافاريا",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Bavaria Smalt Pineapple",
+   "Bavaria Smalt Bavaria Smalt Pineapple",
+   "بافاريا سمالت اناناس",
+   "بافاريا سمالت أناناس جاهز",
+   "Bavaria Smalt Pineapple Non-alcoholic malt drinks"
+  ]
+ },
+ {
+  "name_ar": "شيبسي تايجر",
+  "category": "منتجات معبأة",
+  "kcal_100g": 543.0,
+  "protein_100g": 7.38,
+  "default_g": 40,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "تايجر",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Tiger",
+   "Tiger Tiger",
+   "تايجر شيبسي",
+   "شيبسي تايجر جاهز"
+  ]
+ },
+ {
+  "name_ar": "واي بروتين بيج واي",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 382.0,
+  "protein_100g": 70.6,
+  "default_g": 34,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "بيج واي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Whey Protein",
+   "Big Whey Whey Protein",
+   "بيج واي واي بروتين",
+   "واي بروتين بيج واي جاهز"
+  ]
+ },
+ {
+  "name_ar": "خضار مشكل مجمد بسمة",
+  "category": "خضروات",
+  "kcal_100g": 60.0,
+  "protein_100g": 4.0,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "raw",
+  "brand": "بسمة",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Frozen Mixed Vegetables",
+   "Basma Frozen Mixed Vegetables",
+   "بسمة خضار مشكل مجمد",
+   "خضار مشكل مجمد بسمه"
+  ]
+ },
+ {
+  "name_ar": "مقرمشات بروتين إيجيبت فودز",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 400.0,
+  "protein_100g": 23.3,
+  "default_g": 70,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "إيجيبت فودز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "protein crackers",
+   "EGYPT FOODS protein crackers",
+   "إيجيبت فودز مقرمشات بروتين",
+   "مقرمشات بروتين ايجيبت فودز",
+   "مقرمشات بروتين إيجيبت فودز جاهز"
+  ]
+ },
+ {
+  "name_ar": "تونة لايت قطع فيشرمان",
+  "category": "أسماك ومأكولات بحرية",
+  "kcal_100g": 170.0,
+  "protein_100g": 26.0,
+  "default_g": 100,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "فيشرمان",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Light Tuna Chunks",
+   "Fisherman Light Tuna Chunks",
+   "فيشرمان تونة لايت قطع",
+   "تونه لايت قطع فيشرمان",
+   "تونة لايت قطع فيشرمان جاهز"
+  ]
+ },
+ {
+  "name_ar": "جبنة كريمي لايت دومتي",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 145.0,
+  "protein_100g": 9.5,
+  "default_g": 30,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "دومتي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Light Creamy Cheese",
+   "Domty Light Creamy Cheese",
+   "دومتي جبنة كريمي لايت",
+   "جبنه كريمي لايت دومتي",
+   "جبنة كريمي لايت دومتي جاهز"
+  ]
+ },
+ {
+  "name_ar": "واي بروتين ماصل آد",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 382.0,
+  "protein_100g": 73.5,
+  "default_g": 34,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ماصل آد",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Whey Add",
+   "Muscle Add Whey Add",
+   "ماصل آد واي بروتين",
+   "واي بروتين ماصل آد جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين لين بندق كريسب ستيفيا",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 327.0,
+  "protein_100g": 34.3,
+  "default_g": 70,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ستيفيا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Lean Protein Bar Hazelnut Crisp",
+   "Stevia Lean Protein Bar Hazelnut Crisp",
+   "ستيفيا بار بروتين لين بندق كريسب",
+   "بار بروتين لين بندق كريسب ستيفيا جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين لين فستق إيفولف فارما",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 340.0,
+  "protein_100g": 34.29,
+  "default_g": 70,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "إيفولف فارما",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Lean Protein Bar Pistachio",
+   "Evolve Pharma Lean Protein Bar Pistachio",
+   "إيفولف فارما بار بروتين لين فستق",
+   "بار بروتين لين فستق ايفولف فارما",
+   "بار بروتين لين فستق إيفولف فارما جاهز"
+  ]
+ },
+ {
+  "name_ar": "رز بالشعرية سريع الطهي الضحى",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 335.0,
+  "protein_100g": 7.67,
+  "default_g": 80,
+  "serving_label": null,
+  "state": "raw",
+  "brand": "الضحى",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Easy Cook Rice with Vermicelli",
+   "Doha Easy Cook Rice with Vermicelli",
+   "الضحى رز بالشعرية سريع الطهي",
+   "رز بالشعريه سريع الطهي الضحى"
+  ]
+ },
+ {
+  "name_ar": "برجر لحم بقري تازيج",
+  "category": "لحوم حمراء",
+  "kcal_100g": 167.3,
+  "protein_100g": 13.0,
+  "default_g": 50,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "تازيج",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Beef Burger",
+   "Tazij Beef Burger",
+   "برجر لحم بقري تازيج جاهز"
+  ]
+ },
+ {
+  "name_ar": "بافس ذرة حلوة جاجوار",
+  "category": "منتجات معبأة",
+  "kcal_100g": 500.0,
+  "protein_100g": 8.3,
+  "default_g": 40,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "جاجوار",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Sweet Corn Puffs",
+   "Jaguar Prime Sweet Corn Puffs",
+   "جاجوار بافس ذرة حلوة",
+   "بافس ذره حلوه جاجوار",
+   "بافس ذرة حلوة جاجوار جاهز"
+  ]
+ },
+ {
+  "name_ar": "ستروب وافل كلاس إيه",
+  "category": "حلويات",
+  "kcal_100g": 437.0,
+  "protein_100g": 16.0,
+  "default_g": 30,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "كلاس إيه",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Stroop Waffle",
+   "Class A Stroop Waffle",
+   "كلاس إيه ستروب وافل",
+   "ستروب وافل كلاس ايه",
+   "ستروب وافل كلاس إيه جاهز"
+  ]
+ },
+ {
+  "name_ar": "مشروب شعير خوخ جولد شويبس",
+  "category": "مشروبات",
+  "kcal_100g": 54.0,
+  "protein_100g": 0.0,
+  "default_g": 100,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "شويبس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Malt Gold Peach Beverage",
+   "Schweppes Malt Gold Peach Beverage",
+   "شويبس مشروب شعير خوخ جولد",
+   "مشروب شعير خوخ جولد شويبس جاهز"
+  ]
+ },
+ {
+  "name_ar": "شيبسي بروتين بالانس جبنة حلوة",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 400.0,
+  "protein_100g": 29.04,
+  "default_g": 70,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "بالانس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "شيبسي سيتوس جبنه حلوه",
+   "balance شيبسي سيتوس جبنه حلوه",
+   "بالانس شيبسي بروتين جبنة حلوة",
+   "شيبسي بروتين بالانس جبنه حلوه",
+   "شيبسي بروتين بالانس جبنة حلوة جاهز",
+   "شيبسي سيتوس جبنه حلوه Cheeses"
+  ]
+ },
+ {
+  "name_ar": "شيبسي بروتين بالانس كاتشب حار حلو",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 400.0,
+  "protein_100g": 29.04,
+  "default_g": 70,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "بالانس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "بلانس شيتوس صوت كاتشب حار حلو",
+   "Balance بلانس شيتوس صوت كاتشب حار حلو",
+   "بالانس شيبسي بروتين كاتشب حار حلو",
+   "شيبسي بروتين بالانس كاتشب حار حلو جاهز"
+  ]
+ },
+ {
+  "name_ar": "تونة مبشورة بالشطة دولفين",
+  "category": "أسماك ومأكولات بحرية",
+  "kcal_100g": 180.0,
+  "protein_100g": 17.0,
+  "default_g": 185,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "دولفين",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Shredded Chili Tuna",
+   "Dolphin Shredded Chili Tuna",
+   "دولفين تونة مبشورة بالشطة",
+   "تونه مبشوره بالشطه دولفين",
+   "تونة مبشورة بالشطة دولفين جاهز",
+   "Shredded Chili Tuna Canned tunas"
+  ]
+ },
+ {
+  "name_ar": "بياض بيض مبستر إيبك",
+  "category": "بيض",
+  "kcal_100g": 40.4,
+  "protein_100g": 9.3,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "إيبك",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Pasteurized Egg White",
+   "Epec Pasteurized Egg White",
+   "إيبك بياض بيض مبستر",
+   "بياض بيض مبستر ايبك",
+   "بياض بيض مبستر إيبك جاهز"
+  ]
+ },
+ {
+  "name_ar": "كولا دايت في سفن",
+  "category": "مشروبات",
+  "kcal_100g": 0.2,
+  "protein_100g": 0.0,
+  "default_g": 300,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "في سفن",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "V Super Soda Diet Cola",
+   "V7 V Super Soda Diet Cola",
+   "في سفن كولا دايت",
+   "كولا دايت في سفن جاهز",
+   "V Super Soda Diet Cola Diet sodas"
+  ]
+ },
+ {
+  "name_ar": "بسكويت تارت محشو شوكولاتة أمريكانا",
+  "category": "حلويات",
+  "kcal_100g": 472.4,
+  "protein_100g": 7.0,
+  "default_g": 40,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "أمريكانا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Chocolate Filled Tarte Biscuits",
+   "Original Grandma's - Americana Chocolate Filled Tarte Biscuits",
+   "بسكويت تارت محشو شوكولاته امريكانا",
+   "بسكويت تارت محشو شوكولاتة أمريكانا جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين بيلد كوكيز آند كريم بريدفاست",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 367.1,
+  "protein_100g": 30.0,
+  "default_g": 70,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "بريدفاست",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Byld Protein Bar Cookies n' Cream",
+   "Breadfast Byld Protein Bar Cookies n' Cream",
+   "بريدفاست بار بروتين بيلد كوكيز آند كريم",
+   "بار بروتين بيلد كوكيز آند كريم بريدفاست جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين كراميل مقرمش ليتشي",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 336.0,
+  "protein_100g": 28.6,
+  "default_g": 70,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ليتشي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Crispy Caramel Protein Bar",
+   "Lychee Crispy Caramel Protein Bar",
+   "ليتشي بار بروتين كراميل مقرمش",
+   "بار بروتين كراميل مقرمش ليتشي جاهز"
+  ]
+ },
+ {
+  "name_ar": "بسكويت شوفان ستيفيا كلاسيك زيرو",
+  "category": "حلويات",
+  "kcal_100g": 393.0,
+  "protein_100g": 8.0,
+  "default_g": 15,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "زيرو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Stevia Oat Biscuits Classic",
+   "Zero Stevia Oat Biscuits Classic",
+   "زيرو بسكويت شوفان ستيفيا كلاسيك",
+   "بسكويت شوفان ستيفيا كلاسيك زيرو جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبادي يوناني برو سادة يوبوليس",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 95.8,
+  "protein_100g": 12.1,
+  "default_g": 165,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "يوبوليس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Greek Pro Plain",
+   "Yopolis Greek Pro Plain",
+   "يوبوليس زبادي يوناني برو سادة",
+   "زبادي يوناني برو ساده يوبوليس",
+   "زبادي يوناني برو سادة يوبوليس جاهز"
+  ]
+ },
+ {
+  "name_ar": "عيش ردة بيت جدي",
+  "category": "خبز ومخبوزات",
+  "kcal_100g": 264.3,
+  "protein_100g": 9.43,
+  "default_g": 35,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "بيت جدي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Bran Bread",
+   "Beit Jedy Bran Bread",
+   "بيت جدي عيش ردة",
+   "عيش رده بيت جدي",
+   "عيش ردة بيت جدي جاهز"
+  ]
+ },
+ {
+  "name_ar": "تورتيلا شوفان بيت جدي",
+  "category": "خبز ومخبوزات",
+  "kcal_100g": 271.0,
+  "protein_100g": 8.86,
+  "default_g": 35,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "بيت جدي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Oat Tortilla",
+   "Beit Gedi Oat Tortilla",
+   "بيت جدي تورتيلا شوفان",
+   "تورتيلا شوفان بيت جدي جاهز"
+  ]
+ },
+ {
+  "name_ar": "واي أيزوليت شوكولاتة ماكس ماصل",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 382.0,
+  "protein_100g": 88.2,
+  "default_g": 34,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ماكس ماصل",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Iso Complex Chocolate",
+   "Maxmuscle Iso Complex Chocolate",
+   "ماكس ماصل واي أيزوليت شوكولاتة",
+   "واي ايزوليت شوكولاته ماكس ماصل",
+   "واي أيزوليت شوكولاتة ماكس ماصل جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبدة فول سوداني دون لوبيز",
+  "category": "مكسرات وبذور",
+  "kcal_100g": 594.0,
+  "protein_100g": 21.9,
+  "default_g": 32,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "دون لوبيز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Peanut Butter",
+   "Don Lopez Peanut Butter",
+   "دون لوبيز زبدة فول سوداني",
+   "زبده فول سوداني دون لوبيز",
+   "زبدة فول سوداني دون لوبيز جاهز"
+  ]
+ },
+ {
+  "name_ar": "كيفير جودة",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 53.6,
+  "protein_100g": 3.0,
+  "default_g": 320,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "جودة",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "كيفير",
+   "Jaouda كيفير",
+   "جودة كيفير",
+   "كيفير جوده",
+   "كيفير جودة جاهز",
+   "كيفير Kefir"
+  ]
+ },
+ {
+  "name_ar": "ستريبس فراخ مقرمش حار حلواني",
+  "category": "دواجن",
+  "kcal_100g": 204.0,
+  "protein_100g": 16.0,
+  "default_g": 100,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "حلواني",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Crunch Spicy Strips",
+   "Halawani Crunch Spicy Strips",
+   "حلواني ستريبس فراخ مقرمش حار",
+   "ستريبس فراخ مقرمش حار حلواني جاهز"
+  ]
+ },
+ {
+  "name_ar": "بيك رولز بالزعتر",
+  "category": "منتجات معبأة",
+  "kcal_100g": 451.0,
+  "protein_100g": 12.0,
+  "default_g": 50,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "بيك رولز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Thyme Flavor",
+   "Bake Rolz Thyme Flavor",
+   "بيك رولز بالزعتر جاهز"
+  ]
+ },
+ {
+  "name_ar": "قطع بروتين كراميل وكاجو زيرو",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 300.0,
+  "protein_100g": 33.33,
+  "default_g": 30,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "زيرو",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Protein Bites Caramel Cashew",
+   "Zero Protein Bites Caramel Cashew",
+   "زيرو قطع بروتين كراميل وكاجو",
+   "قطع بروتين كراميل وكاجو زيرو جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبادي يوناني بالتوت الأزرق ليتشي",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 72.0,
+  "protein_100g": 7.6,
+  "default_g": 150,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "ليتشي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Greek yogurt with blueberries",
+   "Lychee Greek yogurt with blueberries",
+   "ليتشي زبادي يوناني بالتوت الأزرق",
+   "زبادي يوناني بالتوت الازرق ليتشي",
+   "زبادي يوناني بالتوت الأزرق ليتشي جاهز"
+  ]
+ },
+ {
+  "name_ar": "جبنة كريمي يوبوليس",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 205.0,
+  "protein_100g": 2.4,
+  "default_g": 30,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "يوبوليس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Cream Cheese",
+   "Yopolis Cream Cheese",
+   "يوبوليس جبنة كريمي",
+   "جبنه كريمي يوبوليس",
+   "جبنة كريمي يوبوليس جاهز",
+   "Cream Cheese Cheeses"
+  ]
+ },
+ {
+  "name_ar": "زبادي يوناني ليتشي",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 58.7,
+  "protein_100g": 10.0,
+  "default_g": 150,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "ليتشي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Greek Youghurt",
+   "Lychee Greek Youghurt",
+   "ليتشي زبادي يوناني",
+   "زبادي يوناني ليتشي جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبادي لايت دانون",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 56.2,
+  "protein_100g": 4.2,
+  "default_g": 105,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "دانون",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Light Yogurt 105g Pot",
+   "Danone Light Yogurt 105g Pot",
+   "دانون زبادي لايت",
+   "زبادي لايت دانون جاهز"
+  ]
+ },
+ {
+  "name_ar": "كوكيز بروتين كوكيز آند كريم ريال",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 340.0,
+  "protein_100g": 22.86,
+  "default_g": 35,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ريال",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Protein Cookie, Cookies And Cream",
+   "Real Protein Cookie, Cookies And Cream",
+   "ريال كوكيز بروتين كوكيز آند كريم",
+   "كوكيز بروتين كوكيز آند كريم ريال جاهز"
+  ]
+ },
+ {
+  "name_ar": "واي أيزوليت كوكيز آند كريم ماصل آد",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 382.4,
+  "protein_100g": 88.24,
+  "default_g": 34,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ماصل آد",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Iso Add Plus Cookies And Cream",
+   "Muscle Add Iso Add Plus Cookies And Cream",
+   "ماصل آد واي أيزوليت كوكيز آند كريم",
+   "واي ايزوليت كوكيز آند كريم ماصل آد",
+   "واي أيزوليت كوكيز آند كريم ماصل آد جاهز"
+  ]
+ },
+ {
+  "name_ar": "بسكويت دايجستيف بدون سكر فيردي",
+  "category": "حلويات",
+  "kcal_100g": 466.7,
+  "protein_100g": 13.33,
+  "default_g": 15,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "فيردي",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Verde Sugar Free Digestive",
+   "Verde Verde Sugar Free Digestive",
+   "فيردي بسكويت دايجستيف بدون سكر",
+   "بسكويت دايجستيف بدون سكر فيردي جاهز",
+   "Verde Sugar Free Digestive Biscuits"
+  ]
+ },
+ {
+  "name_ar": "زبادي طبيعي لايت المراعي",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 53.3,
+  "protein_100g": 4.1,
+  "default_g": 105,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "المراعي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Natural Light Yoghurt",
+   "Almarai Natural Light Yoghurt",
+   "المراعي زبادي طبيعي لايت",
+   "زبادي طبيعي لايت المراعي جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبادي يوناني زيرو ليتشي",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 66.7,
+  "protein_100g": 7.53,
+  "default_g": 150,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "ليتشي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Greek Yoghurt Zero",
+   "Lychee Greek Yoghurt Zero",
+   "ليتشي زبادي يوناني زيرو",
+   "زبادي يوناني زيرو ليتشي جاهز"
+  ]
+ },
+ {
+  "name_ar": "سبريد شوكولاتة بالبندق بي لبن",
+  "category": "حلويات",
+  "kcal_100g": 536.0,
+  "protein_100g": 6.3,
+  "default_g": 30,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "بي لبن",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Hazelnut Chocolate Spread",
+   "B.Laban Hazelnut Chocolate Spread",
+   "بي لبن سبريد شوكولاتة بالبندق",
+   "سبريد شوكولاته بالبندق بي لبن",
+   "سبريد شوكولاتة بالبندق بي لبن جاهز",
+   "Hazelnut Chocolate Spread Chocolate spreads"
+  ]
+ },
+ {
+  "name_ar": "بسكويت إكليريس كادبوري",
+  "category": "حلويات",
+  "kcal_100g": 450.0,
+  "protein_100g": 4.0,
+  "default_g": 7.2,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "كادبوري",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Eclaris",
+   "Cadbury Eclaris",
+   "كادبوري بسكويت إكليريس",
+   "بسكويت اكليريس كادبوري",
+   "بسكويت إكليريس كادبوري جاهز"
+  ]
+ },
+ {
+  "name_ar": "واي بروتين فانيليا امتنان",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 353.0,
+  "protein_100g": 66.7,
+  "default_g": 30,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "امتنان",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Vanilla Whey Protein",
+   "Imtenan Vanilla Whey Protein",
+   "امتنان واي بروتين فانيليا",
+   "واي بروتين فانيليا امتنان جاهز"
+  ]
+ },
+ {
+  "name_ar": "جبنة قابلة للدهن بالكريمة والعسل دومتي",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 277.0,
+  "protein_100g": 5.2,
+  "default_g": 30,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "دومتي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Spread Cheese With Cream And Honey",
+   "Domty Spread Cheese With Cream And Honey",
+   "دومتي جبنة قابلة للدهن بالكريمة والعسل",
+   "جبنه قابله للدهن بالكريمه والعسل دومتي",
+   "جبنة قابلة للدهن بالكريمة والعسل دومتي جاهز"
+  ]
+ },
+ {
+  "name_ar": "واي بروتين ريدريكس",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 382.0,
+  "protein_100g": 70.6,
+  "default_g": 34,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ريدريكس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Redrex Big whey protein",
+   "Redrex Redrex Big whey protein",
+   "ريدريكس واي بروتين",
+   "واي بروتين ريدريكس جاهز"
+  ]
+ },
+ {
+  "name_ar": "عيش توست فوكاتشا ريتش بيك",
+  "category": "خبز ومخبوزات",
+  "kcal_100g": 299.0,
+  "protein_100g": 10.0,
+  "default_g": 60,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ريتش بيك",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Focaccia Toast Bread",
+   "Rich Bake Focaccia Toast Bread",
+   "ريتش بيك عيش توست فوكاتشا",
+   "عيش توست فوكاتشا ريتش بيك جاهز"
+  ]
+ },
+ {
+  "name_ar": "فول بالزيت والليمون والكمون أمريكانا",
+  "category": "بقوليات",
+  "kcal_100g": 92.3,
+  "protein_100g": 5.38,
+  "default_g": 130,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "أمريكانا",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Fava Beans - Oil, Lemon, And Cumin",
+   "Americana Fava Beans - Oil, Lemon, And Cumin",
+   "أمريكانا فول بالزيت والليمون والكمون",
+   "فول بالزيت والليمون والكمون امريكانا",
+   "فول بالزيت والليمون والكمون أمريكانا جاهز"
+  ]
+ },
+ {
+  "name_ar": "ماكسي كولا",
+  "category": "مشروبات",
+  "kcal_100g": 42.0,
+  "protein_100g": 0.0,
+  "default_g": 250,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "ماكسي",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Maxi Cola",
+   "Maxi Maxi Cola",
+   "ماكسي كولا جاهز",
+   "Maxi Cola ar:مشروبات محلاة،"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا بيضاء معلبة هارفست فودز",
+  "category": "بقوليات",
+  "kcal_100g": 57.0,
+  "protein_100g": 4.0,
+  "default_g": 100,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "هارفست فودز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Canned White Beans",
+   "Harvest Foods Canned White Beans",
+   "هارفست فودز فاصوليا بيضاء معلبة",
+   "فاصوليا بيضاء معلبه هارفست فودز",
+   "فاصوليا بيضاء معلبة هارفست فودز جاهز"
+  ]
+ },
+ {
+  "name_ar": "معجون طماطم ثري إم",
+  "category": "منتجات معبأة",
+  "kcal_100g": 96.0,
+  "protein_100g": 4.0,
+  "default_g": 15,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "ثري إم",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Tomato Puree",
+   "3M Tomato Puree",
+   "ثري إم معجون طماطم",
+   "معجون طماطم ثري ام",
+   "معجون طماطم ثري إم جاهز"
+  ]
+ },
+ {
+  "name_ar": "رايب جهينة قرفة",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 50.0,
+  "protein_100g": 3.5,
+  "default_g": 425,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "جهينة",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Rayeb Cinnamon",
+   "Juhayna Rayeb Cinnamon",
+   "جهينة رايب قرفة",
+   "رايب جهينه قرفه",
+   "رايب جهينة قرفة جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبادي يوناني دبل زيرو فانيليا فرنساوي يوبوليس",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 65.3,
+  "protein_100g": 7.33,
+  "default_g": 150,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "يوبوليس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "French Vanilla Greek Double Zero Yogurt",
+   "Yopolis French Vanilla Greek Double Zero Yogurt",
+   "يوبوليس زبادي يوناني دبل زيرو فانيليا فرنساوي",
+   "زبادي يوناني دبل زيرو فانيليا فرنساوي يوبوليس جاهز"
+  ]
+ },
+ {
+  "name_ar": "تونة لايت في محلول ملحي تونايو",
+  "category": "أسماك ومأكولات بحرية",
+  "kcal_100g": 121.0,
+  "protein_100g": 27.0,
+  "default_g": 185,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "تونايو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Light Meat Tuna In Brine",
+   "Tunayo Light Meat Tuna In Brine",
+   "تونايو تونة لايت في محلول ملحي",
+   "تونه لايت في محلول ملحي تونايو",
+   "تونة لايت في محلول ملحي تونايو جاهز"
+  ]
+ },
+ {
+  "name_ar": "لبنة تركي جهينة",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 198.0,
+  "protein_100g": 5.2,
+  "default_g": 100,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "جهينة",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Turkish Labneh",
+   "Juhayna Turkish Labneh",
+   "جهينة لبنة تركي",
+   "لبنه تركي جهينه",
+   "لبنة تركي جهينة جاهز",
+   "Turkish Labneh Cream cheeses"
+  ]
+ },
+ {
+  "name_ar": "آيس كريم بيسكوتي جيرسي",
+  "category": "حلويات",
+  "kcal_100g": 246.0,
+  "protein_100g": 4.15,
+  "default_g": 100,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "جيرسي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Ice Cream Biscoti",
+   "Gersey Ice Cream Biscoti",
+   "جيرسي آيس كريم بيسكوتي",
+   "آيس كريم بيسكوتي جيرسي جاهز"
+  ]
+ },
+ {
+  "name_ar": "شيك بروتين فانيليا بي برو",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 72.9,
+  "protein_100g": 16.7,
+  "default_g": 240,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "بي برو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Vanilla Be Pro Protein Shake",
+   "Be Pro+ Vanilla Be Pro Protein Shake",
+   "بي برو شيك بروتين فانيليا",
+   "شيك بروتين فانيليا بي برو جاهز"
+  ]
+ },
+ {
+  "name_ar": "سندوتش آيس كريم أوريو",
+  "category": "حلويات",
+  "kcal_100g": 186.0,
+  "protein_100g": 3.09,
+  "default_g": 110,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "أوريو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Oreo Ice Cream Sandwitch",
+   "Oreo Oreo Ice Cream Sandwitch",
+   "أوريو سندوتش آيس كريم",
+   "سندوتش آيس كريم اوريو",
+   "سندوتش آيس كريم أوريو جاهز"
+  ]
+ },
+ {
+  "name_ar": "حلاوة طحينية الرشيدي الميزان",
+  "category": "حلويات",
+  "kcal_100g": 540.0,
+  "protein_100g": 12.5,
+  "default_g": 40,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "الرشيدي الميزان",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Halawa",
+   "El Rashidi El Mizan Confectionery (S.A.E) Halawa",
+   "الرشيدي الميزان حلاوة طحينية",
+   "حلاوه طحينيه الرشيدي الميزان",
+   "حلاوة طحينية الرشيدي الميزان جاهز",
+   "Halawa Sesame halva"
+  ]
+ },
+ {
+  "name_ar": "شيبسي بروتين ساور كريم أونا",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 388.0,
+  "protein_100g": 10.0,
+  "default_g": 50,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "أونا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Ona Sour Cream Protein Chips",
+   "ONA Ona Sour Cream Protein Chips",
+   "أونا شيبسي بروتين ساور كريم",
+   "شيبسي بروتين ساور كريم اونا",
+   "شيبسي بروتين ساور كريم أونا جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار جرانولا مكسرات مشكلة سكرانش",
+  "category": "حلويات",
+  "kcal_100g": 463.0,
+  "protein_100g": 14.3,
+  "default_g": 35,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "سكرانش",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Mixed Nuts Granola Bar",
+   "Scrunch Mixed Nuts Granola Bar",
+   "سكرانش بار جرانولا مكسرات مشكلة",
+   "بار جرانولا مكسرات مشكله سكرانش",
+   "بار جرانولا مكسرات مشكلة سكرانش جاهز"
+  ]
+ },
+ {
+  "name_ar": "بودرة زبدة فول سوداني بيور باتر",
+  "category": "مكسرات وبذور",
+  "kcal_100g": 438.0,
+  "protein_100g": 50.0,
+  "default_g": 16,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "بيور باتر",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Peanut Butter Powder",
+   "Pure Butter Peanut Butter Powder",
+   "بيور باتر بودرة زبدة فول سوداني",
+   "بودره زبده فول سوداني بيور باتر",
+   "بودرة زبدة فول سوداني بيور باتر جاهز"
+  ]
+ },
+ {
+  "name_ar": "بودينج فانيليا جهينة",
+  "category": "حلويات",
+  "kcal_100g": 122.0,
+  "protein_100g": 1.9,
+  "default_g": 40,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "جهينة",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Vanilla Pudding",
+   "Juhayna Vanilla Pudding",
+   "جهينة بودينج فانيليا",
+   "بودينج فانيليا جهينه",
+   "بودينج فانيليا جهينة جاهز"
+  ]
+ },
+ {
+  "name_ar": "آيس كريم فانيليا كيمو كونو",
+  "category": "حلويات",
+  "kcal_100g": 175.0,
+  "protein_100g": 2.29,
+  "default_g": 105,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "كيمو كونو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Vanilla",
+   "Kimo Cono Vanilla",
+   "كيمو كونو آيس كريم فانيليا",
+   "آيس كريم فانيليا كيمو كونو جاهز"
+  ]
+ },
+ {
+  "name_ar": "مشروب غازي رمان كينزا",
+  "category": "مشروبات",
+  "kcal_100g": 60.0,
+  "protein_100g": 0.0,
+  "default_g": 100,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "كينزا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Pomegranate Soda",
+   "Kinza Pomegranate Soda",
+   "كينزا مشروب غازي رمان",
+   "مشروب غازي رمان كينزا جاهز"
+  ]
+ },
+ {
+  "name_ar": "لبن كامل الدسم هيلثي",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 62.5,
+  "protein_100g": 3.3,
+  "default_g": 200,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "هيلثي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Full Cream Milk",
+   "Healthy Full Cream Milk",
+   "هيلثي لبن كامل الدسم",
+   "لبن كامل الدسم هيلثي جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين زيرو",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 324.0,
+  "protein_100g": 34.3,
+  "default_g": 70,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "زيرو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Zero Protein Bar",
+   "Zero Zero Protein Bar",
+   "زيرو بار بروتين",
+   "بار بروتين زيرو جاهز"
+  ]
+ },
+ {
+  "name_ar": "واي بروتين كونسنتريت ليميتلس ألفا",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 353.0,
+  "protein_100g": 74.9,
+  "default_g": 33.4,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ليميتلس ألفا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Whey Protein Concentrate",
+   "Limitless Alpha Whey Protein Concentrate",
+   "ليميتلس ألفا واي بروتين كونسنتريت",
+   "واي بروتين كونسنتريت ليميتلس الفا",
+   "واي بروتين كونسنتريت ليميتلس ألفا جاهز"
+  ]
+ },
+ {
+  "name_ar": "موتشي مانجو وباشن فروت سموتشي",
+  "category": "حلويات",
+  "kcal_100g": 181.2,
+  "protein_100g": 1.56,
+  "default_g": 32,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "سموتشي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Mango & Passion Fruit Mochi",
+   "Smoochy Mango & Passion Fruit Mochi",
+   "سموتشي موتشي مانجو وباشن فروت",
+   "موتشي مانجو وباشن فروت سموتشي جاهز"
+  ]
+ },
+ {
+  "name_ar": "توست قمح كامل جاف ريتش بيك",
+  "category": "خبز ومخبوزات",
+  "kcal_100g": 310.0,
+  "protein_100g": 14.0,
+  "default_g": 60,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ريتش بيك",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Whole Wheat Dry Toast",
+   "Rich Bake Whole Wheat Dry Toast",
+   "ريتش بيك توست قمح كامل جاف",
+   "توست قمح كامل جاف ريتش بيك جاهز"
+  ]
+ },
+ {
+  "name_ar": "مشروب رياضي سي آر سفن",
+  "category": "مشروبات",
+  "kcal_100g": 22.5,
+  "protein_100g": 0.0,
+  "default_g": 710.0,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "سي آر سفن",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "CR7 Sports Drink — 710ml",
+   "CR7 CR7 Sports Drink — 710ml",
+   "سي آر سفن مشروب رياضي",
+   "مشروب رياضي سي آر سفن جاهز"
+  ]
+ },
+ {
+  "name_ar": "بيك رولز زبدة وتوابل",
+  "category": "منتجات معبأة",
+  "kcal_100g": 451.0,
+  "protein_100g": 12.0,
+  "default_g": 50,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "بيك رولز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "بيك رولز حجم سوبر زبده وتوايل",
+   "Bake Rolz بيك رولز حجم سوبر زبده وتوايل",
+   "بيك رولز زبده وتوابل",
+   "بيك رولز زبدة وتوابل جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبدة فول سوداني دوبيلا",
+  "category": "مكسرات وبذور",
+  "kcal_100g": 629.0,
+  "protein_100g": 25.6,
+  "default_g": 32,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "دوبيلا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Peanut Butter",
+   "Dobella Peanut Butter",
+   "دوبيلا زبدة فول سوداني",
+   "زبده فول سوداني دوبيلا",
+   "زبدة فول سوداني دوبيلا جاهز"
+  ]
+ },
+ {
+  "name_ar": "شعرية الملكة",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 346.0,
+  "protein_100g": 11.0,
+  "default_g": 50,
+  "serving_label": null,
+  "state": "raw",
+  "brand": "الملكة",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Vermicelli",
+   "ElMaleka Vermicelli",
+   "الملكة شعرية",
+   "شعريه الملكه"
+  ]
+ },
+ {
+  "name_ar": "شوكولاتة سنيكرز",
+  "category": "حلويات",
+  "kcal_100g": 483.0,
+  "protein_100g": 8.4,
+  "default_g": 35,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "سنيكرز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Snickers×2",
+   "Snickers Snickers×2",
+   "سنيكرز شوكولاتة",
+   "شوكولاته سنيكرز",
+   "شوكولاتة سنيكرز جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبادي يوناني توت مشكل دانون",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 115.9,
+  "protein_100g": 5.35,
+  "default_g": 170,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "دانون",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Greek Yogurt Mixed Berries",
+   "Danone Greek Yogurt Mixed Berries",
+   "دانون زبادي يوناني توت مشكل",
+   "زبادي يوناني توت مشكل دانون جاهز",
+   "Greek Yogurt Mixed Berries Greek-style yogurts"
+  ]
+ },
+ {
+  "name_ar": "فول فودي",
+  "category": "بقوليات",
+  "kcal_100g": 94.0,
+  "protein_100g": 6.0,
+  "default_g": 100,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "فودي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Fava Beans",
+   "Foody Fava Beans",
+   "فودي فول",
+   "فول فودي جاهز"
+  ]
+ },
+ {
+  "name_ar": "سناك بروتين طماطم وريحان أورجانيك نيشن",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 447.0,
+  "protein_100g": 20.0,
+  "default_g": 60,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "أورجانيك نيشن",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Snack Attack - Tomato & Basil",
+   "Organic Nation Snack Attack - Tomato & Basil",
+   "أورجانيك نيشن سناك بروتين طماطم وريحان",
+   "سناك بروتين طماطم وريحان اورجانيك نيشن",
+   "سناك بروتين طماطم وريحان أورجانيك نيشن جاهز"
+  ]
+ },
+ {
+  "name_ar": "أجنحة فراخ مشوية أطياب",
+  "category": "دواجن",
+  "kcal_100g": 190.0,
+  "protein_100g": 15.0,
+  "default_g": 100,
+  "serving_label": "قطعة",
+  "state": "cooked",
+  "brand": "أطياب",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Grilled Chicken Wings",
+   "Atyab Grilled Chicken Wings",
+   "أطياب أجنحة فراخ مشوية",
+   "اجنحه فراخ مشويه اطياب"
+  ]
+ },
+ {
+  "name_ar": "زيتون أخضر شرائح وادي فود",
+  "category": "خضروات",
+  "kcal_100g": 131.0,
+  "protein_100g": 0.0,
+  "default_g": 16,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "وادي فود",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "SiIced green olives",
+   "Wadi Food SiIced green olives",
+   "وادي فود زيتون أخضر شرائح",
+   "زيتون اخضر شرائح وادي فود",
+   "زيتون أخضر شرائح وادي فود جاهز"
+  ]
+ },
+ {
+  "name_ar": "آيس كريم فرايداي",
+  "category": "حلويات",
+  "kcal_100g": 305.2,
+  "protein_100g": 3.8,
+  "default_g": 85,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "فرايداي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "ايس كريم فرايدي",
+   "Friday ايس كريم فرايدي",
+   "فرايداي آيس كريم",
+   "آيس كريم فرايداي جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبادي يوناني خوخ يوبوليس",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 62.0,
+  "protein_100g": 7.33,
+  "default_g": 150,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "يوبوليس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Peach Greek yogurt",
+   "Yopolis Peach Greek yogurt",
+   "يوبوليس زبادي يوناني خوخ",
+   "زبادي يوناني خوخ يوبوليس جاهز"
+  ]
+ },
+ {
+  "name_ar": "زيت زيتون بكر نايل جاردن",
+  "category": "زيوت ودهون",
+  "kcal_100g": 857.0,
+  "protein_100g": 0.0,
+  "default_g": 14,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "نايل جاردن",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Virgin Olive Oil",
+   "Nile Garden Virgin Olive Oil",
+   "نايل جاردن زيت زيتون بكر",
+   "زيت زيتون بكر نايل جاردن جاهز"
+  ]
+ },
+ {
+  "name_ar": "كنافة شعر بالفستق ديستينجو",
+  "category": "حلويات",
+  "kcal_100g": 520.0,
+  "protein_100g": 8.1,
+  "default_g": 40,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ديستينجو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Angel Hair Pistachio",
+   "Distingo Angel Hair Pistachio",
+   "ديستينجو كنافة شعر بالفستق",
+   "كنافه شعر بالفستق ديستينجو",
+   "كنافة شعر بالفستق ديستينجو جاهز"
+  ]
+ },
+ {
+  "name_ar": "كاتشب بالثوم والأوريجانو هاينز",
+  "category": "منتجات معبأة",
+  "kcal_100g": 112.0,
+  "protein_100g": 1.6,
+  "default_g": 15,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "هاينز",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Ketchup With Garlic And Oregano",
+   "Heinz Ketchup With Garlic And Oregano",
+   "هاينز كاتشب بالثوم والأوريجانو",
+   "كاتشب بالثوم والاوريجانو هاينز",
+   "كاتشب بالثوم والأوريجانو هاينز جاهز"
+  ]
+ },
+ {
+  "name_ar": "سبريد شوكولاتة بالبندق هيلثي",
+  "category": "حلويات",
+  "kcal_100g": 393.0,
+  "protein_100g": 6.67,
+  "default_g": 15,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "هيلثي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Chocolate Spread With Hazelnut",
+   "Healthy Chocolate Spread With Hazelnut",
+   "هيلثي سبريد شوكولاتة بالبندق",
+   "سبريد شوكولاته بالبندق هيلثي",
+   "سبريد شوكولاتة بالبندق هيلثي جاهز"
+  ]
+ },
+ {
+  "name_ar": "مكرونة حنطة سوداء نبتة",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 358.0,
+  "protein_100g": 10.0,
+  "default_g": 50,
+  "serving_label": null,
+  "state": "raw",
+  "brand": "نبتة",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Buckwheat Pasta",
+   "Nabtah Buckwheat Pasta",
+   "نبتة مكرونة حنطة سوداء",
+   "مكرونه حنطه سوداء نبته"
+  ]
+ },
+ {
+  "name_ar": "آيس كريم فستق وندر فيت",
+  "category": "حلويات",
+  "kcal_100g": 63.9,
+  "protein_100g": 5.56,
+  "default_g": 100,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "وندر فيت",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "wonderfit premium pistachio ice cream",
+   "wonderfit wonderfit premium pistachio ice cream",
+   "وندر فيت آيس كريم فستق",
+   "آيس كريم فستق وندر فيت جاهز",
+   "wonderfit premium pistachio ice cream Frozen desserts"
+  ]
+ },
+ {
+  "name_ar": "بسكويت شوكولاتة هالي ماكفيتيز",
+  "category": "حلويات",
+  "kcal_100g": 465.0,
+  "protein_100g": 5.2,
+  "default_g": 40,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ماكفيتيز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Halley",
+   "Mcvities Halley",
+   "ماكفيتيز بسكويت شوكولاتة هالي",
+   "بسكويت شوكولاته هالي ماكفيتيز",
+   "بسكويت شوكولاتة هالي ماكفيتيز جاهز"
+  ]
+ },
+ {
+  "name_ar": "لبن خالي من اللاكتوز ريدي",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 58.5,
+  "protein_100g": 3.2,
+  "default_g": 200,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "ريدي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Lactose Free Milk",
+   "Reedy Lactose Free Milk",
+   "ريدي لبن خالي من اللاكتوز",
+   "لبن خالي من اللاكتوز ريدي جاهز"
+  ]
+ },
+ {
+  "name_ar": "مشروب غازي فانتا تفاح أحمر",
+  "category": "مشروبات",
+  "kcal_100g": 52.0,
+  "protein_100g": 0.0,
+  "default_g": 355,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "كوكاكولا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Fanta Red Apple",
+   "Coca Cola Fanta Red Apple",
+   "مشروب غازي فانتا تفاح احمر",
+   "مشروب غازي فانتا تفاح أحمر جاهز"
+  ]
+ },
+ {
+  "name_ar": "جبنة كريمي بالثوم والأعشاب يوبوليس",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 205.0,
+  "protein_100g": 2.4,
+  "default_g": 30,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "يوبوليس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Cream Cheese With Garlic And Herbs",
+   "Yopolis Cream Cheese With Garlic And Herbs",
+   "يوبوليس جبنة كريمي بالثوم والأعشاب",
+   "جبنه كريمي بالثوم والاعشاب يوبوليس",
+   "جبنة كريمي بالثوم والأعشاب يوبوليس جاهز"
+  ]
+ },
+ {
+  "name_ar": "آيس كريم فولكانو شوكولاتة دارك فرايداي",
+  "category": "حلويات",
+  "kcal_100g": 371.0,
+  "protein_100g": 5.13,
+  "default_g": 62,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "فرايداي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Dark 🍫 Volcano",
+   "Friday Dark 🍫 Volcano",
+   "فرايداي آيس كريم فولكانو شوكولاتة دارك",
+   "آيس كريم فولكانو شوكولاته دارك فرايداي",
+   "آيس كريم فولكانو شوكولاتة دارك فرايداي جاهز"
+  ]
+ },
+ {
+  "name_ar": "مشروب يوسفي حار صن توب",
+  "category": "مشروبات",
+  "kcal_100g": 49.0,
+  "protein_100g": 0.0,
+  "default_g": 100,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "صن توب",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Spicy Tangerine Fruit Drink",
+   "Sun Top Spicy Tangerine Fruit Drink",
+   "صن توب مشروب يوسفي حار",
+   "مشروب يوسفي حار صن توب جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبادي يوناني زيرو فراولة ليتشي",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 56.0,
+  "protein_100g": 8.67,
+  "default_g": 150,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "ليتشي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Strawberries Greek Yogurt Zero",
+   "Lychee Strawberries Greek Yogurt Zero",
+   "ليتشي زبادي يوناني زيرو فراولة",
+   "زبادي يوناني زيرو فراوله ليتشي",
+   "زبادي يوناني زيرو فراولة ليتشي جاهز"
+  ]
+ },
+ {
+  "name_ar": "ماس جينر شوكولاتة أدفانسد سبورتس",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 363.0,
+  "protein_100g": 27.4,
+  "default_g": 146,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "أدفانسد سبورتس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Mass Gainer CHOCLATE flavor",
+   "Advanced Sports Nutrition Mass Gainer CHOCLATE flavor",
+   "أدفانسد سبورتس ماس جينر شوكولاتة",
+   "ماس جينر شوكولاته ادفانسد سبورتس",
+   "ماس جينر شوكولاتة أدفانسد سبورتس جاهز"
+  ]
+ },
+ {
+  "name_ar": "قرنبيط مجمد بسمة",
+  "category": "خضروات",
+  "kcal_100g": 20.0,
+  "protein_100g": 2.0,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "raw",
+  "brand": "بسمة",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Cauliflower",
+   "Basma Cauliflower",
+   "بسمة قرنبيط مجمد",
+   "قرنبيط مجمد بسمه",
+   "Cauliflower Cauliflowers"
+  ]
+ },
+ {
+  "name_ar": "بسلة وجزر مجمد بسمة",
+  "category": "خضروات",
+  "kcal_100g": 50.0,
+  "protein_100g": 2.5,
+  "default_g": 80,
+  "serving_label": null,
+  "state": "raw",
+  "brand": "بسمة",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Frozen Peas & Carrots",
+   "Basma Frozen Peas & Carrots",
+   "بسمة بسلة وجزر مجمد",
+   "بسله وجزر مجمد بسمه"
+  ]
+ },
+ {
+  "name_ar": "عيش توست سادة نيو تايم برانش",
+  "category": "خبز ومخبوزات",
+  "kcal_100g": 284.0,
+  "protein_100g": 11.0,
+  "default_g": 25,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "نيو تايم برانش",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Plain Toast Bread",
+   "New Time Brunch Plain Toast Bread",
+   "نيو تايم برانش عيش توست سادة",
+   "عيش توست ساده نيو تايم برانش",
+   "عيش توست سادة نيو تايم برانش جاهز"
+  ]
+ },
+ {
+  "name_ar": "مستردة جود فرانس",
+  "category": "منتجات معبأة",
+  "kcal_100g": 71.4,
+  "protein_100g": 1.4,
+  "default_g": 15,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "جود فرانس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Mustard",
+   "Good France Mustard",
+   "جود فرانس مستردة",
+   "مسترده جود فرانس",
+   "مستردة جود فرانس جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين لين زيرو",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 318.0,
+  "protein_100g": 32.0,
+  "default_g": 50,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "زيرو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Lean Protein Bar",
+   "Zero Lean Protein Bar",
+   "زيرو بار بروتين لين",
+   "بار بروتين لين زيرو جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين لوتس بليس زيرو",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 331.0,
+  "protein_100g": 31.4,
+  "default_g": 70,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "زيرو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Lotus Bliss Protein Bar",
+   "Zero Lotus Bliss Protein Bar",
+   "زيرو بار بروتين لوتس بليس",
+   "بار بروتين لوتس بليس زيرو جاهز"
+  ]
+ },
+ {
+  "name_ar": "آيس كريم بندق صقلي وندرفيل",
+  "category": "حلويات",
+  "kcal_100g": 306.0,
+  "protein_100g": 4.44,
+  "default_g": 90,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "وندرفيل",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Sicilian Hazelnut Icecream",
+   "Wonderville Sicilian Hazelnut Icecream",
+   "وندرفيل آيس كريم بندق صقلي",
+   "آيس كريم بندق صقلي وندرفيل جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار فول سوداني وكراميل بزبدة اللوز في",
+  "category": "حلويات",
+  "kcal_100g": 497.0,
+  "protein_100g": 21.4,
+  "default_g": 35,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "في",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Peanut Caramel With Almond Butter",
+   "Vie Peanut Caramel With Almond Butter",
+   "في بار فول سوداني وكراميل بزبدة اللوز",
+   "بار فول سوداني وكراميل بزبده اللوز في",
+   "بار فول سوداني وكراميل بزبدة اللوز في جاهز"
+  ]
+ },
+ {
+  "name_ar": "فول بالطحينة هارفست فودز",
+  "category": "بقوليات",
+  "kcal_100g": 113.0,
+  "protein_100g": 5.38,
+  "default_g": 130,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "هارفست فودز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Fava Beans With Tahini S",
+   "Harvest Foods Fava Beans With Tahini S",
+   "هارفست فودز فول بالطحينة",
+   "فول بالطحينه هارفست فودز",
+   "فول بالطحينة هارفست فودز جاهز"
+  ]
+ },
+ {
+  "name_ar": "جبنة فيتا بنكهة الزيتون دومتي",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 311.0,
+  "protein_100g": 5.5,
+  "default_g": 50,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "دومتي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Feta Cheese With Olive Flavor",
+   "Domty Feta Cheese With Olive Flavor",
+   "دومتي جبنة فيتا بنكهة الزيتون",
+   "جبنه فيتا بنكهه الزيتون دومتي",
+   "جبنة فيتا بنكهة الزيتون دومتي جاهز"
+  ]
+ },
+ {
+  "name_ar": "فول سادة هارفست",
+  "category": "بقوليات",
+  "kcal_100g": 76.7,
+  "protein_100g": 4.5,
+  "default_g": 120,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "هارفست",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Harvest Fava Beans Plain",
+   "Harvest Harvest Fava Beans Plain",
+   "هارفست فول سادة",
+   "فول ساده هارفست",
+   "فول سادة هارفست جاهز"
+  ]
+ },
+ {
+  "name_ar": "جبنة إمنتال",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 395.0,
+  "protein_100g": 29.0,
+  "default_g": 30,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "إمنتال",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Emmental Cheese NZ",
+   "Emmentaler Emmental Cheese NZ",
+   "إمنتال جبنة",
+   "جبنه امنتال",
+   "جبنة إمنتال جاهز"
+  ]
+ },
+ {
+  "name_ar": "شيبسي بيج شيبس كباب",
+  "category": "منتجات معبأة",
+  "kcal_100g": 500.0,
+  "protein_100g": 10.0,
+  "default_g": 50,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "بيج شيبس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Big Chips Kebab Flavor",
+   "Big Chips Big Chips Kebab Flavor",
+   "بيج شيبس شيبسي كباب",
+   "شيبسي بيج شيبس كباب جاهز"
+  ]
+ },
+ {
+  "name_ar": "خليط بان كيك بروتين إيه إس إن",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 333.0,
+  "protein_100g": 40.0,
+  "default_g": 45,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "إيه إس إن",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Protein Pancake Mix",
+   "ASN Protein Pancake Mix",
+   "إيه إس إن خليط بان كيك بروتين",
+   "خليط بان كيك بروتين ايه اس ان",
+   "خليط بان كيك بروتين إيه إس إن جاهز"
+  ]
+ },
+ {
+  "name_ar": "كيك رز أبيض أورجانيك نيشن",
+  "category": "منتجات معبأة",
+  "kcal_100g": 383.0,
+  "protein_100g": 3.33,
+  "default_g": 6,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "أورجانيك نيشن",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "White Rice Cakes",
+   "Organic Nation White Rice Cakes",
+   "أورجانيك نيشن كيك رز أبيض",
+   "كيك رز ابيض اورجانيك نيشن",
+   "كيك رز أبيض أورجانيك نيشن جاهز"
+  ]
+ },
+ {
+  "name_ar": "بسكويت ويفر قمح بدون سكر أبيض ريف",
+  "category": "حلويات",
+  "kcal_100g": 454.0,
+  "protein_100g": 3.5,
+  "default_g": 40,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ريف",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Wafer Biscuit Sugar Free White",
+   "Rave Wafer Biscuit Sugar Free White",
+   "ريف بسكويت ويفر قمح بدون سكر أبيض",
+   "بسكويت ويفر قمح بدون سكر ابيض ريف",
+   "بسكويت ويفر قمح بدون سكر أبيض ريف جاهز"
+  ]
+ },
+ {
+  "name_ar": "لبن بالشوكولاتة لمار",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 76.0,
+  "protein_100g": 2.7,
+  "default_g": 200,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "لمار",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Chocolate Milk",
+   "Lamar Chocolate Milk",
+   "لمار لبن بالشوكولاتة",
+   "لبن بالشوكولاته لمار",
+   "لبن بالشوكولاتة لمار جاهز"
+  ]
+ },
+ {
+  "name_ar": "رايب جهينة مانجو وجوز هند",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 83.6,
+  "protein_100g": 2.09,
+  "default_g": 220,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "جهينة",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Rayeb (Mango & Coconut)",
+   "Juhayna Rayeb (Mango & Coconut)",
+   "جهينة رايب مانجو وجوز هند",
+   "رايب جهينه مانجو وجوز هند",
+   "رايب جهينة مانجو وجوز هند جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين تشيز كيك لوتس زيرو",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 315.7,
+  "protein_100g": 34.29,
+  "default_g": 70,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "زيرو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Lotus cheesecake protein bar",
+   "Zero Lotus cheesecake protein bar",
+   "زيرو بار بروتين تشيز كيك لوتس",
+   "بار بروتين تشيز كيك لوتس زيرو جاهز"
+  ]
+ },
+ {
+  "name_ar": "مشروب برتقال عبور لاند",
+  "category": "مشروبات",
+  "kcal_100g": 46.0,
+  "protein_100g": 1.0,
+  "default_g": 200,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "عبور لاند",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Orange drink",
+   "OBOUR LAND Orange drink",
+   "عبور لاند مشروب برتقال",
+   "مشروب برتقال عبور لاند جاهز",
+   "Orange drink Still fruit soft drink with sugar and with 10-50% of fruit juice"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين ليتشي",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 371.0,
+  "protein_100g": 28.6,
+  "default_g": 70,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ليتشي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Lychee Protien Bar",
+   "Lychee Lychee Protien Bar",
+   "ليتشي بار بروتين",
+   "بار بروتين ليتشي جاهز"
+  ]
+ },
+ {
+  "name_ar": "تمر سكري سيافة",
+  "category": "فاكهة",
+  "kcal_100g": 329.0,
+  "protein_100g": 2.47,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "سيافة",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Sukkary Dates",
+   "Siafa Sukkary Dates",
+   "سيافة تمر سكري",
+   "تمر سكري سيافه",
+   "تمر سكري سيافة جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبدة فول سوداني كرانشي ليتشي",
+  "category": "مكسرات وبذور",
+  "kcal_100g": 609.0,
+  "protein_100g": 26.0,
+  "default_g": 30,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "ليتشي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Crunchy Peanut Butter",
+   "Lychee Crunchy Peanut Butter",
+   "ليتشي زبدة فول سوداني كرانشي",
+   "زبده فول سوداني كرانشي ليتشي",
+   "زبدة فول سوداني كرانشي ليتشي جاهز"
+  ]
+ },
+ {
+  "name_ar": "شيبسي شيبسي رانش وجبنة",
+  "category": "منتجات معبأة",
+  "kcal_100g": 520.0,
+  "protein_100g": 7.0,
+  "default_g": 40,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "شيبسي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Zesty Ranch And Cheese",
+   "Chipsy Zesty Ranch And Cheese",
+   "شيبسي رانش وجبنة",
+   "شيبسي شيبسي رانش وجبنه",
+   "شيبسي شيبسي رانش وجبنة جاهز"
+  ]
+ },
+ {
+  "name_ar": "شيبسي تورتيلا بريدفاست",
+  "category": "منتجات معبأة",
+  "kcal_100g": 492.0,
+  "protein_100g": 6.6,
+  "default_g": 40,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "بريدفاست",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Tortilla Chips",
+   "Breadfast Tortilla Chips",
+   "بريدفاست شيبسي تورتيلا",
+   "شيبسي تورتيلا بريدفاست جاهز"
+  ]
+ },
+ {
+  "name_ar": "شيبسي عدس ترافل وبارميزان تويسيبي",
+  "category": "منتجات معبأة",
+  "kcal_100g": 480.0,
+  "protein_100g": 16.0,
+  "default_g": 50,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "تويسيبي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Truffle Parmesan Lentil Chips",
+   "Twispy Truffle Parmesan Lentil Chips",
+   "تويسيبي شيبسي عدس ترافل وبارميزان",
+   "شيبسي عدس ترافل وبارميزان تويسيبي جاهز"
+  ]
+ },
+ {
+  "name_ar": "شيبسي شيبسي ملح وخل",
+  "category": "منتجات معبأة",
+  "kcal_100g": 500.0,
+  "protein_100g": 8.0,
+  "default_g": 40,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "شيبسي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "salt and vinegar chips",
+   "chipsy salt and vinegar chips",
+   "شيبسي ملح وخل",
+   "شيبسي شيبسي ملح وخل جاهز",
+   "salt and vinegar chips en:Chips"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين كوكيز آند كريم بالانس",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 357.1,
+  "protein_100g": 28.57,
+  "default_g": 70,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "بالانس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Cookies and Cream Protein Bar",
+   "Balance Cookies and Cream Protein Bar",
+   "بالانس بار بروتين كوكيز آند كريم",
+   "بار بروتين كوكيز آند كريم بالانس جاهز"
+  ]
+ },
+ {
+  "name_ar": "صودا ليمون ماكسي",
+  "category": "مشروبات",
+  "kcal_100g": 46.0,
+  "protein_100g": 0.0,
+  "default_g": 200,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "ماكسي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Lemon Sida Pop",
+   "Maxi Lemon Sida Pop",
+   "ماكسي صودا ليمون",
+   "صودا ليمون ماكسي جاهز"
+  ]
+ },
+ {
+  "name_ar": "كاجو سبريد أورجانيك نيشن",
+  "category": "مكسرات وبذور",
+  "kcal_100g": 594.0,
+  "protein_100g": 19.1,
+  "default_g": 32,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "أورجانيك نيشن",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Cashew Spread",
+   "Organic Nation Cashew Spread",
+   "أورجانيك نيشن كاجو سبريد",
+   "كاجو سبريد اورجانيك نيشن",
+   "كاجو سبريد أورجانيك نيشن جاهز"
+  ]
+ },
+ {
+  "name_ar": "بافس ذرة حلوة جوديز هيرو",
+  "category": "منتجات معبأة",
+  "kcal_100g": 356.0,
+  "protein_100g": 6.67,
+  "default_g": 30,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "هيرو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Goodies sweet corn Puffs",
+   "hero Goodies sweet corn Puffs",
+   "هيرو بافس ذرة حلوة جوديز",
+   "بافس ذره حلوه جوديز هيرو",
+   "بافس ذرة حلوة جوديز هيرو جاهز"
+  ]
+ },
+ {
+  "name_ar": "تمر مصري تمرتي",
+  "category": "فاكهة",
+  "kcal_100g": 313.0,
+  "protein_100g": 2.4,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "تمرتي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Egyptian Dates",
+   "Tamaraty Egyptian Dates",
+   "تمرتي تمر مصري",
+   "تمر مصري تمرتي جاهز"
+  ]
+ },
+ {
+  "name_ar": "مشروب ليمون ونعناع ماكسي",
+  "category": "مشروبات",
+  "kcal_100g": 53.0,
+  "protein_100g": 0.0,
+  "default_g": 400,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "ماكسي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Lemon Mint Drink",
+   "Maxi Lemon Mint Drink",
+   "ماكسي مشروب ليمون ونعناع",
+   "مشروب ليمون ونعناع ماكسي جاهز"
+  ]
+ },
+ {
+  "name_ar": "جبنة بيضاء طرية رودس",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 235.0,
+  "protein_100g": 6.0,
+  "default_g": 30,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "رودس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "White Soft Cheese",
+   "Rhodes White Soft Cheese",
+   "رودس جبنة بيضاء طرية",
+   "جبنه بيضاء طريه رودس",
+   "جبنة بيضاء طرية رودس جاهز",
+   "White Soft Cheese en:White Soft Cheese"
+  ]
+ },
+ {
+  "name_ar": "شيبسي دوريتوس جبنة ناتشو",
+  "category": "منتجات معبأة",
+  "kcal_100g": 500.0,
+  "protein_100g": 7.0,
+  "default_g": 40,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "دوريتوس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "جبن الناتشو",
+   "دوريتوس جبن الناتشو",
+   "دوريتوس شيبسي جبنة ناتشو",
+   "شيبسي دوريتوس جبنه ناتشو",
+   "شيبسي دوريتوس جبنة ناتشو جاهز",
+   "جبن الناتشو Crisps"
+  ]
+ },
+ {
+  "name_ar": "جبنة البقرة الضاحكة",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 243.0,
+  "protein_100g": 7.5,
+  "default_g": 30,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "البقرة الضاحكة",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Cheese",
+   "La Vach Qui Rit Cheese",
+   "البقرة الضاحكة جبنة",
+   "جبنه البقره الضاحكه",
+   "جبنة البقرة الضاحكة جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين شوكولاتة وكراميل مملح كيب جوينج",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 410.9,
+  "protein_100g": 34.55,
+  "default_g": 55,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "كيب جوينج",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Choco Salted Caramel Protein Bar",
+   "Keep Going Choco Salted Caramel Protein Bar",
+   "كيب جوينج بار بروتين شوكولاتة وكراميل مملح",
+   "بار بروتين شوكولاته وكراميل مملح كيب جوينج",
+   "بار بروتين شوكولاتة وكراميل مملح كيب جوينج جاهز"
+  ]
+ },
+ {
+  "name_ar": "ذرة حلوة وادي فود",
+  "category": "خضروات",
+  "kcal_100g": 76.9,
+  "protein_100g": 3.08,
+  "default_g": 130,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "وادي فود",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Sweet Corn",
+   "Wadi Food Sweet Corn",
+   "وادي فود ذرة حلوة",
+   "ذره حلوه وادي فود",
+   "ذرة حلوة وادي فود جاهز"
+  ]
+ },
+ {
+  "name_ar": "رايب جهينة تمر ولوز",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 80.5,
+  "protein_100g": 2.27,
+  "default_g": 220,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "جهينة",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Rayeb Dates Almond",
+   "Juhayna Rayeb Dates Almond",
+   "جهينة رايب تمر ولوز",
+   "رايب جهينه تمر ولوز",
+   "رايب جهينة تمر ولوز جاهز"
+  ]
+ },
+ {
+  "name_ar": "مانجو مجمدة بيكو",
+  "category": "فاكهة",
+  "kcal_100g": 72.0,
+  "protein_100g": 1.0,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "raw",
+  "brand": "بيكو",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Frozen Mangos",
+   "Pico Frozen Mangos",
+   "بيكو مانجو مجمدة",
+   "مانجو مجمده بيكو"
+  ]
+ },
+ {
+  "name_ar": "واي كازين بودينج فانيليا كيب جوينج",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 343.8,
+  "protein_100g": 75.0,
+  "default_g": 32,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "كيب جوينج",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Vanilla Pudding Ultimate Casein Whey",
+   "Keep Going Vanilla Pudding Ultimate Casein Whey",
+   "كيب جوينج واي كازين بودينج فانيليا",
+   "واي كازين بودينج فانيليا كيب جوينج جاهز"
+  ]
+ },
+ {
+  "name_ar": "بياض بيض أوفو",
+  "category": "بيض",
+  "kcal_100g": 45.0,
+  "protein_100g": 8.0,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "أوفو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Egg Whites",
+   "OVO Egg Whites",
+   "أوفو بياض بيض",
+   "بياض بيض اوفو",
+   "بياض بيض أوفو جاهز"
+  ]
+ },
+ {
+  "name_ar": "ميكس جبنة مبشورة موتزاريلا ورومي دومتي",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 440.0,
+  "protein_100g": 24.0,
+  "default_g": 30,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "دومتي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Grated Cheese mix Mozzarella & Roumy",
+   "Domty Grated Cheese mix Mozzarella & Roumy",
+   "دومتي ميكس جبنة مبشورة موتزاريلا ورومي",
+   "ميكس جبنه مبشوره موتزاريلا ورومي دومتي",
+   "ميكس جبنة مبشورة موتزاريلا ورومي دومتي جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبادي يوناني مزارع دينا 5%",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 95.9,
+  "protein_100g": 6.0,
+  "default_g": 170,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "مزارع دينا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Greek Yogurt 5%",
+   "Dina Farms Greek Yogurt 5%",
+   "مزارع دينا زبادي يوناني 5%",
+   "زبادي يوناني مزارع دينا 5% جاهز"
+  ]
+ },
+ {
+  "name_ar": "بروتين صويا أيزوليت امتنان",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 390.0,
+  "protein_100g": 88.0,
+  "default_g": 30,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "امتنان",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Soy Protein Isolate",
+   "Imtenan Soy Protein Isolate",
+   "امتنان بروتين صويا أيزوليت",
+   "بروتين صويا ايزوليت امتنان",
+   "بروتين صويا أيزوليت امتنان جاهز"
+  ]
+ },
+ {
+  "name_ar": "بطاطس ستيك هاوس مجمدة فارم فريتس",
+  "category": "منتجات معبأة",
+  "kcal_100g": 121.0,
+  "protein_100g": 3.1,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "فارم فريتس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Steakhouse Fries",
+   "Farm Frites Steakhouse Fries",
+   "فارم فريتس بطاطس ستيك هاوس مجمدة",
+   "بطاطس ستيك هاوس مجمده فارم فريتس",
+   "بطاطس ستيك هاوس مجمدة فارم فريتس جاهز"
+  ]
+ },
+ {
+  "name_ar": "سردين معلب دوبيلا",
+  "category": "أسماك ومأكولات بحرية",
+  "kcal_100g": 224.0,
+  "protein_100g": 16.0,
+  "default_g": 125,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "دوبيلا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Sardine (Canned)",
+   "Dobella Sardine (Canned)",
+   "دوبيلا سردين معلب",
+   "سردين معلب دوبيلا جاهز"
+  ]
+ },
+ {
+  "name_ar": "شوربة شوفان كريمة فراخ لينو",
+  "category": "شوربة وسلطات وتسبيكات",
+  "kcal_100g": 276.9,
+  "protein_100g": 15.38,
+  "default_g": 13,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "لينو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Oat Creamy Chicken Soup",
+   "Lino Oat Creamy Chicken Soup",
+   "لينو شوربة شوفان كريمة فراخ",
+   "شوربه شوفان كريمه فراخ لينو",
+   "شوربة شوفان كريمة فراخ لينو جاهز"
+  ]
+ },
+ {
+  "name_ar": "نودلز كيلوجز",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 462.6,
+  "protein_100g": 10.0,
+  "default_g": 50,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "كيلوجز",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Kellogg's noodles",
+   "Kellogg's Kellogg's noodles",
+   "كيلوجز نودلز",
+   "نودلز كيلوجز جاهز",
+   "Kellogg's noodles Noodles"
+  ]
+ },
+ {
+  "name_ar": "فول مقشر بصوص الطماطم هارفست فودز",
+  "category": "بقوليات",
+  "kcal_100g": 147.7,
+  "protein_100g": 5.38,
+  "default_g": 130,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "هارفست فودز",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Peeled Fava Beans With Tomato Sauce",
+   "Harvest Foods Peeled Fava Beans With Tomato Sauce",
+   "هارفست فودز فول مقشر بصوص الطماطم",
+   "فول مقشر بصوص الطماطم هارفست فودز جاهز"
+  ]
+ },
+ {
+  "name_ar": "فراولة مجمدة جيفريكس",
+  "category": "فاكهة",
+  "kcal_100g": 56.0,
+  "protein_100g": 1.6,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "raw",
+  "brand": "جيفريكس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Frozen Strawberries",
+   "Givrex Frozen Strawberries",
+   "جيفريكس فراولة مجمدة",
+   "فراوله مجمده جيفريكس"
+  ]
+ },
+ {
+  "name_ar": "جبنة مطبوخة بنكهة الشيدر عمارة لاند",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 238.0,
+  "protein_100g": 5.0,
+  "default_g": 30,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "عمارة لاند",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Processed Cheese With Cheddar Flavor",
+   "Omara Land Processed Cheese With Cheddar Flavor",
+   "عمارة لاند جبنة مطبوخة بنكهة الشيدر",
+   "جبنه مطبوخه بنكهه الشيدر عماره لاند",
+   "جبنة مطبوخة بنكهة الشيدر عمارة لاند جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين زيرو دبل شوكولاتة",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 330.0,
+  "protein_100g": 32.0,
+  "default_g": 50,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "زيرو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Zero Double Chocolate Protein",
+   "Zero Zero Double Chocolate Protein",
+   "زيرو بار بروتين دبل شوكولاتة",
+   "بار بروتين زيرو دبل شوكولاته",
+   "بار بروتين زيرو دبل شوكولاتة جاهز"
+  ]
+ },
+ {
+  "name_ar": "موسلي شوكولاتة وبندق وزبيب لينو",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 390.0,
+  "protein_100g": 9.0,
+  "default_g": 40,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "لينو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Muesli Chocolate Hazelnut and Raisins",
+   "Lino Muesli Chocolate Hazelnut and Raisins",
+   "لينو موسلي شوكولاتة وبندق وزبيب",
+   "موسلي شوكولاته وبندق وزبيب لينو",
+   "موسلي شوكولاتة وبندق وزبيب لينو جاهز"
+  ]
+ },
+ {
+  "name_ar": "دريسينج سيزر إيفز",
+  "category": "منتجات معبأة",
+  "kcal_100g": 220.0,
+  "protein_100g": 0.33,
+  "default_g": 30,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "إيفز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Ceasar Dressing",
+   "eve’s Ceasar Dressing",
+   "إيفز دريسينج سيزر",
+   "دريسينج سيزر ايفز",
+   "دريسينج سيزر إيفز جاهز"
+  ]
+ },
+ {
+  "name_ar": "دقيق قمح كامل دوبيلا",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 339.0,
+  "protein_100g": 13.7,
+  "default_g": 50,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "دوبيلا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Whole Wheat Diet",
+   "Dobella Flour Whole Wheat Diet",
+   "دوبيلا دقيق قمح كامل",
+   "دقيق قمح كامل دوبيلا جاهز"
+  ]
+ },
+ {
+  "name_ar": "ساور كريم يوبوليس",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 192.0,
+  "protein_100g": 2.67,
+  "default_g": 150,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "يوبوليس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Sour Cream",
+   "Yopolis Sour Cream",
+   "يوبوليس ساور كريم",
+   "ساور كريم يوبوليس جاهز"
+  ]
+ },
+ {
+  "name_ar": "صوص حار سومطرة هاينز",
+  "category": "منتجات معبأة",
+  "kcal_100g": 73.0,
+  "protein_100g": 0.5,
+  "default_g": 10,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "هاينز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Sumatra Hot Sauce",
+   "Heinz Sumatra Hot Sauce",
+   "هاينز صوص حار سومطرة",
+   "صوص حار سومطره هاينز",
+   "صوص حار سومطرة هاينز جاهز",
+   "Sumatra Hot Sauce Hot sauces"
+  ]
+ },
+ {
+  "name_ar": "شرائح سلمون مدخن جولدن فيش",
+  "category": "أسماك ومأكولات بحرية",
+  "kcal_100g": 117.0,
+  "protein_100g": 18.0,
+  "default_g": 100,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "جولدن فيش",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Smoked Salmon Slices Sn",
+   "Golden Fish Smoked Salmon Slices Sn",
+   "جولدن فيش شرائح سلمون مدخن",
+   "شرائح سلمون مدخن جولدن فيش جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين كوكيز آند كريم كرامبل ليتشي",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 400.0,
+  "protein_100g": 30.0,
+  "default_g": 60,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ليتشي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Cookie & Cream Crumble Protein Bar",
+   "Lychee Cookie & Cream Crumble Protein Bar",
+   "ليتشي بار بروتين كوكيز آند كريم كرامبل",
+   "بار بروتين كوكيز آند كريم كرامبل ليتشي جاهز",
+   "Cookie & Cream Crumble Protein Bar Protein bars"
+  ]
+ },
+ {
+  "name_ar": "شوفان سريع أورجانيك نيشن",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 389.0,
+  "protein_100g": 13.0,
+  "default_g": 50,
+  "serving_label": null,
+  "state": "raw",
+  "brand": "أورجانيك نيشن",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Quick Oats",
+   "Organic Nation Quick Oats",
+   "أورجانيك نيشن شوفان سريع",
+   "شوفان سريع اورجانيك نيشن"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مجمدة فارم فريتس",
+  "category": "منتجات معبأة",
+  "kcal_100g": 92.0,
+  "protein_100g": 6.2,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "فارم فريتس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Spoonful Fries",
+   "Farm Frites Spoonful Fries",
+   "فارم فريتس بطاطس مجمدة",
+   "بطاطس مجمده فارم فريتس",
+   "بطاطس مجمدة فارم فريتس جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبدة فول سوداني توب فاليو",
+  "category": "مكسرات وبذور",
+  "kcal_100g": 600.0,
+  "protein_100g": 28.21,
+  "default_g": 28,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "توب فاليو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Peanut Butter",
+   "Top Value Peanut Butter",
+   "توب فاليو زبدة فول سوداني",
+   "زبده فول سوداني توب فاليو",
+   "زبدة فول سوداني توب فاليو جاهز"
+  ]
+ },
+ {
+  "name_ar": "بسكويت قمح وشوفان بدون سكر بيسك لايت",
+  "category": "حلويات",
+  "kcal_100g": 321.0,
+  "protein_100g": 9.0,
+  "default_g": 30,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "بيسك لايت",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Sugar Free Wheat and Oat Biscuits",
+   "Bisk Light Sugar Free Wheat and Oat Biscuits",
+   "بيسك لايت بسكويت قمح وشوفان بدون سكر",
+   "بسكويت قمح وشوفان بدون سكر بيسك لايت جاهز"
+  ]
+ },
+ {
+  "name_ar": "شيبسي بيج شيبس ملح هيمالايا",
+  "category": "منتجات معبأة",
+  "kcal_100g": 522.0,
+  "protein_100g": 7.0,
+  "default_g": 40,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "بيج شيبس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Big Chips شيبسي بيج شيبس ملح هيمالايا",
+   "بيج شيبس شيبسي ملح هيمالايا",
+   "شيبسي بيج شيبس ملح هيمالايا جاهز"
+  ]
+ },
+ {
+  "name_ar": "دقيق رز هيفن جاردنز",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 375.0,
+  "protein_100g": 7.5,
+  "default_g": 40,
+  "serving_label": null,
+  "state": "raw",
+  "brand": "هيفن جاردنز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Rice Flour",
+   "Heaven Gardens Rice Flour",
+   "هيفن جاردنز دقيق رز"
+  ]
+ },
+ {
+  "name_ar": "ميكس قهوة بونجورنو",
+  "category": "مشروبات",
+  "kcal_100g": 516.7,
+  "protein_100g": 4.17,
+  "default_g": 12,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "بونجورنو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Coffee Mix",
+   "Bonjorno Coffee Mix",
+   "بونجورنو ميكس قهوة",
+   "ميكس قهوه بونجورنو",
+   "ميكس قهوة بونجورنو جاهز"
+  ]
+ },
+ {
+  "name_ar": "خضار مشكل مجمد للشوربة السنبلة",
+  "category": "خضروات",
+  "kcal_100g": 60.0,
+  "protein_100g": 2.0,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "raw",
+  "brand": "السنبلة",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Frozen Mixed Veggies For Soup",
+   "Sunbulah Frozen Mixed Veggies For Soup",
+   "السنبلة خضار مشكل مجمد للشوربة",
+   "خضار مشكل مجمد للشوربه السنبله"
+  ]
+ },
+ {
+  "name_ar": "ماك آند تشيز ساور كريم وبصل جولدن بريز",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 352.7,
+  "protein_100g": 16.93,
+  "default_g": 70.9,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "جولدن بريز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Mac & Cheese: Sour Cream and Onipn",
+   "Golden Breeze Mac & Cheese: Sour Cream and Onipn",
+   "جولدن بريز ماك آند تشيز ساور كريم وبصل",
+   "ماك آند تشيز ساور كريم وبصل جولدن بريز جاهز"
+  ]
+ },
+ {
+  "name_ar": "لبنة سارة جار",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 94.3,
+  "protein_100g": 9.0,
+  "default_g": 100,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "سارة جار",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Labneh",
+   "Sara's Jar Labneh",
+   "سارة جار لبنة",
+   "لبنه ساره جار",
+   "لبنة سارة جار جاهز"
+  ]
+ },
+ {
+  "name_ar": "صوص رانش باللبن الرايب جود فرانس",
+  "category": "منتجات معبأة",
+  "kcal_100g": 427.0,
+  "protein_100g": 3.0,
+  "default_g": 15,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "جود فرانس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Buttermilk Ranch Sauce",
+   "Good France Buttermilk Ranch Sauce",
+   "جود فرانس صوص رانش باللبن الرايب",
+   "صوص رانش باللبن الرايب جود فرانس جاهز"
+  ]
+ },
+ {
+  "name_ar": "عيش فينو قمح كامل ريتش بيك",
+  "category": "خبز ومخبوزات",
+  "kcal_100g": 283.3,
+  "protein_100g": 10.0,
+  "default_g": 60,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ريتش بيك",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Whole Wheat Fino Bread",
+   "Rich Bake Whole Wheat Fino Bread",
+   "ريتش بيك عيش فينو قمح كامل",
+   "عيش فينو قمح كامل ريتش بيك جاهز"
+  ]
+ },
+ {
+  "name_ar": "تونة شرائح بالليمون دولفين",
+  "category": "أسماك ومأكولات بحرية",
+  "kcal_100g": 151.0,
+  "protein_100g": 25.0,
+  "default_g": 100,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "دولفين",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Slices With Lemon",
+   "Dolphin Slices With Lemon",
+   "دولفين تونة شرائح بالليمون",
+   "تونه شرائح بالليمون دولفين",
+   "تونة شرائح بالليمون دولفين جاهز"
+  ]
+ },
+ {
+  "name_ar": "شيتوس كرانشي حار نار",
+  "category": "منتجات معبأة",
+  "kcal_100g": 570.0,
+  "protein_100g": 5.0,
+  "default_g": 40,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "شيتوس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Cheetos شيتوس كرانشي حار نار",
+   "شيتوس كرانشي حار نار جاهز",
+   "شيتوس كرانشي حار نار معبأ",
+   "منتج شيتوس كرانشي حار نار"
+  ]
+ },
+ {
+  "name_ar": "شيبسي بيج شيبس ليمون حلو",
+  "category": "منتجات معبأة",
+  "kcal_100g": 500.0,
+  "protein_100g": 10.0,
+  "default_g": 40,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "بيج شيبس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Big Chips",
+   "Sweet Lemon Big Chips",
+   "شيبسي بيج شيبس ليمون حلو جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين شوكو تشيب فادج كيب جوينج",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 410.9,
+  "protein_100g": 32.73,
+  "default_g": 55,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "كيب جوينج",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Choco Chip Fudge",
+   "Keep Going Choco Chip Fudge",
+   "كيب جوينج بار بروتين شوكو تشيب فادج",
+   "بار بروتين شوكو تشيب فادج كيب جوينج جاهز"
+  ]
+ },
+ {
+  "name_ar": "فراخ ناشفيل حارة تمري",
+  "category": "دواجن",
+  "kcal_100g": 169.0,
+  "protein_100g": 16.7,
+  "default_g": 100,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "تمري",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Nashville Hot Chicken",
+   "Temry Nashville Hot Chicken",
+   "تمري فراخ ناشفيل حارة",
+   "فراخ ناشفيل حاره تمري",
+   "فراخ ناشفيل حارة تمري جاهز"
+  ]
+ },
+ {
+  "name_ar": "شوكولاتة بيضاء كاجو بدون سكر سويتانا",
+  "category": "حلويات",
+  "kcal_100g": 317.1,
+  "protein_100g": 5.06,
+  "default_g": 35,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "سويتانا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "White Chocolate Cashew (SF)",
+   "Sweetana White Chocolate Cashew (SF)",
+   "سويتانا شوكولاتة بيضاء كاجو بدون سكر",
+   "شوكولاته بيضاء كاجو بدون سكر سويتانا",
+   "شوكولاتة بيضاء كاجو بدون سكر سويتانا جاهز"
+  ]
+ },
+ {
+  "name_ar": "عسل هيرو",
+  "category": "حلويات",
+  "kcal_100g": 328.0,
+  "protein_100g": 0.0,
+  "default_g": 30,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "هيرو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Cirrus Honey",
+   "Hero Cirrus Honey",
+   "هيرو عسل",
+   "عسل هيرو جاهز"
+  ]
+ },
+ {
+  "name_ar": "شوفان بروتين كاي تفاح أخضر",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 365.0,
+  "protein_100g": 30.0,
+  "default_g": 300,
+  "serving_label": null,
+  "state": "raw",
+  "brand": "كاي",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Kayy high protien oats green apple flavor",
+   "Katy Kayy high protien oats green apple flavor",
+   "شوفان بروتين كاي تفاح اخضر",
+   "Kayy high protien oats green apple flavor Dietary supplements"
+  ]
+ },
+ {
+  "name_ar": "ستيك آيس كريم كوكيز آند كريم وندرفيل",
+  "category": "حلويات",
+  "kcal_100g": 200.6,
+  "protein_100g": 3.33,
+  "default_g": 90,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "وندرفيل",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Cookies & Cream Ice Cream Stick",
+   "Wonderville Cookies & Cream Ice Cream Stick",
+   "وندرفيل ستيك آيس كريم كوكيز آند كريم",
+   "ستيك آيس كريم كوكيز آند كريم وندرفيل جاهز"
+  ]
+ },
+ {
+  "name_ar": "واي بروتين شوكولاتة وكراميل ماي بروتين",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 412.0,
+  "protein_100g": 76.0,
+  "default_g": 25,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ماي بروتين",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Impact Whey Protein Chocolate Caramel",
+   "MYPROTEIN Impact Whey Protein Chocolate Caramel",
+   "ماي بروتين واي بروتين شوكولاتة وكراميل",
+   "واي بروتين شوكولاته وكراميل ماي بروتين",
+   "واي بروتين شوكولاتة وكراميل ماي بروتين جاهز"
+  ]
+ },
+ {
+  "name_ar": "ستريبس فراخ حار أطياب",
+  "category": "دواجن",
+  "kcal_100g": 209.0,
+  "protein_100g": 15.0,
+  "default_g": 100,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "أطياب",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Spicy Chicken Stripes",
+   "Atyab Spicy Chicken Stripes",
+   "أطياب ستريبس فراخ حار",
+   "ستريبس فراخ حار اطياب",
+   "ستريبس فراخ حار أطياب جاهز"
+  ]
+ },
+ {
+  "name_ar": "سبريد تمر بالقرفة أبو عوف",
+  "category": "حلويات",
+  "kcal_100g": 221.3,
+  "protein_100g": 4.67,
+  "default_g": 15,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "أبو عوف",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Date Spread Cinnamon",
+   "Abu Auf Date Spread Cinnamon",
+   "أبو عوف سبريد تمر بالقرفة",
+   "سبريد تمر بالقرفه ابو عوف",
+   "سبريد تمر بالقرفة أبو عوف جاهز",
+   "Date Spread Cinnamon Artisan jams"
+  ]
+ },
+ {
+  "name_ar": "كرات لحم يوميزينج",
+  "category": "لحوم حمراء",
+  "kcal_100g": 176.0,
+  "protein_100g": 13.73,
+  "default_g": 100,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "يوميزينج",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Meatballs",
+   "Yumazing Meatballs",
+   "يوميزينج كرات لحم",
+   "كرات لحم يوميزينج جاهز"
+  ]
+ },
+ {
+  "name_ar": "واي أيزوليت فراولة كيب جوينج",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 375.0,
+  "protein_100g": 84.38,
+  "default_g": 32,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "كيب جوينج",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Strawberry Chunks Whey Isolate+",
+   "Keep Going Strawberry Chunks Whey Isolate+",
+   "كيب جوينج واي أيزوليت فراولة",
+   "واي ايزوليت فراوله كيب جوينج",
+   "واي أيزوليت فراولة كيب جوينج جاهز"
+  ]
+ },
+ {
+  "name_ar": "حلقات بصل أوليو",
+  "category": "منتجات معبأة",
+  "kcal_100g": 234.5,
+  "protein_100g": 4.2,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "أوليو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Onion Rings",
+   "Olio Onion Rings",
+   "أوليو حلقات بصل",
+   "حلقات بصل اوليو",
+   "حلقات بصل أوليو جاهز"
+  ]
+ },
+ {
+  "name_ar": "كورن فليكس تيميز",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 368.0,
+  "protein_100g": 8.0,
+  "default_g": 25,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "تيميز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Corn Flakes",
+   "Temmy's Corn Flakes",
+   "تيميز كورن فليكس",
+   "كورن فليكس تيميز جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبادي مانجو جهينة",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 92.2,
+  "protein_100g": 6.67,
+  "default_g": 180,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "جهينة",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Mango Yogurt",
+   "Juhauna Mango Yogurt",
+   "جهينة زبادي مانجو",
+   "زبادي مانجو جهينه",
+   "زبادي مانجو جهينة جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين تارت فراولة إيفولف",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 434.3,
+  "protein_100g": 27.14,
+  "default_g": 70,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "إيفولف",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Strawberry Tart Protein Bar",
+   "Evolve Strawberry Tart Protein Bar",
+   "إيفولف بار بروتين تارت فراولة",
+   "بار بروتين تارت فراوله ايفولف",
+   "بار بروتين تارت فراولة إيفولف جاهز"
+  ]
+ },
+ {
+  "name_ar": "لحم بطن سلمون مطبوخ حار أبو السيد",
+  "category": "أسماك ومأكولات بحرية",
+  "kcal_100g": 160.0,
+  "protein_100g": 17.68,
+  "default_g": 125,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "أبو السيد",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Cooked Salmon Belly Meat with Bones Spicy",
+   "Abo El Seed Cooked Salmon Belly Meat with Bones Spicy",
+   "أبو السيد لحم بطن سلمون مطبوخ حار",
+   "لحم بطن سلمون مطبوخ حار ابو السيد",
+   "لحم بطن سلمون مطبوخ حار أبو السيد جاهز"
+  ]
+ },
+ {
+  "name_ar": "جبنة لايت أفانتي",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 160.0,
+  "protein_100g": 10.7,
+  "default_g": 30,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "أفانتي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Cheese Light",
+   "Avanti Cheese Light",
+   "أفانتي جبنة لايت",
+   "جبنه لايت افانتي",
+   "جبنة لايت أفانتي جاهز"
+  ]
+ },
+ {
+  "name_ar": "شيبسي بروتين بالانس لحمة",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 400.0,
+  "protein_100g": 28.57,
+  "default_g": 35,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "بالانس",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "بلانس سيتوش لحمه",
+   "Balance بلانس سيتوش لحمه",
+   "بالانس شيبسي بروتين لحمة",
+   "شيبسي بروتين بالانس لحمه",
+   "شيبسي بروتين بالانس لحمة جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار كيتو لوز هيلثي آند تيستي",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 396.7,
+  "protein_100g": 11.67,
+  "default_g": 60,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "هيلثي آند تيستي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Keto Bar Almond",
+   "Healthy and Tasty Keto Bar Almond",
+   "هيلثي آند تيستي بار كيتو لوز",
+   "بار كيتو لوز هيلثي آند تيستي جاهز"
+  ]
+ },
+ {
+  "name_ar": "صوص باربكيو جود فرانس",
+  "category": "منتجات معبأة",
+  "kcal_100g": 111.0,
+  "protein_100g": 1.0,
+  "default_g": 15,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "جود فرانس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "BBQ Sauce",
+   "Good France BBQ Sauce",
+   "جود فرانس صوص باربكيو",
+   "صوص باربكيو جود فرانس جاهز"
+  ]
+ },
+ {
+  "name_ar": "بريتزل شطة وليمون لايف جرين",
+  "category": "منتجات معبأة",
+  "kcal_100g": 378.6,
+  "protein_100g": 10.71,
+  "default_g": 28,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "لايف جرين",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Pretzels Chili $ Lemon Falvor",
+   "Live Green Pretzels Chili $ Lemon Falvor",
+   "لايف جرين بريتزل شطة وليمون",
+   "بريتزل شطه وليمون لايف جرين",
+   "بريتزل شطة وليمون لايف جرين جاهز"
+  ]
+ },
+ {
+  "name_ar": "تمر سيا جلاس",
+  "category": "فاكهة",
+  "kcal_100g": 357.0,
+  "protein_100g": 4.27,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "سيا جلاس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Dates",
+   "SIA Glass Dates",
+   "سيا جلاس تمر",
+   "تمر سيا جلاس جاهز"
+  ]
+ },
+ {
+  "name_ar": "فورنو شيبسي جبنة فرنساوي",
+  "category": "منتجات معبأة",
+  "kcal_100g": 430.0,
+  "protein_100g": 6.0,
+  "default_g": 40,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "شيبسي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Forno French Cheese",
+   "شيبسي Forno French Cheese",
+   "شيبسي فورنو جبنة فرنساوي",
+   "فورنو شيبسي جبنه فرنساوي",
+   "فورنو شيبسي جبنة فرنساوي جاهز"
+  ]
+ },
+ {
+  "name_ar": "صوص تكساس هيلثي زيرو",
+  "category": "منتجات معبأة",
+  "kcal_100g": 187.4,
+  "protein_100g": 0.15,
+  "default_g": 20,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "هيلثي زيرو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Texas Sauce",
+   "Healthy Zero Texas Sauce",
+   "هيلثي زيرو صوص تكساس",
+   "صوص تكساس هيلثي زيرو جاهز"
+  ]
+ },
+ {
+  "name_ar": "مشروب عنب أحمر راوخ",
+  "category": "مشروبات",
+  "kcal_100g": 67.0,
+  "protein_100g": 0.5,
+  "default_g": 250,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "راوخ",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Red Grape Drink",
+   "Rauch Red Grape Drink",
+   "راوخ مشروب عنب أحمر",
+   "مشروب عنب احمر راوخ",
+   "مشروب عنب أحمر راوخ جاهز"
+  ]
+ },
+ {
+  "name_ar": "فستق جولدن ناتس",
+  "category": "مكسرات وبذور",
+  "kcal_100g": 557.0,
+  "protein_100g": 20.61,
+  "default_g": 30,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "جولدن ناتس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "فسدق",
+   "Golden Nuts فسدق",
+   "فستق جولدن ناتس جاهز"
+  ]
+ },
+ {
+  "name_ar": "شوكولاتة دارك ليندت",
+  "category": "حلويات",
+  "kcal_100g": 634.0,
+  "protein_100g": 6.6,
+  "default_g": 13,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ليندت",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Cioccolato fondente",
+   "Lindt Cioccolato fondente",
+   "ليندت شوكولاتة دارك",
+   "شوكولاته دارك ليندت",
+   "شوكولاتة دارك ليندت جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبادي يوناني مانجو وباشن فروت المراعي",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 92.9,
+  "protein_100g": 4.71,
+  "default_g": 170,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "المراعي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Mango & Passion Fruit Greek Yogurt",
+   "المراعي Mango & Passion Fruit Greek Yogurt",
+   "المراعي زبادي يوناني مانجو وباشن فروت",
+   "زبادي يوناني مانجو وباشن فروت المراعي جاهز"
+  ]
+ },
+ {
+  "name_ar": "مكرونة سميد بصوص الضحى",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 407.6,
+  "protein_100g": 10.87,
+  "default_g": 92,
+  "serving_label": null,
+  "state": "raw",
+  "brand": "الضحى",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Semolina pasta + Sauce",
+   "ALDoha Semolina pasta + Sauce",
+   "الضحى مكرونة سميد بصوص",
+   "مكرونه سميد بصوص الضحى"
+  ]
+ },
+ {
+  "name_ar": "تورتيلا دقيق قمح راب آند رول",
+  "category": "خبز ومخبوزات",
+  "kcal_100g": 320.0,
+  "protein_100g": 8.0,
+  "default_g": 60,
+  "serving_label": "قطعة",
+  "state": "raw",
+  "brand": "راب آند رول",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Wheat Flour Tortilla",
+   "Wrap & Roll Wheat Flour Tortilla",
+   "راب آند رول تورتيلا دقيق قمح"
+  ]
+ },
+ {
+  "name_ar": "شوكولاتة دارك بالقهوة كورونا",
+  "category": "حلويات",
+  "kcal_100g": 516.0,
+  "protein_100g": 4.0,
+  "default_g": 40,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "كورونا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Dark Chocolate Bar with Coffee",
+   "Corona Dark Chocolate Bar with Coffee",
+   "كورونا شوكولاتة دارك بالقهوة",
+   "شوكولاته دارك بالقهوه كورونا",
+   "شوكولاتة دارك بالقهوة كورونا جاهز"
+  ]
+ },
+ {
+  "name_ar": "فول سادة حدائق كاليفورنيا",
+  "category": "بقوليات",
+  "kcal_100g": 65.0,
+  "protein_100g": 9.0,
+  "default_g": 100,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "حدائق كاليفورنيا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Plain Fava Beans",
+   "California Garden Plain Fava Beans",
+   "حدائق كاليفورنيا فول سادة",
+   "فول ساده حدائق كاليفورنيا",
+   "فول سادة حدائق كاليفورنيا جاهز"
+  ]
+ },
+ {
+  "name_ar": "مربى تفاح وقرفة سانت دالفور",
+  "category": "حلويات",
+  "kcal_100g": 203.0,
+  "protein_100g": 0.0,
+  "default_g": 30,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "سانت دالفور",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Apple and Cinnamon Jam",
+   "St. Dalfour Apple and Cinnamon Jam",
+   "مربى تفاح وقرفه سانت دالفور",
+   "مربى تفاح وقرفة سانت دالفور جاهز"
+  ]
+ },
+ {
+  "name_ar": "عسل البرسيم والزهور مرام",
+  "category": "حلويات",
+  "kcal_100g": 332.0,
+  "protein_100g": 1.0,
+  "default_g": 20,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "مرام",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Alfalfa Honey and Flowers",
+   "Maram Alfalfa Honey and Flowers",
+   "مرام عسل البرسيم والزهور",
+   "عسل البرسيم والزهور مرام جاهز"
+  ]
+ },
+ {
+  "name_ar": "كرات سناك فواكه ومكسرات دولتشي فيتا",
+  "category": "حلويات",
+  "kcal_100g": 347.0,
+  "protein_100g": 6.8,
+  "default_g": 40,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "دولتشي فيتا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Fruits & Nuts Snack Balls",
+   "Dolce Vita Fruits & Nuts Snack Balls",
+   "دولتشي فيتا كرات سناك فواكه ومكسرات",
+   "كرات سناك فواكه ومكسرات دولتشي فيتا جاهز"
+  ]
+ },
+ {
+  "name_ar": "شيبسي بروتين بالانس جبنة ترافل وعسل",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 400.0,
+  "protein_100g": 28.57,
+  "default_g": 35,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "بالانس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "بلانس شيتوس جينه ترافيل وعسل",
+   "Egypt Foods بلانس شيتوس جينه ترافيل وعسل",
+   "شيبسي بروتين بالانس جبنه ترافل وعسل",
+   "شيبسي بروتين بالانس جبنة ترافل وعسل جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبدة فول سوداني كرانشي آدامز جاردن",
+  "category": "مكسرات وبذور",
+  "kcal_100g": 625.0,
+  "protein_100g": 25.0,
+  "default_g": 32,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "آدامز جاردن",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Peanut Butter (Crunchy)",
+   "Adams Gardem Peanut Butter (Crunchy)",
+   "آدامز جاردن زبدة فول سوداني كرانشي",
+   "زبده فول سوداني كرانشي آدامز جاردن",
+   "زبدة فول سوداني كرانشي آدامز جاردن جاهز"
+  ]
+ },
+ {
+  "name_ar": "رز بلبن الأصدقاء",
+  "category": "حلويات",
+  "kcal_100g": 124.5,
+  "protein_100g": 2.73,
+  "default_g": 200,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "الأصدقاء",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Rice Pudding",
+   "Al Asdekaa Rice Pudding",
+   "الأصدقاء رز بلبن",
+   "رز بلبن الاصدقاء",
+   "رز بلبن الأصدقاء جاهز"
+  ]
+ },
+ {
+  "name_ar": "شوكولاتة ساخنة سويس",
+  "category": "مشروبات",
+  "kcal_100g": 345.0,
+  "protein_100g": 5.0,
+  "default_g": 20,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "سويس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Chocolate Quente",
+   "SUISSE Chocolate Quente",
+   "شوكولاته ساخنه سويس",
+   "شوكولاتة ساخنة سويس جاهز"
+  ]
+ },
+ {
+  "name_ar": "مشروب بينا كولادا جوز هند المراعي",
+  "category": "مشروبات",
+  "kcal_100g": 80.0,
+  "protein_100g": 2.3,
+  "default_g": 425,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "المراعي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Piña Colada Coconut",
+   "Almarai Piña Colada Coconut",
+   "المراعي مشروب بينا كولادا جوز هند",
+   "مشروب بينا كولادا جوز هند المراعي جاهز"
+  ]
+ },
+ {
+  "name_ar": "مشروب غازي أناناس جولد شويبس",
+  "category": "مشروبات",
+  "kcal_100g": 56.0,
+  "protein_100g": 0.0,
+  "default_g": 320,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "شويبس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Premium Sparkling Gold Pineapple",
+   "Schweppes Premium Sparkling Gold Pineapple",
+   "شويبس مشروب غازي أناناس جولد",
+   "مشروب غازي اناناس جولد شويبس",
+   "مشروب غازي أناناس جولد شويبس جاهز"
+  ]
+ },
+ {
+  "name_ar": "فول بالليمون المخلل والعصفر هارفست",
+  "category": "بقوليات",
+  "kcal_100g": 92.3,
+  "protein_100g": 5.38,
+  "default_g": 130,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "هارفست",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Fava Beans With Picked Lemon And Safflower",
+   "Harvest Fava Beans With Picked Lemon And Safflower",
+   "هارفست فول بالليمون المخلل والعصفر",
+   "فول بالليمون المخلل والعصفر هارفست جاهز"
+  ]
+ },
+ {
+  "name_ar": "فول سعودي",
+  "category": "بقوليات",
+  "kcal_100g": 76.9,
+  "protein_100g": 4.62,
+  "default_g": 130,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "سعودي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Fava Beans",
+   "Seoudi Fava Beans",
+   "سعودي فول",
+   "فول سعودي جاهز"
+  ]
+ },
+ {
+  "name_ar": "شيبسي بطاطس كيتل هالبينو رو",
+  "category": "منتجات معبأة",
+  "kcal_100g": 510.0,
+  "protein_100g": 7.33,
+  "default_g": 45,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "رو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Kettle Cooked Potatoes Jalapeno",
+   "Raw Kettle Cooked Potatoes Jalapeno",
+   "رو شيبسي بطاطس كيتل هالبينو",
+   "شيبسي بطاطس كيتل هالبينو رو جاهز"
+  ]
+ },
+ {
+  "name_ar": "مقرمشات سويت تشيلي ببودرة البازلاء هالو",
+  "category": "منتجات معبأة",
+  "kcal_100g": 406.0,
+  "protein_100g": 11.0,
+  "default_g": 50,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "هالو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Sweet Chili Crackers chips rich in Pea powder",
+   "Halo Sweet Chili Crackers chips rich in Pea powder",
+   "هالو مقرمشات سويت تشيلي ببودرة البازلاء",
+   "مقرمشات سويت تشيلي ببودره البازلاء هالو",
+   "مقرمشات سويت تشيلي ببودرة البازلاء هالو جاهز"
+  ]
+ },
+ {
+  "name_ar": "شوكولاتة بيضاء نيبلز ماكفيتيز",
+  "category": "حلويات",
+  "kcal_100g": 512.0,
+  "protein_100g": 5.9,
+  "default_g": 40,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ماكفيتيز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Nibbles White Chocolate",
+   "McVitie's Nibbles White Chocolate",
+   "ماكفيتيز شوكولاتة بيضاء نيبلز",
+   "شوكولاته بيضاء نيبلز ماكفيتيز",
+   "شوكولاتة بيضاء نيبلز ماكفيتيز جاهز"
+  ]
+ },
+ {
+  "name_ar": "آيس كريم فانيليا فرنساوي مزارع دينا",
+  "category": "حلويات",
+  "kcal_100g": 116.7,
+  "protein_100g": 2.4,
+  "default_g": 150,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "مزارع دينا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "French Vanilla",
+   "DINA FARMS French Vanilla",
+   "مزارع دينا آيس كريم فانيليا فرنساوي",
+   "آيس كريم فانيليا فرنساوي مزارع دينا جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين ميلتي كراميل مملح وكريمة إيفولف نيوتريشن",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 370.0,
+  "protein_100g": 31.5,
+  "default_g": 60,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "إيفولف نيوتريشن",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Melty Protein Bar Salted Caramel Cream",
+   "Evolve Nutrition Melty Protein Bar Salted Caramel Cream",
+   "إيفولف نيوتريشن بار بروتين ميلتي كراميل مملح وكريمة",
+   "بار بروتين ميلتي كراميل مملح وكريمه ايفولف نيوتريشن",
+   "بار بروتين ميلتي كراميل مملح وكريمة إيفولف نيوتريشن جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين ميلتي كوكيز آند كريم إيفولف نيوتريشن",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 363.5,
+  "protein_100g": 31.5,
+  "default_g": 60,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "إيفولف نيوتريشن",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Melty Protein Bar “cream Of Cookies”",
+   "Evolve Nutrition Melty Protein Bar “cream Of Cookies”",
+   "إيفولف نيوتريشن بار بروتين ميلتي كوكيز آند كريم",
+   "بار بروتين ميلتي كوكيز آند كريم ايفولف نيوتريشن",
+   "بار بروتين ميلتي كوكيز آند كريم إيفولف نيوتريشن جاهز"
+  ]
+ },
+ {
+  "name_ar": "مشروب طاقة ريد بول خوخ أبيض",
+  "category": "مشروبات",
+  "kcal_100g": 45.0,
+  "protein_100g": 0.0,
+  "default_g": 250,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "ريد بول",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "White Peach",
+   "Redbull White Peach",
+   "ريد بول مشروب طاقة خوخ أبيض",
+   "مشروب طاقه ريد بول خوخ ابيض",
+   "مشروب طاقة ريد بول خوخ أبيض جاهز"
+  ]
+ },
+ {
+  "name_ar": "توت أزرق مجمد النعيم",
+  "category": "فاكهة",
+  "kcal_100g": 57.0,
+  "protein_100g": 0.7,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "raw",
+  "brand": "النعيم",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Frozen Blueberry",
+   "Al Naeem Frozen Blueberry",
+   "النعيم توت أزرق مجمد",
+   "توت ازرق مجمد النعيم"
+  ]
+ },
+ {
+  "name_ar": "فشار سموتشي بوبين هارتس",
+  "category": "منتجات معبأة",
+  "kcal_100g": 206.2,
+  "protein_100g": 2.5,
+  "default_g": 32,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "بوبين هارتس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Smoochy Popcorn",
+   "Poppin Hearts Smoochy Popcorn",
+   "بوبين هارتس فشار سموتشي",
+   "فشار سموتشي بوبين هارتس جاهز"
+  ]
+ },
+ {
+  "name_ar": "صدور ديك رومي بالبابريكا فريش فارم",
+  "category": "دواجن",
+  "kcal_100g": 109.0,
+  "protein_100g": 21.0,
+  "default_g": 150,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "فريش فارم",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Paprika Turkey Lobes",
+   "Fresh Farm Paprika Turkey Lobes",
+   "فريش فارم صدور ديك رومي بالبابريكا",
+   "صدور ديك رومي بالبابريكا فريش فارم جاهز"
+  ]
+ },
+ {
+  "name_ar": "لبن مكثف محلى رينبو",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 311.0,
+  "protein_100g": 5.6,
+  "default_g": 30,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "رينبو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Sweetened Condensed Milk",
+   "Rainbow Sweetened Condensed Milk",
+   "رينبو لبن مكثف محلى",
+   "لبن مكثف محلى رينبو جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين ميني براوني شوكولاتة دارك ريفويل",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 368.2,
+  "protein_100g": 31.82,
+  "default_g": 22,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ريفويل",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Dark Chocolate Brownies Mini Protein Bar",
+   "Refuel Dark Chocolate Brownies Mini Protein Bar",
+   "ريفويل بار بروتين ميني براوني شوكولاتة دارك",
+   "بار بروتين ميني براوني شوكولاته دارك ريفويل",
+   "بار بروتين ميني براوني شوكولاتة دارك ريفويل جاهز"
+  ]
+ },
+ {
+  "name_ar": "سندوتش جبنة كريمي لايت بخبز الحبة الكاملة دومتي",
+  "category": "منتجات معبأة",
+  "kcal_100g": 222.1,
+  "protein_100g": 13.0,
+  "default_g": 70,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "دومتي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "دومتي سندوتش جبنة كريمي لايت بخبز الحبة الكاملة",
+   "Domty دومتي سندوتش جبنة كريمي لايت بخبز الحبة الكاملة",
+   "سندوتش جبنه كريمي لايت بخبز الحبه الكامله دومتي",
+   "سندوتش جبنة كريمي لايت بخبز الحبة الكاملة دومتي جاهز"
+  ]
+ },
+ {
+  "name_ar": "جيلي فراولة بدون سكر كوكس",
+  "category": "حلويات",
+  "kcal_100g": 6.4,
+  "protein_100g": 1.52,
+  "default_g": 125,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "كوكس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Strawberry Jelly Sugar Free",
+   "Cook’s Strawberry Jelly Sugar Free",
+   "كوكس جيلي فراولة بدون سكر",
+   "جيلي فراوله بدون سكر كوكس",
+   "جيلي فراولة بدون سكر كوكس جاهز"
+  ]
+ },
+ {
+  "name_ar": "كابتشينو فانيليا بونجورنو",
+  "category": "مشروبات",
+  "kcal_100g": 450.0,
+  "protein_100g": 8.57,
+  "default_g": 14,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "بونجورنو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Cappuccino Vanilla",
+   "Bonjorno Cafe Cappuccino Vanilla",
+   "بونجورنو كابتشينو فانيليا",
+   "كابتشينو فانيليا بونجورنو جاهز"
+  ]
+ },
+ {
+  "name_ar": "سمن نباتي جنة",
+  "category": "زيوت ودهون",
+  "kcal_100g": 900.0,
+  "protein_100g": 0.0,
+  "default_g": 10,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "جنَّة",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "سمن نباتي",
+   "جنَّة سمن نباتي",
+   "جنَّة سمن نباتي جنة",
+   "سمن نباتي جنه",
+   "سمن نباتي جنة جاهز"
+  ]
+ },
+ {
+  "name_ar": "دقيق شوفان هيلثي ميل",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 400.0,
+  "protein_100g": 16.0,
+  "default_g": 50,
+  "serving_label": null,
+  "state": "raw",
+  "brand": "هيلثي ميل",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Oat Flour",
+   "Healthy Mill Oat Flour",
+   "هيلثي ميل دقيق شوفان"
+  ]
+ },
+ {
+  "name_ar": "مياه جوز هند لمار",
+  "category": "مشروبات",
+  "kcal_100g": 20.0,
+  "protein_100g": 0.14,
+  "default_g": 100,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "لمار",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Aqua Coconut Water",
+   "Lamar Aqua Coconut Water",
+   "لمار مياه جوز هند",
+   "مياه جوز هند لمار جاهز"
+  ]
+ },
+ {
+  "name_ar": "كوكاكولا زيرو",
+  "category": "مشروبات",
+  "kcal_100g": 0.8,
+  "protein_100g": 0.0,
+  "default_g": 250,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "كوكاكولا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Coca-Cola Zero Sugar",
+   "Coca-Cola Coca-Cola Zero Sugar",
+   "كوكاكولا زيرو جاهز"
+  ]
+ },
+ {
+  "name_ar": "شوكولاتة ليندور ليندت",
+  "category": "حلويات",
+  "kcal_100g": 623.0,
+  "protein_100g": 4.9,
+  "default_g": 40,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ليندت",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "lindt lindor",
+   "Lindt lindt lindor",
+   "ليندت شوكولاتة ليندور",
+   "شوكولاته ليندور ليندت",
+   "شوكولاتة ليندور ليندت جاهز"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين لوتس برو بروتين",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 320.0,
+  "protein_100g": 33.33,
+  "default_g": 60,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "برو بروتين",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Lotus High Protein Bar",
+   "Pro Protein Lotus High Protein Bar",
+   "برو بروتين بار بروتين لوتس",
+   "بار بروتين لوتس برو بروتين جاهز"
+  ]
+ },
+ {
+  "name_ar": "صدور ديك رومي مدخن سادة مفازة",
+  "category": "دواجن",
+  "kcal_100g": 121.0,
+  "protein_100g": 19.0,
+  "default_g": 150,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "مفازة",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Smoked Turkey Lobes Plain",
+   "Mafaza Smoked Turkey Lobes Plain",
+   "مفازة صدور ديك رومي مدخن سادة",
+   "صدور ديك رومي مدخن ساده مفازه",
+   "صدور ديك رومي مدخن سادة مفازة جاهز"
+  ]
+ },
+ {
+  "name_ar": "شيبسي كرانشي ليمون وشطة",
+  "category": "منتجات معبأة",
+  "kcal_100g": 500.0,
+  "protein_100g": 8.0,
+  "default_g": 40,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "كرانشي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Lemon & Chille",
+   "Crunchy Lemon & Chille",
+   "كرانشي شيبسي ليمون وشطة",
+   "شيبسي كرانشي ليمون وشطه",
+   "شيبسي كرانشي ليمون وشطة جاهز"
+  ]
+ },
+ {
+  "name_ar": "صوص صويا غامق هاداي",
+  "category": "منتجات معبأة",
+  "kcal_100g": 31.9,
+  "protein_100g": 3.33,
+  "default_g": 15,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "هاداي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "صلصة الصويا صوص الغامق",
+   "Haday صلصة الصويا صوص الغامق",
+   "هاداي صوص صويا غامق",
+   "صوص صويا غامق هاداي جاهز"
+  ]
+ },
+ {
+  "name_ar": "تونة قطع في زيت دوار الشمس هاينز",
+  "category": "أسماك ومأكولات بحرية",
+  "kcal_100g": 157.0,
+  "protein_100g": 28.0,
+  "default_g": 185,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "هاينز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Tuna Solid in Sunflower Oil",
+   "Heinz Tuna Solid in Sunflower Oil",
+   "هاينز تونة قطع في زيت دوار الشمس",
+   "تونه قطع في زيت دوار الشمس هاينز",
+   "تونة قطع في زيت دوار الشمس هاينز جاهز"
+  ]
+ },
+ {
+  "name_ar": "لحم مفروم قليل الدهن فام بيف",
+  "category": "لحوم حمراء",
+  "kcal_100g": 135.0,
+  "protein_100g": 21.5,
+  "default_g": 150,
+  "serving_label": "قطعة",
+  "state": "raw",
+  "brand": "فام بيف",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Minced Meat Lean",
+   "Fam Beef Minced Meat Lean",
+   "فام بيف لحم مفروم قليل الدهن"
+  ]
+ },
+ {
+  "name_ar": "زيت دوار الشمس مكرر كريستال",
+  "category": "زيوت ودهون",
+  "kcal_100g": 900.0,
+  "protein_100g": 0.0,
+  "default_g": 14,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "كريستال",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Refined Sunflower Oil",
+   "Crystal Refined Sunflower Oil",
+   "كريستال زيت دوار الشمس مكرر",
+   "زيت دوار الشمس مكرر كريستال جاهز"
+  ]
+ },
+ {
+  "name_ar": "تونة مدخنة سي كيوب",
+  "category": "أسماك ومأكولات بحرية",
+  "kcal_100g": 125.0,
+  "protein_100g": 25.0,
+  "default_g": 185,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "سي كيوب",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Seacube smoked Tuna",
+   "Seacube Seacube smoked Tuna",
+   "سي كيوب تونة مدخنة",
+   "تونه مدخنه سي كيوب",
+   "تونة مدخنة سي كيوب جاهز"
+  ]
+ },
+ {
+  "name_ar": "صوص برجر أصلي بريموس",
+  "category": "منتجات معبأة",
+  "kcal_100g": 429.6,
+  "protein_100g": 2.4,
+  "default_g": 15,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "بريموس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Original Burger Sauce",
+   "Primos Original Burger Sauce",
+   "بريموس صوص برجر أصلي",
+   "صوص برجر اصلي بريموس",
+   "صوص برجر أصلي بريموس جاهز"
+  ]
+ },
+ {
+  "name_ar": "عيش ساوردو بني وندر بيكري",
+  "category": "خبز ومخبوزات",
+  "kcal_100g": 250.0,
+  "protein_100g": 9.54,
+  "default_g": 60,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "وندر بيكري",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Brown Sourdough",
+   "Wunder Bakery Brown Sourdough",
+   "وندر بيكري عيش ساوردو بني",
+   "عيش ساوردو بني وندر بيكري جاهز"
+  ]
+ },
+ {
+  "name_ar": "بانيني قمح كامل ريتش بيك",
+  "category": "خبز ومخبوزات",
+  "kcal_100g": 260.0,
+  "protein_100g": 9.0,
+  "default_g": 60,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ريتش بيك",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Whole Wheat Panini",
+   "Rich Bake Whole Wheat Panini",
+   "ريتش بيك بانيني قمح كامل",
+   "بانيني قمح كامل ريتش بيك جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبدة كاجو بالكوكيز أورجانيك نيشن",
+  "category": "مكسرات وبذور",
+  "kcal_100g": 568.8,
+  "protein_100g": 17.19,
+  "default_g": 32,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "أورجانيك نيشن",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Cookie Cashew Butter",
+   "organic nation Cookie Cashew Butter",
+   "أورجانيك نيشن زبدة كاجو بالكوكيز",
+   "زبده كاجو بالكوكيز اورجانيك نيشن",
+   "زبدة كاجو بالكوكيز أورجانيك نيشن جاهز"
+  ]
+ },
+ {
+  "name_ar": "شيبسي بطاطس ملح بحر رو",
+  "category": "منتجات معبأة",
+  "kcal_100g": 510.0,
+  "protein_100g": 7.0,
+  "default_g": 40,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "رو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "raw sea salt",
+   "Raw raw sea salt",
+   "رو شيبسي بطاطس ملح بحر",
+   "شيبسي بطاطس ملح بحر رو جاهز"
+  ]
+ },
+ {
+  "name_ar": "شوكولاتة بالبندق تشيكرز",
+  "category": "حلويات",
+  "kcal_100g": 541.6,
+  "protein_100g": 5.6,
+  "default_g": 50,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "تشيكرز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Hazelnut Chocolate",
+   "Checkers Hazelnut Chocolate",
+   "تشيكرز شوكولاتة بالبندق",
+   "شوكولاته بالبندق تشيكرز",
+   "شوكولاتة بالبندق تشيكرز جاهز"
+  ]
+ },
+ {
+  "name_ar": "بودرة زبدة فول سوداني سبريدي تو جو",
+  "category": "مكسرات وبذور",
+  "kcal_100g": 380.0,
+  "protein_100g": 46.67,
+  "default_g": 15,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "سبريدي تو جو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Peanut Butter Powder",
+   "Spready To Go Peanut Butter Powder",
+   "سبريدي تو جو بودرة زبدة فول سوداني",
+   "بودره زبده فول سوداني سبريدي تو جو",
+   "بودرة زبدة فول سوداني سبريدي تو جو جاهز"
+  ]
+ },
+ {
+  "name_ar": "كيك رز كينوا وبذور شيا هالو",
+  "category": "منتجات معبأة",
+  "kcal_100g": 385.7,
+  "protein_100g": 7.14,
+  "default_g": 7,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "هالو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Quinoa & Chia Seeds Rice Cakes",
+   "Halo Quinoa & Chia Seeds Rice Cakes",
+   "هالو كيك رز كينوا وبذور شيا",
+   "كيك رز كينوا وبذور شيا هالو جاهز"
+  ]
+ },
+ {
+  "name_ar": "بيك رولز طماطم",
+  "category": "منتجات معبأة",
+  "kcal_100g": 451.0,
+  "protein_100g": 12.0,
+  "default_g": 50,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "بيك رولز",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Tomato rolls",
+   "Bake rollz Tomato rolls",
+   "بيك رولز طماطم جاهز"
+  ]
+ },
+ {
+  "name_ar": "قطع براوني لوز مملح فريدا سناكس",
+  "category": "حلويات",
+  "kcal_100g": 533.3,
+  "protein_100g": 13.33,
+  "default_g": 15,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "فريدا سناكس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Salted Almond Brownie Bites",
+   "Frida Snacks Salted Almond Brownie Bites",
+   "فريدا سناكس قطع براوني لوز مملح",
+   "قطع براوني لوز مملح فريدا سناكس جاهز"
+  ]
+ },
+ {
+  "name_ar": "مشروب كيت كات",
+  "category": "مشروبات",
+  "kcal_100g": 60.9,
+  "protein_100g": 3.0,
+  "default_g": 220,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "كيت كات",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "KitKat Drink",
+   "KitKat KitKat Drink",
+   "كيت كات مشروب",
+   "مشروب كيت كات جاهز"
+  ]
+ },
+ {
+  "name_ar": "واي بروتين أيزوليت ليميتلس ألفا",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 366.4,
+  "protein_100g": 82.64,
+  "default_g": 36.3,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "ليميتلس ألفا",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Whey Protein Isolate",
+   "Limitless Alpha Whey Protein Isolate",
+   "ليميتلس ألفا واي بروتين أيزوليت",
+   "واي بروتين ايزوليت ليميتلس الفا",
+   "واي بروتين أيزوليت ليميتلس ألفا جاهز"
+  ]
+ },
+ {
+  "name_ar": "تورتيلا مقرمشة جاجوار",
+  "category": "منتجات معبأة",
+  "kcal_100g": 371.4,
+  "protein_100g": 10.0,
+  "default_g": 35,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "جاجوار",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "باكيد تورتيلا",
+   "Jaguar باكيد تورتيلا",
+   "جاجوار تورتيلا مقرمشة",
+   "تورتيلا مقرمشه جاجوار",
+   "تورتيلا مقرمشة جاجوار جاهز"
+  ]
+ },
+ {
+  "name_ar": "تونة يلوفين قطع في زيت نباتي سعودي",
+  "category": "أسماك ومأكولات بحرية",
+  "kcal_100g": 140.0,
+  "protein_100g": 27.0,
+  "default_g": 185,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "سعودي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Yellowfin Solid in Non-GMO Vegetable Oil and Brine",
+   "Seoudi Yellowfin Solid in Non-GMO Vegetable Oil and Brine",
+   "سعودي تونة يلوفين قطع في زيت نباتي",
+   "تونه يلوفين قطع في زيت نباتي سعودي",
+   "تونة يلوفين قطع في زيت نباتي سعودي جاهز"
+  ]
+ },
+ {
+  "name_ar": "لبن لوز غير محلى توم",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 11.0,
+  "protein_100g": 0.5,
+  "default_g": 200,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "توم",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Almond Milk (Unsweetened)",
+   "Tom (The Other Milk) Almond Milk (Unsweetened)",
+   "توم لبن لوز غير محلى",
+   "لبن لوز غير محلى توم جاهز"
+  ]
+ },
+ {
+  "name_ar": "جرانولا لوز أون سناكس",
+  "category": "أرز ومكرونة وحبوب",
+  "kcal_100g": 425.0,
+  "protein_100g": 12.5,
+  "default_g": 40,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "أون سناكس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Almond Granola",
+   "Own Snacks Almond Granola",
+   "أون سناكس جرانولا لوز",
+   "جرانولا لوز اون سناكس",
+   "جرانولا لوز أون سناكس جاهز"
+  ]
+ },
+ {
+  "name_ar": "كيك رز ريتش بيك",
+  "category": "منتجات معبأة",
+  "kcal_100g": 384.6,
+  "protein_100g": 9.23,
+  "default_g": 6.5,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "ريتش بيك",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Rice Cake",
+   "Rich Bake Rice Cake",
+   "ريتش بيك كيك رز",
+   "كيك رز ريتش بيك جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبادي يوناني مانجو ميلتس",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 74.0,
+  "protein_100g": 6.67,
+  "default_g": 150,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "ميلتس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Greek Yoghurt Mango",
+   "Melts Greek Yoghurt Mango",
+   "ميلتس زبادي يوناني مانجو",
+   "زبادي يوناني مانجو ميلتس جاهز"
+  ]
+ },
+ {
+  "name_ar": "لانشون بسطرمة فريش فارم",
+  "category": "لحوم حمراء",
+  "kcal_100g": 169.0,
+  "protein_100g": 15.0,
+  "default_g": 150,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "فريش فارم",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Luncheon Pastrami",
+   "Fresh Farm Luncheon Pastrami",
+   "فريش فارم لانشون بسطرمة",
+   "لانشون بسطرمه فريش فارم",
+   "لانشون بسطرمة فريش فارم جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبدة فول سوداني بعسل النحل امتنان",
+  "category": "مكسرات وبذور",
+  "kcal_100g": 558.8,
+  "protein_100g": 20.59,
+  "default_g": 17,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "امتنان",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Peanut Butter with Bee Honey",
+   "Imtenan Peanut Butter with Bee Honey",
+   "امتنان زبدة فول سوداني بعسل النحل",
+   "زبده فول سوداني بعسل النحل امتنان",
+   "زبدة فول سوداني بعسل النحل امتنان جاهز"
+  ]
+ },
+ {
+  "name_ar": "شيبسي ساور كريم وبصل فيجي شيبس",
+  "category": "منتجات معبأة",
+  "kcal_100g": 535.0,
+  "protein_100g": 2.5,
+  "default_g": 40,
+  "serving_label": "كيس",
+  "state": "ready",
+  "brand": "فيجي شيبس",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Sour Cream & Onion Chips",
+   "Veggie Chips Sour Cream & Onion Chips",
+   "فيجي شيبس شيبسي ساور كريم وبصل",
+   "شيبسي ساور كريم وبصل فيجي شيبس جاهز"
+  ]
+ },
+ {
+  "name_ar": "لبن بروتين المراعي",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 85.5,
+  "protein_100g": 8.5,
+  "default_g": 400,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "المراعي",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Protein Milk",
+   "AlMarai Protein Milk",
+   "المراعي لبن بروتين",
+   "لبن بروتين المراعي جاهز"
+  ]
+ },
+ {
+  "name_ar": "مستردة بالعسل سيدجيت",
+  "category": "منتجات معبأة",
+  "kcal_100g": 220.0,
+  "protein_100g": 1.5,
+  "default_g": 15,
+  "serving_label": null,
+  "state": "ready",
+  "brand": "سيدجيت",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Honey Mustard",
+   "Sedjet Honey Mustard",
+   "سيدجيت مستردة بالعسل",
+   "مسترده بالعسل سيدجيت",
+   "مستردة بالعسل سيدجيت جاهز"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا حمراء ثيو",
+  "category": "بقوليات",
+  "kcal_100g": 92.3,
+  "protein_100g": 6.92,
+  "default_g": 130,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "ثيو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Red Beans",
+   "Thio Red Beans",
+   "ثيو فاصوليا حمراء",
+   "فاصوليا حمراء ثيو جاهز"
+  ]
+ },
+ {
+  "name_ar": "واي بروتين أيزوليت نوفوجين",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 333.3,
+  "protein_100g": 78.79,
+  "default_g": 33,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "نوفوجين",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Whey Protein Isolate",
+   "Novogen Whey Protein Isolate",
+   "نوفوجين واي بروتين أيزوليت",
+   "واي بروتين ايزوليت نوفوجين",
+   "واي بروتين أيزوليت نوفوجين جاهز"
+  ]
+ },
+ {
+  "name_ar": "مشروب شعير بافاريا دارك",
+  "category": "مشروبات",
+  "kcal_100g": 52.0,
+  "protein_100g": 0.5,
+  "default_g": 330,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "بافاريا",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Bavaria Smalt Dark Malt",
+   "Bavaria Smalt Bavaria Smalt Dark Malt",
+   "بافاريا مشروب شعير دارك",
+   "مشروب شعير بافاريا دارك جاهز",
+   "Bavaria Smalt Dark Malt Non-alcoholic malt drinks"
+  ]
+ },
+ {
+  "name_ar": "مشروب شعير بافاريا زنجبيل",
+  "category": "مشروبات",
+  "kcal_100g": 31.0,
+  "protein_100g": 0.1,
+  "default_g": 330,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "بافاريا",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Bavaria Smalt Ginger",
+   "Bavaria Smalt Bavaria Smalt Ginger",
+   "بافاريا مشروب شعير زنجبيل",
+   "مشروب شعير بافاريا زنجبيل جاهز",
+   "Bavaria Smalt Ginger Non-alcoholic malt drinks"
+  ]
+ },
+ {
+  "name_ar": "بافاريا سمالت برتقال",
+  "category": "مشروبات",
+  "kcal_100g": 31.0,
+  "protein_100g": 0.1,
+  "default_g": 250,
+  "serving_label": "زجاجة",
+  "state": "ready",
+  "brand": "بافاريا",
+  "source": "OFF",
+  "confidence": 3,
+  "aliases": [
+   "Bavaria Smalt Orange",
+   "Bavaria Smalt Bavaria Smalt Orange",
+   "بافاريا سمالت برتقال جاهز",
+   "Bavaria Smalt Orange Non-alcoholic malt drinks"
+  ]
+ },
+ {
+  "name_ar": "بار بروتين مستر 99",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 385.7,
+  "protein_100g": 32.86,
+  "default_g": 70,
+  "serving_label": "قطعة",
+  "state": "ready",
+  "brand": "مستر 99",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Protein Bar",
+   "Mr99 Protein Bar",
+   "مستر 99 بار بروتين",
+   "بار بروتين مستر 99 جاهز"
+  ]
+ },
+ {
+  "name_ar": "زبادي فانيليا هاي برو",
+  "category": "ألبان وأجبان",
+  "kcal_100g": 63.4,
+  "protein_100g": 8.96,
+  "default_g": 170,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "هاي برو",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Vanilla Yogurt",
+   "Hipro Vanilla Yogurt",
+   "هاي برو زبادي فانيليا",
+   "زبادي فانيليا هاي برو جاهز"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا حمراء وادي فود",
+  "category": "بقوليات",
+  "kcal_100g": 76.9,
+  "protein_100g": 8.46,
+  "default_g": 130,
+  "serving_label": "علبة",
+  "state": "ready",
+  "brand": "وادي فود",
+  "source": "OFF",
+  "confidence": 2,
+  "aliases": [
+   "Red Kidney Beans",
+   "Wadi Food Red Kidney Beans",
+   "وادي فود فاصوليا حمراء",
+   "فاصوليا حمراء وادي فود جاهز"
+  ]
+ }
+]

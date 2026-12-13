@@ -1,0 +1,8233 @@
+[
+ {
+  "name_ar": "إدامامي مجمد ني",
+  "category": "بقوليات",
+  "kcal_100g": 109.0,
+  "protein_100g": 11.2,
+  "default_g": 118,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Edamame, frozen, unprepared",
+   "إدامامي",
+   "ادامامي مجمد ني"
+  ]
+ },
+ {
+  "name_ar": "براعم بسلة",
+  "category": "بقوليات",
+  "kcal_100g": 124.0,
+  "protein_100g": 8.8,
+  "default_g": 120,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peas, mature seeds, sprouted, raw",
+   "براعم بسلة خضرا",
+   "براعم بسله"
+  ]
+ },
+ {
+  "name_ar": "براعم بسلة مسلوقة",
+  "category": "بقوليات",
+  "kcal_100g": 98.0,
+  "protein_100g": 7.0,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peas, mature seeds, sprouted, cooked, boiled, drained, without salt",
+   "براعم بسلة",
+   "براعم بسلة خضرا مسلوقة",
+   "براعم بسله مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "براعم عدس",
+  "category": "بقوليات",
+  "kcal_100g": 106.0,
+  "protein_100g": 9.0,
+  "default_g": 77,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Lentils, sprouted, raw",
+   "براعم عدس بالجرام",
+   "براعم عدس خضار"
+  ]
+ },
+ {
+  "name_ar": "براعم عدس سوتيه",
+  "category": "بقوليات",
+  "kcal_100g": 101.0,
+  "protein_100g": 8.8,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Lentils, sprouted, cooked, stir-fried, without salt",
+   "براعم عدس",
+   "براعم عدس سوتيه بالجرام"
+  ]
+ },
+ {
+  "name_ar": "براعم فاصوليا بيضاء",
+  "category": "بقوليات",
+  "kcal_100g": 67.0,
+  "protein_100g": 6.2,
+  "default_g": 104,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beans, navy, mature seeds, sprouted, raw",
+   "براعم فاصوليا بيضاء بالجرام",
+   "براعم فاصوليا بيضاء خضار"
+  ]
+ },
+ {
+  "name_ar": "براعم فاصوليا بيضاء مسلوقة",
+  "category": "بقوليات",
+  "kcal_100g": 78.0,
+  "protein_100g": 7.1,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beans, navy, mature seeds, sprouted, cooked, boiled, drained, with salt",
+   "براعم فاصوليا بيضاء",
+   "براعم فاصوليا بيضاء مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "براعم فاصوليا بينتو",
+  "category": "بقوليات",
+  "kcal_100g": 62.0,
+  "protein_100g": 5.2,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beans, pinto, mature seeds, sprouted, raw",
+   "براعم فاصوليا بينتو بالجرام",
+   "براعم فاصوليا بينتو خضار"
+  ]
+ },
+ {
+  "name_ar": "براعم فاصوليا بينتو مسلوقة",
+  "category": "بقوليات",
+  "kcal_100g": 20.0,
+  "protein_100g": 1.9,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beans, pinto, mature seeds, sprouted, cooked, boiled, drained, with salt",
+   "براعم فاصوليا بينتو",
+   "براعم فاصوليا بينتو مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "براعم فاصوليا حمراء",
+  "category": "بقوليات",
+  "kcal_100g": 29.0,
+  "protein_100g": 4.2,
+  "default_g": 184,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beans, kidney, mature seeds, sprouted, raw",
+   "براعم فاصوليا حمراء بالجرام",
+   "براعم فاصوليا حمراء خضار"
+  ]
+ },
+ {
+  "name_ar": "براعم فاصوليا حمراء مسلوقة",
+  "category": "بقوليات",
+  "kcal_100g": 33.0,
+  "protein_100g": 4.8,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beans, kidney, mature seeds, sprouted, cooked, boiled, drained, without salt",
+   "براعم فاصوليا حمراء",
+   "براعم فاصوليا حمراء مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "براعم فول صويا",
+  "category": "بقوليات",
+  "kcal_100g": 122.0,
+  "protein_100g": 13.1,
+  "default_g": 35,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Soybeans, mature seeds, sprouted, raw",
+   "براعم فول صويا بالجرام",
+   "براعم فول صويا خضار"
+  ]
+ },
+ {
+  "name_ar": "براعم فول صويا سوتيه",
+  "category": "بقوليات",
+  "kcal_100g": 125.0,
+  "protein_100g": 13.1,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Soybeans, mature seeds, sprouted, cooked, stir-fried",
+   "براعم فول صويا",
+   "براعم فول صويا سوتيه بالجرام"
+  ]
+ },
+ {
+  "name_ar": "براعم فول صويا على البخار",
+  "category": "بقوليات",
+  "kcal_100g": 81.0,
+  "protein_100g": 8.5,
+  "default_g": 94,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Soybeans, mature seeds, sprouted, cooked, steamed",
+   "براعم فول صويا",
+   "براعم فول صويا على البخار بالجرام"
+  ]
+ },
+ {
+  "name_ar": "براعم ماش",
+  "category": "بقوليات",
+  "kcal_100g": 30.0,
+  "protein_100g": 3.0,
+  "default_g": 104,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mung beans, mature seeds, sprouted, raw",
+   "براعم ماش بالجرام",
+   "براعم ماش خضار"
+  ]
+ },
+ {
+  "name_ar": "براعم ماش سوتيه",
+  "category": "بقوليات",
+  "kcal_100g": 50.0,
+  "protein_100g": 4.3,
+  "default_g": 124,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mung beans, mature seeds, sprouted, cooked, stir-fried",
+   "براعم ماش",
+   "براعم ماش سوتيه بالجرام"
+  ]
+ },
+ {
+  "name_ar": "براعم ماش مسلوقة",
+  "category": "بقوليات",
+  "kcal_100g": 19.0,
+  "protein_100g": 2.0,
+  "default_g": 124,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mung beans, mature seeds, sprouted, cooked, boiled, drained, with salt",
+   "براعم ماش",
+   "براعم ماش مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "براعم ماش معلبة مصفاة",
+  "category": "بقوليات",
+  "kcal_100g": 12.0,
+  "protein_100g": 1.4,
+  "default_g": 125,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beans, mung, mature seeds, sprouted, canned, drained solids",
+   "براعم ماش",
+   "براعم ماش معلبه مصفاه"
+  ]
+ },
+ {
+  "name_ar": "بسلة هندية",
+  "category": "بقوليات",
+  "kcal_100g": 136.0,
+  "protein_100g": 7.2,
+  "default_g": 154,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Pigeonpeas, immature seeds, raw",
+   "بسلة خضرا هندية",
+   "بسله هنديه"
+  ]
+ },
+ {
+  "name_ar": "بسلة هندية مسلوقة",
+  "category": "بقوليات",
+  "kcal_100g": 111.0,
+  "protein_100g": 6.0,
+  "default_g": 153,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Pigeonpeas, immature seeds, cooked, boiled, drained, without salt",
+   "بسلة هندية",
+   "بسلة خضرا هندية مسلوقة",
+   "بسله هنديه مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا بينتو خضراء مجمدة مسلوقة",
+  "category": "بقوليات",
+  "kcal_100g": 162.0,
+  "protein_100g": 9.3,
+  "default_g": 94,
+  "serving_label": "عبوة",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beans, pinto, immature seeds, frozen, cooked, boiled, drained, with salt",
+   "فاصوليا بينتو خضراء",
+   "فاصوليا بينتو خضراء مجمده مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا بينتو خضراء مجمدة نية",
+  "category": "بقوليات",
+  "kcal_100g": 170.0,
+  "protein_100g": 9.8,
+  "default_g": 94,
+  "serving_label": "عبوة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beans, pinto, immature seeds, frozen, unprepared",
+   "فاصوليا بينتو خضراء",
+   "فاصوليا بينتو خضراء مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا ليما خضراء",
+  "category": "بقوليات",
+  "kcal_100g": 113.0,
+  "protein_100g": 6.8,
+  "default_g": 156,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Lima beans, immature seeds, raw",
+   "فاصوليا ليما خضراء بالجرام",
+   "فاصوليا ليما خضراء خضار"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا ليما خضراء صغيرة مجمدة مسلوقة",
+  "category": "بقوليات",
+  "kcal_100g": 105.0,
+  "protein_100g": 6.7,
+  "default_g": 180,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Lima beans, immature seeds, frozen, baby, cooked, boiled, drained, with salt",
+   "فاصوليا ليما خضراء صغيرة",
+   "فاصوليا ليما خضراء صغيره مجمده مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا ليما خضراء صغيرة مجمدة نية",
+  "category": "بقوليات",
+  "kcal_100g": 132.0,
+  "protein_100g": 7.6,
+  "default_g": 164,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Lima beans, immature seeds, frozen, baby, unprepared",
+   "فاصوليا ليما خضراء صغيرة",
+   "فاصوليا ليما خضراء صغيره مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا ليما خضراء فورد هوك مجمدة مسلوقة",
+  "category": "بقوليات",
+  "kcal_100g": 103.0,
+  "protein_100g": 6.1,
+  "default_g": 170,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Lima beans, immature seeds, frozen, fordhook, cooked, boiled, drained, with salt",
+   "فاصوليا ليما خضراء فورد هوك",
+   "فاصوليا ليما خضراء فورد هوك مجمده مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا ليما خضراء فورد هوك مجمدة نية",
+  "category": "بقوليات",
+  "kcal_100g": 106.0,
+  "protein_100g": 6.4,
+  "default_g": 160,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Lima beans, immature seeds, frozen, fordhook, unprepared",
+   "فاصوليا ليما خضراء فورد هوك",
+   "فاصوليا ليما خضراء فورد هوك مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا ليما خضراء مسلوقة",
+  "category": "بقوليات",
+  "kcal_100g": 123.0,
+  "protein_100g": 6.8,
+  "default_g": 170,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Lima beans, immature seeds, cooked, boiled, drained, without salt",
+   "فاصوليا ليما خضراء",
+   "فاصوليا ليما خضراء مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا ليما خضراء معلبة بالسائل",
+  "category": "بقوليات",
+  "kcal_100g": 71.0,
+  "protein_100g": 4.1,
+  "default_g": 124,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Lima beans, immature seeds, canned, regular pack, solids and liquids",
+   "فاصوليا ليما خضراء",
+   "فاصوليا ليما خضراء معلبه بالسائل"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا مجنحة",
+  "category": "بقوليات",
+  "kcal_100g": 49.0,
+  "protein_100g": 7.0,
+  "default_g": 44,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Winged beans, immature seeds, raw",
+   "فاصوليا مجنحه",
+   "فاصوليا مجنحة خضار"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا مجنحة مسلوقة",
+  "category": "بقوليات",
+  "kcal_100g": 38.0,
+  "protein_100g": 5.3,
+  "default_g": 62,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Winged beans, immature seeds, cooked, boiled, drained, without salt",
+   "فاصوليا مجنحة",
+   "فاصوليا مجنحه مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "فول أخضر بالقرون",
+  "category": "بقوليات",
+  "kcal_100g": 88.0,
+  "protein_100g": 7.9,
+  "default_g": 126,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beans, fava, in pod, raw",
+   "فول اخضر بالقرون",
+   "فول أخضر بالقرون خضار"
+  ]
+ },
+ {
+  "name_ar": "فول صويا أخضر",
+  "category": "بقوليات",
+  "kcal_100g": 147.0,
+  "protein_100g": 12.9,
+  "default_g": 256,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Soybeans, green, raw",
+   "فول صويا اخضر",
+   "فول صويا أخضر خضار"
+  ]
+ },
+ {
+  "name_ar": "فول صويا أخضر مسلوق",
+  "category": "بقوليات",
+  "kcal_100g": 141.0,
+  "protein_100g": 12.3,
+  "default_g": 180,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Soybeans, green, cooked, boiled, drained, without salt",
+   "فول صويا أخضر",
+   "فول صويا اخضر مسلوق"
+  ]
+ },
+ {
+  "name_ar": "لوبيا خضراء بالقرون",
+  "category": "بقوليات",
+  "kcal_100g": 44.0,
+  "protein_100g": 3.3,
+  "default_g": 94,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cowpeas, young pods with seeds, raw",
+   "لوبيا بلدي خضراء بالقرون",
+   "لوبيا خضراء بالقرون بالجرام"
+  ]
+ },
+ {
+  "name_ar": "لوبيا خضراء بالقرون مسلوقة",
+  "category": "بقوليات",
+  "kcal_100g": 34.0,
+  "protein_100g": 2.6,
+  "default_g": 95,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cowpeas, young pods with seeds, cooked, boiled, drained, with salt",
+   "لوبيا خضراء بالقرون",
+   "لوبيا بلدي خضراء بالقرون مسلوقة",
+   "لوبيا خضراء بالقرون مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "لوبيا خضراء مجمدة مسلوقة",
+  "category": "بقوليات",
+  "kcal_100g": 132.0,
+  "protein_100g": 8.5,
+  "default_g": 170,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cowpeas (blackeyes), immature seeds, frozen, cooked, boiled, drained, without salt",
+   "لوبيا خضراء",
+   "لوبيا بلدي خضراء مجمدة مسلوقة",
+   "لوبيا خضراء مجمده مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "لوبيا خضراء مجمدة نية",
+  "category": "بقوليات",
+  "kcal_100g": 139.0,
+  "protein_100g": 9.0,
+  "default_g": 160,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cowpeas (blackeyes), immature seeds, frozen, unprepared",
+   "لوبيا خضراء",
+   "لوبيا بلدي خضراء مجمدة نية",
+   "لوبيا خضراء مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "أجار طحالب",
+  "category": "خضروات",
+  "kcal_100g": 26.0,
+  "protein_100g": 0.5,
+  "default_g": 10,
+  "serving_label": "ملعقة كبيرة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Seaweed, agar, raw",
+   "اجار طحالب",
+   "أجار طحالب خضار"
+  ]
+ },
+ {
+  "name_ar": "أجار مجفف",
+  "category": "خضروات",
+  "kcal_100g": 306.0,
+  "protein_100g": 6.2,
+  "default_g": 20,
+  "serving_label": "ملعقة كبيرة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Seaweed, agar, dried",
+   "اجار مجفف",
+   "أجار مجفف خضار"
+  ]
+ },
+ {
+  "name_ar": "أروروت",
+  "category": "خضروات",
+  "kcal_100g": 65.0,
+  "protein_100g": 4.2,
+  "default_g": 120,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Arrowroot, raw",
+   "اروروت",
+   "أروروت خضار"
+  ]
+ },
+ {
+  "name_ar": "ألواح صبار نوبال",
+  "category": "خضروات",
+  "kcal_100g": 16.0,
+  "protein_100g": 1.3,
+  "default_g": 86,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Nopales, raw",
+   "الواح صبار نوبال",
+   "ألواح صبار نوبال خضار"
+  ]
+ },
+ {
+  "name_ar": "ألواح صبار نوبال مطبوخة",
+  "category": "خضروات",
+  "kcal_100g": 15.0,
+  "protein_100g": 1.4,
+  "default_g": 149,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Nopales, cooked, without salt",
+   "ألواح صبار نوبال",
+   "الواح صبار نوبال مطبوخه"
+  ]
+ },
+ {
+  "name_ar": "باذنجان",
+  "category": "خضروات",
+  "kcal_100g": 25.0,
+  "protein_100g": 1.0,
+  "default_g": 82,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Eggplant, raw",
+   "بتنجان",
+   "باذنجان بالجرام"
+  ]
+ },
+ {
+  "name_ar": "باذنجان مخلل",
+  "category": "خضروات",
+  "kcal_100g": 49.0,
+  "protein_100g": 0.9,
+  "default_g": 136,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Eggplant, pickled",
+   "بتنجان مخلل",
+   "باذنجان مخلل بالجرام"
+  ]
+ },
+ {
+  "name_ar": "باذنجان مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 35.0,
+  "protein_100g": 0.8,
+  "default_g": 99,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Eggplant, cooked, boiled, drained, without salt",
+   "باذنجان",
+   "بتنجان مسلوق",
+   "باذنجان مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "بازلاء سكرية مجمدة مسلوقة",
+  "category": "خضروات",
+  "kcal_100g": 52.0,
+  "protein_100g": 3.5,
+  "default_g": 160,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peas, edible-podded, frozen, cooked, boiled, drained, without salt",
+   "بازلاء سكرية",
+   "بازلاء سكريه مجمده مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "بازلاء سكرية مجمدة نية",
+  "category": "خضروات",
+  "kcal_100g": 42.0,
+  "protein_100g": 2.8,
+  "default_g": 144,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peas, edible-podded, frozen, unprepared",
+   "بازلاء سكرية",
+   "بازلاء سكريه مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "بامية مجمدة مسلوقة",
+  "category": "خضروات",
+  "kcal_100g": 29.0,
+  "protein_100g": 1.6,
+  "default_g": 92,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Okra, frozen, cooked, boiled, drained, without salt",
+   "بامية",
+   "باميا مجمدة مسلوقة",
+   "باميه مجمده مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "بامية مجمدة نية",
+  "category": "خضروات",
+  "kcal_100g": 30.0,
+  "protein_100g": 1.7,
+  "default_g": 95,
+  "serving_label": "عبوة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Okra, frozen, unprepared",
+   "بامية",
+   "باميا مجمدة نية",
+   "باميه مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "براعم ألفالفا",
+  "category": "خضروات",
+  "kcal_100g": 23.0,
+  "protein_100g": 4.0,
+  "default_g": 33,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Alfalfa seeds, sprouted, raw",
+   "براعم الفالفا",
+   "براعم ألفالفا خضار"
+  ]
+ },
+ {
+  "name_ar": "براعم بذور فجل",
+  "category": "خضروات",
+  "kcal_100g": 43.0,
+  "protein_100g": 3.8,
+  "default_g": 38,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Radish seeds, sprouted, raw",
+   "براعم بذور فجل بالجرام",
+   "براعم بذور فجل خضار"
+  ]
+ },
+ {
+  "name_ar": "براعم خيزران",
+  "category": "خضروات",
+  "kcal_100g": 27.0,
+  "protein_100g": 2.6,
+  "default_g": 151,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Bamboo shoots, raw",
+   "براعم خيزران بالجرام",
+   "براعم خيزران خضار"
+  ]
+ },
+ {
+  "name_ar": "براعم خيزران مسلوقة",
+  "category": "خضروات",
+  "kcal_100g": 11.0,
+  "protein_100g": 1.5,
+  "default_g": 120,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Bamboo shoots, cooked, boiled, drained, with salt",
+   "براعم خيزران",
+   "براعم خيزران مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "براعم خيزران معلبة مصفاة",
+  "category": "خضروات",
+  "kcal_100g": 19.0,
+  "protein_100g": 1.7,
+  "default_g": 131,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Bamboo shoots, canned, drained solids",
+   "براعم خيزران",
+   "براعم خيزران معلبه مصفاه"
+  ]
+ },
+ {
+  "name_ar": "براعم قلقاس",
+  "category": "خضروات",
+  "kcal_100g": 11.0,
+  "protein_100g": 0.9,
+  "default_g": 43,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Taro shoots, raw",
+   "براعم قلقاس بلدي",
+   "براعم قلقاس بالجرام"
+  ]
+ },
+ {
+  "name_ar": "براعم قلقاس مطبوخة",
+  "category": "خضروات",
+  "kcal_100g": 14.0,
+  "protein_100g": 0.7,
+  "default_g": 140,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Taro shoots, cooked, without salt",
+   "براعم قلقاس",
+   "براعم قلقاس بلدي مطبوخة",
+   "براعم قلقاس مطبوخه"
+  ]
+ },
+ {
+  "name_ar": "بروكلي راب",
+  "category": "خضروات",
+  "kcal_100g": 22.0,
+  "protein_100g": 3.2,
+  "default_g": 40,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Broccoli raab, raw",
+   "بروكلي راب بالجرام",
+   "بروكلي راب خضار"
+  ]
+ },
+ {
+  "name_ar": "بروكلي راب مطبوخ",
+  "category": "خضروات",
+  "kcal_100g": 25.0,
+  "protein_100g": 3.8,
+  "default_g": 85,
+  "serving_label": null,
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Broccoli raab, cooked",
+   "بروكلي راب",
+   "بروكلي راب مطبوخ بالجرام"
+  ]
+ },
+ {
+  "name_ar": "بروكلي صيني",
+  "category": "خضروات",
+  "kcal_100g": 26.0,
+  "protein_100g": 1.2,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Broccoli, chinese, raw",
+   "بروكلي صيني بالجرام",
+   "بروكلي صيني خضار"
+  ]
+ },
+ {
+  "name_ar": "بروكلي صيني مطبوخ",
+  "category": "خضروات",
+  "kcal_100g": 22.0,
+  "protein_100g": 1.1,
+  "default_g": 88,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Broccoli, chinese, cooked",
+   "بروكلي صيني",
+   "بروكلي صيني مطبوخ بالجرام"
+  ]
+ },
+ {
+  "name_ar": "بروكلي مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 28.0,
+  "protein_100g": 3.1,
+  "default_g": 92,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Broccoli, frozen, spears, cooked, boiled, drained, with salt",
+   "بروكلي",
+   "بروكلي مجمد مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "بروكلي مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 29.0,
+  "protein_100g": 3.1,
+  "default_g": 95,
+  "serving_label": "عبوة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Broccoli, frozen, spears, unprepared (Includes foods for USDA's Food Distribution Program)",
+   "بروكلي",
+   "بروكلي مجمد ني بالجرام"
+  ]
+ },
+ {
+  "name_ar": "بروكلي مقطع مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 28.0,
+  "protein_100g": 3.1,
+  "default_g": 184,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Broccoli, frozen, chopped, cooked, boiled, drained, with salt",
+   "بروكلي مقطع",
+   "بروكلي مقطع مجمد مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "بروكلي مقطع مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 26.0,
+  "protein_100g": 2.8,
+  "default_g": 156,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Broccoli, frozen, chopped, unprepared",
+   "بروكلي مقطع",
+   "بروكلي مقطع مجمد ني بالجرام"
+  ]
+ },
+ {
+  "name_ar": "بسلة خضراء مجمدة مسلوقة",
+  "category": "خضروات",
+  "kcal_100g": 78.0,
+  "protein_100g": 5.2,
+  "default_g": 80,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peas, green, frozen, cooked, boiled, drained, without salt",
+   "بسلة خضراء",
+   "بسلة خضرا خضراء مجمدة مسلوقة",
+   "بسله خضراء مجمده مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "بسلة خضراء مجمدة نية",
+  "category": "خضروات",
+  "kcal_100g": 77.0,
+  "protein_100g": 5.2,
+  "default_g": 134,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peas, green, frozen, unprepared (Includes foods for USDA's Food Distribution Program)",
+   "بسلة خضراء",
+   "بسلة خضرا خضراء مجمدة نية",
+   "بسله خضراء مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "بسلة خضراء معلبة بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 53.0,
+  "protein_100g": 3.2,
+  "default_g": 124,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peas, green, canned, no salt added, solids and liquids",
+   "بسلة خضراء",
+   "بسلة خضرا خضراء معلبة بالسائل",
+   "بسله خضراء معلبه بالسائل"
+  ]
+ },
+ {
+  "name_ar": "بسلة خضراء معلبة بالسائل متبلة",
+  "category": "خضروات",
+  "kcal_100g": 50.0,
+  "protein_100g": 3.1,
+  "default_g": 227,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peas, green, canned, seasoned, solids and liquids",
+   "بسلة خضراء",
+   "بسلة خضرا خضراء معلبة بالسائل متبلة",
+   "بسله خضراء معلبه بالسائل متبله"
+  ]
+ },
+ {
+  "name_ar": "بسلة خضراء معلبة مصفاة",
+  "category": "خضروات",
+  "kcal_100g": 69.0,
+  "protein_100g": 4.4,
+  "default_g": 85,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peas, green, canned, no salt added, drained solids",
+   "بسلة خضراء",
+   "بسلة خضرا خضراء معلبة مصفاة",
+   "بسله خضراء معلبه مصفاه"
+  ]
+ },
+ {
+  "name_ar": "بسلة وبصل مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 45.0,
+  "protein_100g": 2.5,
+  "default_g": 180,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peas and onions, frozen, cooked, boiled, drained, without salt",
+   "بسلة وبصل",
+   "بسلة خضرا وبصل مجمد مسلوق",
+   "بسله وبصل مجمد مسلوق"
+  ]
+ },
+ {
+  "name_ar": "بسلة وبصل مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 70.0,
+  "protein_100g": 4.0,
+  "default_g": 69,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peas and onions, frozen, unprepared",
+   "بسلة وبصل",
+   "بسلة خضرا وبصل مجمد ني",
+   "بسله وبصل مجمد ني"
+  ]
+ },
+ {
+  "name_ar": "بسلة وبصل معلب بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 51.0,
+  "protein_100g": 3.3,
+  "default_g": 120,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peas and onions, canned, solids and liquids",
+   "بسلة وبصل",
+   "بسلة خضرا وبصل معلب بالسائل",
+   "بسله وبصل معلب بالسائل"
+  ]
+ },
+ {
+  "name_ar": "بسلة وجزر مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 48.0,
+  "protein_100g": 3.1,
+  "default_g": 160,
+  "serving_label": "طبق صغير",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peas and carrots, frozen, cooked, boiled, drained, without salt",
+   "بسلة وجزر",
+   "بسلة خضرا وجزر مجمد مسلوق",
+   "بسله وجزر مجمد مسلوق"
+  ]
+ },
+ {
+  "name_ar": "بسلة وجزر مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 53.0,
+  "protein_100g": 3.4,
+  "default_g": 70,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peas and carrots, frozen, unprepared",
+   "بسلة وجزر",
+   "بسلة خضرا وجزر مجمد ني",
+   "بسله وجزر مجمد ني"
+  ]
+ },
+ {
+  "name_ar": "بسلة وجزر معلب بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 38.0,
+  "protein_100g": 2.2,
+  "default_g": 255,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peas and carrots, canned, regular pack, solids and liquids",
+   "بسلة وجزر",
+   "بسلة خضرا وجزر معلب بالسائل",
+   "بسله وجزر معلب بالسائل"
+  ]
+ },
+ {
+  "name_ar": "بصل",
+  "category": "خضروات",
+  "kcal_100g": 40.0,
+  "protein_100g": 1.1,
+  "default_g": 160,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Onions, raw",
+   "بصل بالجرام",
+   "بصل خضار"
+  ]
+ },
+ {
+  "name_ar": "بصل أصفر سوتيه",
+  "category": "خضروات",
+  "kcal_100g": 123.0,
+  "protein_100g": 0.9,
+  "default_g": 87,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Onions, yellow, sauteed",
+   "بصل أصفر",
+   "بصل اصفر سوتيه"
+  ]
+ },
+ {
+  "name_ar": "بصل حلو",
+  "category": "خضروات",
+  "kcal_100g": 32.0,
+  "protein_100g": 0.8,
+  "default_g": 148,
+  "serving_label": null,
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Onions, sweet, raw",
+   "بصل حلو بالجرام",
+   "بصل حلو خضار"
+  ]
+ },
+ {
+  "name_ar": "بصل شالوت مجفف بالتجميد",
+  "category": "خضروات",
+  "kcal_100g": 348.0,
+  "protein_100g": 12.3,
+  "default_g": 5,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Shallots, freeze-dried",
+   "بصل شالوت مجفف بالتجميد بالجرام",
+   "بصل شالوت مجفف بالتجميد خضار"
+  ]
+ },
+ {
+  "name_ar": "بصل كامل مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 28.0,
+  "protein_100g": 0.7,
+  "default_g": 210,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Onions, frozen, whole, cooked, boiled, drained, without salt",
+   "بصل كامل",
+   "بصل كامل مجمد مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "بصل كامل مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 35.0,
+  "protein_100g": 0.9,
+  "default_g": 95,
+  "serving_label": "عبوة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Onions, frozen, whole, unprepared",
+   "بصل كامل",
+   "بصل كامل مجمد ني بالجرام"
+  ]
+ },
+ {
+  "name_ar": "بصل مجفف",
+  "category": "خضروات",
+  "kcal_100g": 349.0,
+  "protein_100g": 8.9,
+  "default_g": 5,
+  "serving_label": "ملعقة كبيرة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Onions, dehydrated flakes",
+   "بصل مجفف بالجرام",
+   "بصل مجفف خضار"
+  ]
+ },
+ {
+  "name_ar": "بصل مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 44.0,
+  "protein_100g": 1.4,
+  "default_g": 210,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Onions, cooked, boiled, drained, without salt",
+   "بصل",
+   "بصل مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "بصل معلب بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 19.0,
+  "protein_100g": 0.8,
+  "default_g": 63,
+  "serving_label": "حبة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Onions, canned, solids and liquids",
+   "بصل",
+   "بصل معلب بالسائل بالجرام"
+  ]
+ },
+ {
+  "name_ar": "بصل مفروم مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 26.0,
+  "protein_100g": 0.8,
+  "default_g": 15,
+  "serving_label": "ملعقة كبيرة",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Onions, frozen, chopped, cooked, boiled, drained, with salt",
+   "بصل مفروم",
+   "بصل مفروم مجمد مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "بصل مفروم مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 29.0,
+  "protein_100g": 0.8,
+  "default_g": 95,
+  "serving_label": "عبوة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Onions, frozen, chopped, unprepared",
+   "بصل مفروم",
+   "بصل مفروم مجمد ني بالجرام"
+  ]
+ },
+ {
+  "name_ar": "بصل ويلزي",
+  "category": "خضروات",
+  "kcal_100g": 34.0,
+  "protein_100g": 1.9,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Onions, welsh, raw",
+   "بصل ويلزي بالجرام",
+   "بصل ويلزي خضار"
+  ]
+ },
+ {
+  "name_ar": "بطاطا حلوة مجمدة مشوية بالفرن",
+  "category": "خضروات",
+  "kcal_100g": 100.0,
+  "protein_100g": 1.7,
+  "default_g": 176,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Sweet potato, frozen, cooked, baked, without salt",
+   "بطاطا حلوة",
+   "بطاطا حلوه مجمده مشويه بالفرن"
+  ]
+ },
+ {
+  "name_ar": "بطاطا حلوة مجمدة نية",
+  "category": "خضروات",
+  "kcal_100g": 96.0,
+  "protein_100g": 1.7,
+  "default_g": 176,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Sweet potato, frozen, unprepared (Includes foods for USDA's Food Distribution Program)",
+   "بطاطا حلوة",
+   "بطاطا حلوه مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "بطاطا حلوة مشوية بالفرن",
+  "category": "خضروات",
+  "kcal_100g": 90.0,
+  "protein_100g": 2.0,
+  "default_g": 200,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Sweet potato, cooked, baked in skin, flesh, without salt",
+   "بطاطا حلوة",
+   "بطاطا حلوه مشويه بالفرن"
+  ]
+ },
+ {
+  "name_ar": "بطاطا حلوة معسلة بيتي",
+  "category": "خضروات",
+  "kcal_100g": 164.0,
+  "protein_100g": 0.9,
+  "default_g": 105,
+  "serving_label": "قطعة",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Sweet potato, cooked, candied, home-prepared",
+   "بطاطا حلوة معسلة",
+   "بطاطا حلوه معسله بيتي"
+  ]
+ },
+ {
+  "name_ar": "بطاطا حلوة معلبة بالشربات",
+  "category": "خضروات",
+  "kcal_100g": 89.0,
+  "protein_100g": 1.0,
+  "default_g": 228,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Sweet potato, canned, syrup pack, solids and liquids",
+   "بطاطا حلوة",
+   "بطاطا حلوه معلبه بالشربات"
+  ]
+ },
+ {
+  "name_ar": "بطاطا حلوة معلبة بالشربات مصفاة",
+  "category": "خضروات",
+  "kcal_100g": 108.0,
+  "protein_100g": 1.3,
+  "default_g": 196,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Sweet potato, canned, syrup pack, drained solids",
+   "بطاطا حلوة",
+   "بطاطا حلوه معلبه بالشربات مصفاه"
+  ]
+ },
+ {
+  "name_ar": "بطاطا حلوة معلبة بدون سائل",
+  "category": "خضروات",
+  "kcal_100g": 91.0,
+  "protein_100g": 1.6,
+  "default_g": 255,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Sweet potato, canned, vacuum pack",
+   "بطاطا حلوة",
+   "بطاطا حلوه معلبه بدون سائل"
+  ]
+ },
+ {
+  "name_ar": "بطاطا حلوة مهروسة معلبة",
+  "category": "خضروات",
+  "kcal_100g": 101.0,
+  "protein_100g": 2.0,
+  "default_g": 255,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Sweet potato, canned, mashed",
+   "بطاطا حلوة مهروسة",
+   "بطاطا حلوه مهروسه معلبه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس أوبراين بالفلفل والبصل بيتي",
+  "category": "خضروات",
+  "kcal_100g": 81.0,
+  "protein_100g": 2.4,
+  "default_g": 194,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, o'brien, home-prepared",
+   "بطاطس أوبراين بالفلفل والبصل",
+   "بطاطا أوبراين بالفلفل والبصل بيتي",
+   "بطاطس اوبراين بالفلفل والبصل بيتي"
+  ]
+ },
+ {
+  "name_ar": "بطاطس أوبراين بالفلفل والبصل مطبوخة",
+  "category": "خضروات",
+  "kcal_100g": 204.0,
+  "protein_100g": 2.2,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, o'brien, frozen, prepared",
+   "بطاطس أوبراين بالفلفل والبصل",
+   "بطاطا أوبراين بالفلفل والبصل مطبوخة",
+   "بطاطس اوبراين بالفلفل والبصل مطبوخه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس بالميكروويف بالقشر",
+  "category": "خضروات",
+  "kcal_100g": 105.0,
+  "protein_100g": 2.4,
+  "default_g": 202,
+  "serving_label": "حبة",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, microwaved, cooked in skin, flesh and skin, without salt",
+   "بطاطس",
+   "بطاطا بالميكروويف بالقشر",
+   "بطاطس بالميكروويف بالقشر بالجرام"
+  ]
+ },
+ {
+  "name_ar": "بطاطس بالميكروويف بدون قشر",
+  "category": "خضروات",
+  "kcal_100g": 100.0,
+  "protein_100g": 2.1,
+  "default_g": 78,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, microwaved, cooked in skin, flesh, without salt",
+   "بطاطس",
+   "بطاطا بالميكروويف بدون قشر",
+   "بطاطس بالميكروويف بدون قشر بالجرام"
+  ]
+ },
+ {
+  "name_ar": "بطاطس بيضاء مشوية بالفرن بالقشر",
+  "category": "خضروات",
+  "kcal_100g": 92.0,
+  "protein_100g": 2.1,
+  "default_g": 299,
+  "serving_label": "حبة",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, white, flesh and skin, baked",
+   "بطاطس بيضاء",
+   "بطاطا بيضاء مشوية بالفرن بالقشر",
+   "بطاطس بيضاء مشويه بالفرن بالقشر"
+  ]
+ },
+ {
+  "name_ar": "بطاطس بيضاء نيئة بالقشر",
+  "category": "خضروات",
+  "kcal_100g": 69.0,
+  "protein_100g": 1.7,
+  "default_g": 75,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, white, flesh and skin, raw",
+   "بطاطس بيضاء",
+   "بطاطا بيضاء نيئة بالقشر",
+   "بطاطس بيضاء نيئه بالقشر"
+  ]
+ },
+ {
+  "name_ar": "بطاطس جراتان بالجبنة والزبدة بيتي",
+  "category": "خضروات",
+  "kcal_100g": 134.0,
+  "protein_100g": 5.1,
+  "default_g": 245,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, au gratin, home-prepared from recipe using butter",
+   "بطاطس جراتان بالجبنة والزبدة",
+   "بطاطا جراتان بالجبنة والزبدة بيتي",
+   "بطاطس جراتان بالجبنه والزبده بيتي"
+  ]
+ },
+ {
+  "name_ar": "بطاطس جراتان بالجبنة والمارجرين بيتي",
+  "category": "خضروات",
+  "kcal_100g": 132.0,
+  "protein_100g": 5.1,
+  "default_g": 245,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, au gratin, home-prepared from recipe using margarine",
+   "بطاطس جراتان بالجبنة والمارجرين",
+   "بطاطا جراتان بالجبنة والمارجرين بيتي",
+   "بطاطس جراتان بالجبنه والمارجرين بيتي"
+  ]
+ },
+ {
+  "name_ar": "بطاطس جراتان محضرة من خلطة",
+  "category": "خضروات",
+  "kcal_100g": 93.0,
+  "protein_100g": 2.3,
+  "default_g": 137,
+  "serving_label": "عبوة",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, au gratin, dry mix, prepared with water, whole milk and butter",
+   "بطاطا جراتان محضرة من خلطة",
+   "بطاطس جراتان محضره من خلطه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس حمراء مشوية بالفرن بالقشر",
+  "category": "خضروات",
+  "kcal_100g": 87.0,
+  "protein_100g": 2.3,
+  "default_g": 299,
+  "serving_label": "حبة",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, red, flesh and skin, baked",
+   "بطاطس حمراء",
+   "بطاطا حمراء مشوية بالفرن بالقشر",
+   "بطاطس حمراء مشويه بالفرن بالقشر"
+  ]
+ },
+ {
+  "name_ar": "بطاطس حمراء نيئة بالقشر",
+  "category": "خضروات",
+  "kcal_100g": 70.0,
+  "protein_100g": 1.9,
+  "default_g": 75,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, red, flesh and skin, raw",
+   "بطاطس حمراء",
+   "بطاطا حمراء نيئة بالقشر",
+   "بطاطس حمراء نيئه بالقشر"
+  ]
+ },
+ {
+  "name_ar": "بطاطس روست مشوية بالفرن بالقشر",
+  "category": "خضروات",
+  "kcal_100g": 95.0,
+  "protein_100g": 2.6,
+  "default_g": 299,
+  "serving_label": "حبة",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, Russet, flesh and skin, baked",
+   "بطاطس روست",
+   "بطاطا روست مشوية بالفرن بالقشر",
+   "بطاطس روست مشويه بالفرن بالقشر"
+  ]
+ },
+ {
+  "name_ar": "بطاطس روست نيئة بالقشر",
+  "category": "خضروات",
+  "kcal_100g": 79.0,
+  "protein_100g": 2.1,
+  "default_g": 75,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, russet, flesh and skin, raw (Includes foods for USDA's Food Distribution Program)",
+   "بطاطس روست",
+   "بطاطا روست نيئة بالقشر",
+   "بطاطس روست نيئه بالقشر"
+  ]
+ },
+ {
+  "name_ar": "بطاطس سكالوب بالزبدة بيتي",
+  "category": "خضروات",
+  "kcal_100g": 88.0,
+  "protein_100g": 2.9,
+  "default_g": 245,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, scalloped, home-prepared with butter",
+   "بطاطس سكالوب بالزبدة",
+   "بطاطا سكالوب بالزبدة بيتي",
+   "بطاطس سكالوب بالزبده بيتي"
+  ]
+ },
+ {
+  "name_ar": "بطاطس سكالوب بالمارجرين بيتي",
+  "category": "خضروات",
+  "kcal_100g": 88.0,
+  "protein_100g": 2.9,
+  "default_g": 245,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, scalloped, home-prepared with margarine",
+   "بطاطس سكالوب بالمارجرين",
+   "بطاطا سكالوب بالمارجرين بيتي",
+   "بطاطس سكالوب بالمارجرين بيتي بالجرام"
+  ]
+ },
+ {
+  "name_ar": "بطاطس سكالوب محضرة من خلطة",
+  "category": "خضروات",
+  "kcal_100g": 93.0,
+  "protein_100g": 2.1,
+  "default_g": 245,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, scalloped, dry mix, prepared with water, whole milk and butter",
+   "بطاطا سكالوب محضرة من خلطة",
+   "بطاطس سكالوب محضره من خلطه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس كاملة مجمدة مسلوقة",
+  "category": "خضروات",
+  "kcal_100g": 65.0,
+  "protein_100g": 2.0,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, frozen, whole, cooked, boiled, drained, without salt",
+   "بطاطس كاملة",
+   "بطاطا كاملة مجمدة مسلوقة",
+   "بطاطس كامله مجمده مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مسلوقة بالقشر",
+  "category": "خضروات",
+  "kcal_100g": 87.0,
+  "protein_100g": 1.9,
+  "default_g": 78,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, boiled, cooked in skin, flesh, with salt",
+   "بطاطس",
+   "بطاطا مسلوقة بالقشر",
+   "بطاطس مسلوقه بالقشر"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مسلوقة بدون قشر",
+  "category": "خضروات",
+  "kcal_100g": 86.0,
+  "protein_100g": 1.7,
+  "default_g": 78,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, boiled, cooked without skin, flesh, without salt",
+   "بطاطس",
+   "بطاطا مسلوقة بدون قشر",
+   "بطاطس مسلوقه بدون قشر"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مشوية بالفرن بالقشر",
+  "category": "خضروات",
+  "kcal_100g": 93.0,
+  "protein_100g": 2.5,
+  "default_g": 148,
+  "serving_label": null,
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, baked, flesh and skin, without salt",
+   "بطاطس",
+   "بطاطا مشوية بالفرن بالقشر",
+   "بطاطس مشويه بالفرن بالقشر"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مشوية بالفرن بدون قشر",
+  "category": "خضروات",
+  "kcal_100g": 93.0,
+  "protein_100g": 2.0,
+  "default_g": 61,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, baked, flesh, without salt",
+   "بطاطس",
+   "بطاطا مشوية بالفرن بدون قشر",
+   "بطاطس مشويه بالفرن بدون قشر"
+  ]
+ },
+ {
+  "name_ar": "بطاطس معلبة بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 44.0,
+  "protein_100g": 1.2,
+  "default_g": 300,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, canned, solids and liquids",
+   "بطاطس",
+   "بطاطا معلبة بالسائل",
+   "بطاطس معلبه بالسائل"
+  ]
+ },
+ {
+  "name_ar": "بطاطس معلبة مصفاة",
+  "category": "خضروات",
+  "kcal_100g": 60.0,
+  "protein_100g": 1.4,
+  "default_g": 180,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, canned, drained solids, no salt added",
+   "بطاطس",
+   "بطاطا معلبة مصفاة",
+   "بطاطس معلبه مصفاه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مهروسة بالحليب بيتي",
+  "category": "خضروات",
+  "kcal_100g": 83.0,
+  "protein_100g": 1.9,
+  "default_g": 210,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, mashed, home-prepared, whole milk added",
+   "بطاطس مهروسة بالحليب",
+   "بطاطا مهروسة بالحليب بيتي",
+   "بطاطس مهروسه بالحليب بيتي"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مهروسة بالحليب والزبدة بيتي",
+  "category": "خضروات",
+  "kcal_100g": 113.0,
+  "protein_100g": 1.9,
+  "default_g": 210,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, mashed, home-prepared, whole milk and butter added",
+   "بطاطس مهروسة بالحليب والزبدة",
+   "بطاطا مهروسة بالحليب والزبدة بيتي",
+   "بطاطس مهروسه بالحليب والزبده بيتي"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مهروسة بالحليب والمارجرين بيتي",
+  "category": "خضروات",
+  "kcal_100g": 113.0,
+  "protein_100g": 2.0,
+  "default_g": 210,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, mashed, home-prepared, whole milk and margarine added",
+   "بطاطس مهروسة بالحليب والمارجرين",
+   "بطاطا مهروسة بالحليب والمارجرين بيتي",
+   "بطاطس مهروسه بالحليب والمارجرين بيتي"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مهروسة سريعة رقائق محضرة بالحليب والزبدة",
+  "category": "خضروات",
+  "kcal_100g": 113.0,
+  "protein_100g": 1.9,
+  "default_g": 210,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, mashed, dehydrated, prepared from flakes without milk, whole milk and margarine added",
+   "بطاطا مهروسة سريعة رقائق محضرة بالحليب والزبدة",
+   "بطاطس مهروسه سريعه رقائق محضره بالحليب والزبده"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مهروسة سريعة محضرة بالحليب والزبدة",
+  "category": "خضروات",
+  "kcal_100g": 108.0,
+  "protein_100g": 2.0,
+  "default_g": 210,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, mashed, dehydrated, prepared from granules without milk, whole milk and butter added",
+   "بطاطا مهروسة سريعة محضرة بالحليب والزبدة",
+   "بطاطس مهروسه سريعه محضره بالحليب والزبده"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مهروسة سريعة محضرة بالحليب والمارجرين",
+  "category": "خضروات",
+  "kcal_100g": 108.0,
+  "protein_100g": 2.0,
+  "default_g": 210,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, mashed, prepared from granules, without milk, whole milk and margarine",
+   "بطاطا مهروسة سريعة محضرة بالحليب والمارجرين",
+   "بطاطس مهروسه سريعه محضره بالحليب والمارجرين"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مهروسة سريعة محضرة بالماء والمارجرين",
+  "category": "خضروات",
+  "kcal_100g": 116.0,
+  "protein_100g": 2.1,
+  "default_g": 210,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, mashed, dehydrated, prepared from granules with milk, water and margarine added",
+   "بطاطا مهروسة سريعة محضرة بالماء والمارجرين",
+   "بطاطس مهروسه سريعه محضره بالماء والمارجرين"
+  ]
+ },
+ {
+  "name_ar": "بطاطس نيئة بالقشر",
+  "category": "خضروات",
+  "kcal_100g": 77.0,
+  "protein_100g": 2.0,
+  "default_g": 75,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, flesh and skin, raw",
+   "بطاطس",
+   "بطاطا نيئة بالقشر",
+   "بطاطس نيئه بالقشر"
+  ]
+ },
+ {
+  "name_ar": "بقدونس مجفف بالتجميد",
+  "category": "خضروات",
+  "kcal_100g": 271.0,
+  "protein_100g": 31.3,
+  "default_g": 5,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Parsley, freeze-dried",
+   "بقدونس مجفف بالتجميد بالجرام",
+   "بقدونس مجفف بالتجميد خضار"
+  ]
+ },
+ {
+  "name_ar": "بنجر حلو حامض معلب بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 73.0,
+  "protein_100g": 0.8,
+  "default_g": 246,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beets, harvard, canned, solids and liquids",
+   "بنجر حلو حامض",
+   "بنجر أحمر حلو حامض معلب بالسائل",
+   "بنجر حلو حامض معلب بالسائل بالجرام"
+  ]
+ },
+ {
+  "name_ar": "بنجر مخلل معلب بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 65.0,
+  "protein_100g": 0.8,
+  "default_g": 227,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beets, pickled, canned, solids and liquids",
+   "بنجر مخلل",
+   "بنجر أحمر مخلل معلب بالسائل",
+   "بنجر مخلل معلب بالسائل بالجرام"
+  ]
+ },
+ {
+  "name_ar": "بنجر معلب بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 28.0,
+  "protein_100g": 0.8,
+  "default_g": 246,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beets, canned, no salt added, solids and liquids",
+   "بنجر",
+   "بنجر أحمر معلب بالسائل",
+   "بنجر معلب بالسائل بالجرام"
+  ]
+ },
+ {
+  "name_ar": "بنجر معلب مصفى",
+  "category": "خضروات",
+  "kcal_100g": 31.0,
+  "protein_100g": 0.9,
+  "default_g": 157,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beets, canned, drained solids",
+   "بنجر",
+   "بنجر أحمر معلب مصفى",
+   "بنجر معلب مصفى بالجرام"
+  ]
+ },
+ {
+  "name_ar": "بودينج ذرة بيتي",
+  "category": "خضروات",
+  "kcal_100g": 131.0,
+  "protein_100g": 4.4,
+  "default_g": 250,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Corn pudding, home prepared",
+   "بودينج ذرة",
+   "بودينج دره بيتي",
+   "بودينج ذره بيتي"
+  ]
+ },
+ {
+  "name_ar": "تشايوت",
+  "category": "خضروات",
+  "kcal_100g": 19.0,
+  "protein_100g": 0.8,
+  "default_g": 132,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Chayote, fruit, raw",
+   "تشايوت بالجرام",
+   "تشايوت خضار"
+  ]
+ },
+ {
+  "name_ar": "تشايوت مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 22.0,
+  "protein_100g": 0.6,
+  "default_g": 160,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Chayote, fruit, cooked, boiled, drained, with salt",
+   "تشايوت",
+   "تشايوت مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ثوم معمر مجفف بالتجميد",
+  "category": "خضروات",
+  "kcal_100g": 311.0,
+  "protein_100g": 21.2,
+  "default_g": 20,
+  "serving_label": "ملعقة كبيرة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Chives, freeze-dried",
+   "توم معمر مجفف بالتجميد",
+   "ثوم معمر مجفف بالتجميد بالجرام"
+  ]
+ },
+ {
+  "name_ar": "جذر أرقطيون",
+  "category": "خضروات",
+  "kcal_100g": 72.0,
+  "protein_100g": 1.5,
+  "default_g": 118,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Burdock root, raw",
+   "جذر ارقطيون",
+   "جذر أرقطيون خضار"
+  ]
+ },
+ {
+  "name_ar": "جذر أرقطيون مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 88.0,
+  "protein_100g": 2.1,
+  "default_g": 125,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Burdock root, cooked, boiled, drained, with salt",
+   "جذر أرقطيون",
+   "جذر ارقطيون مسلوق"
+  ]
+ },
+ {
+  "name_ar": "جذر لحية التيس سالسيفي",
+  "category": "خضروات",
+  "kcal_100g": 82.0,
+  "protein_100g": 3.3,
+  "default_g": 133,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Salsify, (vegetable oyster), raw",
+   "جذر لحيه التيس سالسيفي",
+   "جذر لحية التيس سالسيفي خضار"
+  ]
+ },
+ {
+  "name_ar": "جذر لحية التيس سالسيفي مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 68.0,
+  "protein_100g": 2.7,
+  "default_g": 135,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Salsify, cooked, boiled, drained, without salt",
+   "جذر لحية التيس سالسيفي",
+   "جذر لحيه التيس سالسيفي مسلوق"
+  ]
+ },
+ {
+  "name_ar": "جذر لوتس",
+  "category": "خضروات",
+  "kcal_100g": 74.0,
+  "protein_100g": 2.6,
+  "default_g": 81,
+  "serving_label": "شريحة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Lotus root, raw",
+   "جذر لوتس بالجرام",
+   "جذر لوتس خضار"
+  ]
+ },
+ {
+  "name_ar": "جذر لوتس مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 66.0,
+  "protein_100g": 1.6,
+  "default_g": 60,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Lotus root, cooked, boiled, drained, without salt",
+   "جذر لوتس",
+   "جذر لوتس مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "جذر هندباء",
+  "category": "خضروات",
+  "kcal_100g": 72.0,
+  "protein_100g": 1.4,
+  "default_g": 60,
+  "serving_label": "جذر",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Chicory roots, raw",
+   "جذر هندباء بالجرام",
+   "جذر هندباء خضار"
+  ]
+ },
+ {
+  "name_ar": "جذر واسابي",
+  "category": "خضروات",
+  "kcal_100g": 109.0,
+  "protein_100g": 4.8,
+  "default_g": 130,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Wasabi, root, raw",
+   "جذر واسابي بالجرام",
+   "جذر واسابي خضار"
+  ]
+ },
+ {
+  "name_ar": "جرجير مائي",
+  "category": "خضروات",
+  "kcal_100g": 11.0,
+  "protein_100g": 2.3,
+  "default_g": 34,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Watercress, raw",
+   "جرجير مائي بالجرام",
+   "جرجير مائي خضار"
+  ]
+ },
+ {
+  "name_ar": "جزر أبيض بارسنيب",
+  "category": "خضروات",
+  "kcal_100g": 75.0,
+  "protein_100g": 1.2,
+  "default_g": 133,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Parsnips, raw",
+   "جزر بلدي أبيض بارسنيب",
+   "جزر ابيض بارسنيب"
+  ]
+ },
+ {
+  "name_ar": "جزر أبيض بارسنيب مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 71.0,
+  "protein_100g": 1.3,
+  "default_g": 78,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Parsnips, cooked, boiled, drained, without salt",
+   "جزر أبيض بارسنيب",
+   "جزر بلدي أبيض بارسنيب مسلوق",
+   "جزر ابيض بارسنيب مسلوق"
+  ]
+ },
+ {
+  "name_ar": "جزر صغير بيبي",
+  "category": "خضروات",
+  "kcal_100g": 35.0,
+  "protein_100g": 0.6,
+  "default_g": 15,
+  "serving_label": "حبة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Carrots, baby, raw",
+   "جزر بلدي صغير بيبي",
+   "جزر صغير بيبي بالجرام"
+  ]
+ },
+ {
+  "name_ar": "جزر مجفف",
+  "category": "خضروات",
+  "kcal_100g": 341.0,
+  "protein_100g": 8.1,
+  "default_g": 20,
+  "serving_label": "ملعقة كبيرة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Carrot, dehydrated",
+   "جزر بلدي مجفف",
+   "جزر مجفف بالجرام"
+  ]
+ },
+ {
+  "name_ar": "جزر مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 37.0,
+  "protein_100g": 0.6,
+  "default_g": 146,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Carrots, frozen, cooked, boiled, drained, with salt",
+   "جزر",
+   "جزر بلدي مجمد مسلوق",
+   "جزر مجمد مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "جزر مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 36.0,
+  "protein_100g": 0.8,
+  "default_g": 64,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Carrots, frozen, unprepared (Includes foods for USDA's Food Distribution Program)",
+   "جزر",
+   "جزر بلدي مجمد ني",
+   "جزر مجمد ني بالجرام"
+  ]
+ },
+ {
+  "name_ar": "جزر معلب بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 23.0,
+  "protein_100g": 0.6,
+  "default_g": 123,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Carrots, canned, no salt added, solids and liquids",
+   "جزر",
+   "جزر بلدي معلب بالسائل",
+   "جزر معلب بالسائل بالجرام"
+  ]
+ },
+ {
+  "name_ar": "جزر معلب مصفى",
+  "category": "خضروات",
+  "kcal_100g": 25.0,
+  "protein_100g": 0.6,
+  "default_g": 146,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Carrots, canned, no salt added, drained solids",
+   "جزر",
+   "جزر بلدي معلب مصفى",
+   "جزر معلب مصفى بالجرام"
+  ]
+ },
+ {
+  "name_ar": "حبوب ذرة بيضاء مجمدة مسلوقة",
+  "category": "خضروات",
+  "kcal_100g": 80.0,
+  "protein_100g": 2.8,
+  "default_g": 165,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Corn, sweet, white, frozen, kernels cut off cob, boiled, drained, without salt",
+   "حبوب ذرة بيضاء",
+   "حبوب دره بيضاء مجمدة مسلوقة",
+   "حبوب ذره بيضاء مجمده مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "حبوب ذرة بيضاء مجمدة نية",
+  "category": "خضروات",
+  "kcal_100g": 88.0,
+  "protein_100g": 3.0,
+  "default_g": 165,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Corn, sweet, white, frozen, kernels cut off cob, unprepared",
+   "حبوب ذرة بيضاء",
+   "حبوب دره بيضاء مجمدة نية",
+   "حبوب ذره بيضاء مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "حبوب ذرة حلوة مجمدة بالميكروويف",
+  "category": "خضروات",
+  "kcal_100g": 113.0,
+  "protein_100g": 3.6,
+  "default_g": 141,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Corn, yellow, whole kernel, frozen, microwaved",
+   "حبوب ذرة حلوة",
+   "حبوب دره حلوة مجمدة بالميكروويف",
+   "حبوب ذره حلوه مجمده بالميكروويف"
+  ]
+ },
+ {
+  "name_ar": "حبوب ذرة حلوة مجمدة مسلوقة",
+  "category": "خضروات",
+  "kcal_100g": 81.0,
+  "protein_100g": 2.5,
+  "default_g": 165,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Corn, sweet, yellow, frozen, kernels cut off cob, boiled, drained, without salt",
+   "حبوب ذرة حلوة",
+   "حبوب دره حلوة مجمدة مسلوقة",
+   "حبوب ذره حلوه مجمده مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "حبوب ذرة حلوة مجمدة نية",
+  "category": "خضروات",
+  "kcal_100g": 88.0,
+  "protein_100g": 3.0,
+  "default_g": 136,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Corn, sweet, yellow, frozen, kernels cut off cob, unprepared (Includes foods for USDA's Food Distribution Program)",
+   "حبوب ذرة حلوة",
+   "حبوب دره حلوة مجمدة نية",
+   "حبوب ذره حلوه مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "خرشوف قدسي طرطوفة",
+  "category": "خضروات",
+  "kcal_100g": 73.0,
+  "protein_100g": 2.0,
+  "default_g": 150,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Jerusalem-artichokes, raw",
+   "خرشوف بلدي قدسي طرطوفة",
+   "خرشوف قدسي طرطوفه"
+  ]
+ },
+ {
+  "name_ar": "خرشوف مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 45.0,
+  "protein_100g": 3.1,
+  "default_g": 168,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Artichokes, (globe or french), frozen, cooked, boiled, drained, without salt",
+   "خرشوف",
+   "خرشوف بلدي مجمد مسلوق",
+   "خرشوف مجمد مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "خرشوف مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 38.0,
+  "protein_100g": 2.6,
+  "default_g": 84,
+  "serving_label": "عبوة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Artichokes, (globe or french), frozen, unprepared",
+   "خرشوف",
+   "خرشوف بلدي مجمد ني",
+   "خرشوف مجمد ني بالجرام"
+  ]
+ },
+ {
+  "name_ar": "خس أحمر ورقي",
+  "category": "خضروات",
+  "kcal_100g": 13.0,
+  "protein_100g": 1.3,
+  "default_g": 28,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Lettuce, red leaf, raw",
+   "خس احمر ورقي",
+   "خس أحمر ورقي خضار"
+  ]
+ },
+ {
+  "name_ar": "خس أخضر ورقي",
+  "category": "خضروات",
+  "kcal_100g": 15.0,
+  "protein_100g": 1.4,
+  "default_g": 36,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Lettuce, green leaf, raw",
+   "خس اخضر ورقي",
+   "خس أخضر ورقي خضار"
+  ]
+ },
+ {
+  "name_ar": "خس راديكيو أحمر",
+  "category": "خضروات",
+  "kcal_100g": 23.0,
+  "protein_100g": 1.4,
+  "default_g": 40,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Radicchio, raw",
+   "خس راديكيو احمر",
+   "خس راديكيو أحمر خضار"
+  ]
+ },
+ {
+  "name_ar": "خس زبدي",
+  "category": "خضروات",
+  "kcal_100g": 13.0,
+  "protein_100g": 1.4,
+  "default_g": 55,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Lettuce, butterhead (includes boston and bibb types), raw",
+   "خس زبدي بالجرام",
+   "خس زبدي خضار"
+  ]
+ },
+ {
+  "name_ar": "خضار مشكل مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 60.0,
+  "protein_100g": 2.9,
+  "default_g": 91,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Vegetables, mixed, frozen, cooked, boiled, drained, with salt",
+   "خضار مشكل",
+   "خضار مشكل مجمد مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "خضار مشكل مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 72.0,
+  "protein_100g": 3.3,
+  "default_g": 95,
+  "serving_label": "عبوة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Vegetables, mixed, frozen, unprepared",
+   "خضار مشكل",
+   "خضار مشكل مجمد ني بالجرام"
+  ]
+ },
+ {
+  "name_ar": "خضار مشكل معلب بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 36.0,
+  "protein_100g": 1.4,
+  "default_g": 245,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Vegetables, mixed, canned, solids and liquids",
+   "خضار مشكل",
+   "خضار مشكل معلب بالسائل بالجرام"
+  ]
+ },
+ {
+  "name_ar": "خضار مشكل معلب قليل الملح",
+  "category": "خضروات",
+  "kcal_100g": 37.0,
+  "protein_100g": 1.4,
+  "default_g": 182,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Vegetables, mixed (corn, lima beans, peas, green beans, carrots) canned, no salt added",
+   "خضار مشكل",
+   "خضار مشكل معلب قليل الملح بالجرام"
+  ]
+ },
+ {
+  "name_ar": "خضار مشكل معلب مصفى",
+  "category": "خضروات",
+  "kcal_100g": 49.0,
+  "protein_100g": 2.6,
+  "default_g": 163,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Vegetables, mixed, canned, drained solids",
+   "خضار مشكل",
+   "خضار مشكل معلب مصفى بالجرام"
+  ]
+ },
+ {
+  "name_ar": "خليط ذرة وفاصوليا ليما مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 93.0,
+  "protein_100g": 4.3,
+  "default_g": 170,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Succotash, (corn and limas), frozen, cooked, boiled, drained, without salt",
+   "خليط ذرة وفاصوليا ليما",
+   "خليط دره وفاصوليا ليما مجمد مسلوق",
+   "خليط ذره وفاصوليا ليما مجمد مسلوق"
+  ]
+ },
+ {
+  "name_ar": "خليط ذرة وفاصوليا ليما مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 93.0,
+  "protein_100g": 4.3,
+  "default_g": 156,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Succotash, (corn and limas), frozen, unprepared",
+   "خليط ذرة وفاصوليا ليما",
+   "خليط دره وفاصوليا ليما مجمد ني",
+   "خليط ذره وفاصوليا ليما مجمد ني"
+  ]
+ },
+ {
+  "name_ar": "خليط ذرة وفاصوليا ليما مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 115.0,
+  "protein_100g": 5.1,
+  "default_g": 192,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Succotash, (corn and limas), cooked, boiled, drained, without salt",
+   "خليط ذرة وفاصوليا ليما",
+   "خليط دره وفاصوليا ليما مسلوق",
+   "خليط ذره وفاصوليا ليما مسلوق"
+  ]
+ },
+ {
+  "name_ar": "خليط ذرة وفاصوليا ليما معلب بالذرة الكريمية",
+  "category": "خضروات",
+  "kcal_100g": 77.0,
+  "protein_100g": 2.6,
+  "default_g": 266,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Succotash, (corn and limas), canned, with cream style corn",
+   "خليط ذرة وفاصوليا ليما",
+   "خليط دره وفاصوليا ليما معلب بالدره الكريمية",
+   "خليط ذره وفاصوليا ليما معلب بالذره الكريميه"
+  ]
+ },
+ {
+  "name_ar": "خليط ذرة وفاصوليا ليما معلب بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 63.0,
+  "protein_100g": 2.6,
+  "default_g": 255,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Succotash, (corn and limas), canned, with whole kernel corn, solids and liquids",
+   "خليط ذرة وفاصوليا ليما",
+   "خليط دره وفاصوليا ليما معلب بالسائل",
+   "خليط ذره وفاصوليا ليما معلب بالسائل"
+  ]
+ },
+ {
+  "name_ar": "خليط ذرة وفاصوليا ليما ني",
+  "category": "خضروات",
+  "kcal_100g": 99.0,
+  "protein_100g": 5.0,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Succotash, (corn and limas), raw",
+   "خليط ذرة وفاصوليا ليما",
+   "خليط دره وفاصوليا ليما ني",
+   "خليط ذره وفاصوليا ليما ني"
+  ]
+ },
+ {
+  "name_ar": "خيار مخلل حامض",
+  "category": "خضروات",
+  "kcal_100g": 11.0,
+  "protein_100g": 0.3,
+  "default_g": 155,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Pickles, cucumber, sour",
+   "خيار بلدي مخلل حامض",
+   "خيار مخلل حامض بالجرام"
+  ]
+ },
+ {
+  "name_ar": "خيار مخلل حامض قليل الصوديوم",
+  "category": "خضروات",
+  "kcal_100g": 11.0,
+  "protein_100g": 0.3,
+  "default_g": 143,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Pickles, cucumber, sour, low sodium",
+   "خيار بلدي مخلل حامض قليل الصوديوم",
+   "خيار مخلل حامض قليل الصوديوم بالجرام"
+  ]
+ },
+ {
+  "name_ar": "خيار مخلل حلو",
+  "category": "خضروات",
+  "kcal_100g": 91.0,
+  "protein_100g": 0.6,
+  "default_g": 160,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Pickles, cucumber, sweet (includes bread and butter pickles)",
+   "خيار بلدي مخلل حلو",
+   "خيار مخلل حلو بالجرام"
+  ]
+ },
+ {
+  "name_ar": "خيار مخلل حلو قليل الصوديوم",
+  "category": "خضروات",
+  "kcal_100g": 122.0,
+  "protein_100g": 0.4,
+  "default_g": 30,
+  "serving_label": null,
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Pickles, cucumber, sweet, low sodium (includes bread and butter pickles)",
+   "خيار بلدي مخلل حلو قليل الصوديوم",
+   "خيار مخلل حلو قليل الصوديوم بالجرام"
+  ]
+ },
+ {
+  "name_ar": "خيار مخلل قليل الصوديوم",
+  "category": "خضروات",
+  "kcal_100g": 12.0,
+  "protein_100g": 0.5,
+  "default_g": 35,
+  "serving_label": "حبة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Pickles, cucumber, dill, reduced sodium",
+   "خيار بلدي مخلل قليل الصوديوم",
+   "خيار مخلل قليل الصوديوم بالجرام"
+  ]
+ },
+ {
+  "name_ar": "خيار مقشر",
+  "category": "خضروات",
+  "kcal_100g": 10.0,
+  "protein_100g": 0.6,
+  "default_g": 133,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cucumber, peeled, raw",
+   "خيار بلدي مقشر",
+   "خيار مقشر بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ذرة بيضاء كريمية معلبة",
+  "category": "خضروات",
+  "kcal_100g": 74.0,
+  "protein_100g": 1.7,
+  "default_g": 256,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Corn, sweet, white, canned, cream style, regular pack",
+   "ذرة بيضاء كريمية",
+   "دره بيضاء كريمية معلبة",
+   "ذره بيضاء كريميه معلبه"
+  ]
+ },
+ {
+  "name_ar": "ذرة بيضاء معلبة بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 64.0,
+  "protein_100g": 1.9,
+  "default_g": 256,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Corn, sweet, white, canned, whole kernel, regular pack, solids and liquids",
+   "ذرة بيضاء",
+   "دره بيضاء معلبة بالسائل",
+   "ذره بيضاء معلبه بالسائل"
+  ]
+ },
+ {
+  "name_ar": "ذرة بيضاء معلبة بدون سائل",
+  "category": "خضروات",
+  "kcal_100g": 79.0,
+  "protein_100g": 2.4,
+  "default_g": 210,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Corn, sweet, white, canned, vacuum pack, regular pack",
+   "ذرة بيضاء",
+   "دره بيضاء معلبة بدون سائل",
+   "ذره بيضاء معلبه بدون سائل"
+  ]
+ },
+ {
+  "name_ar": "ذرة بيضاء معلبة مصفاة",
+  "category": "خضروات",
+  "kcal_100g": 67.0,
+  "protein_100g": 2.3,
+  "default_g": 164,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Corn, sweet, white, canned, whole kernel, drained solids",
+   "ذرة بيضاء",
+   "دره بيضاء معلبة مصفاة",
+   "ذره بيضاء معلبه مصفاه"
+  ]
+ },
+ {
+  "name_ar": "ذرة حلوة بالفلفل معلبة بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 75.0,
+  "protein_100g": 2.3,
+  "default_g": 227,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Corn with red and green peppers, canned, solids and liquids",
+   "ذرة حلوة بالفلفل",
+   "دره حلوة بالفلفل معلبة بالسائل",
+   "ذره حلوه بالفلفل معلبه بالسائل"
+  ]
+ },
+ {
+  "name_ar": "ذرة حلوة كريمية معلبة",
+  "category": "خضروات",
+  "kcal_100g": 72.0,
+  "protein_100g": 1.7,
+  "default_g": 256,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Corn, sweet, yellow, canned, cream style, regular pack",
+   "ذرة حلوة كريمية",
+   "دره حلوة كريمية معلبة",
+   "ذره حلوه كريميه معلبه"
+  ]
+ },
+ {
+  "name_ar": "ذرة حلوة معلبة بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 61.0,
+  "protein_100g": 1.9,
+  "default_g": 256,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Corn, sweet, yellow, canned, no salt added, solids and liquids (Includes foods for USDA's Food Distribution Program)",
+   "ذرة حلوة",
+   "دره حلوة معلبة بالسائل",
+   "ذره حلوه معلبه بالسائل"
+  ]
+ },
+ {
+  "name_ar": "ذرة حلوة معلبة بدون سائل",
+  "category": "خضروات",
+  "kcal_100g": 79.0,
+  "protein_100g": 2.4,
+  "default_g": 210,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Corn, sweet, yellow, canned, vacuum pack, regular pack",
+   "ذرة حلوة",
+   "دره حلوة معلبة بدون سائل",
+   "ذره حلوه معلبه بدون سائل"
+  ]
+ },
+ {
+  "name_ar": "ذرة حلوة معلبة مصفاة",
+  "category": "خضروات",
+  "kcal_100g": 64.0,
+  "protein_100g": 2.2,
+  "default_g": 150,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Corn, sweet, yellow, canned, drained solids, rinsed with tap water",
+   "ذرة حلوة",
+   "دره حلوة معلبة مصفاة",
+   "ذره حلوه معلبه مصفاه"
+  ]
+ },
+ {
+  "name_ar": "رجلة مسلوقة",
+  "category": "خضروات",
+  "kcal_100g": 18.0,
+  "protein_100g": 1.5,
+  "default_g": 115,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Purslane, cooked, boiled, drained, without salt",
+   "رجلة",
+   "رجلة بلدي مسلوقة",
+   "رجله مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "رشاد",
+  "category": "خضروات",
+  "kcal_100g": 32.0,
+  "protein_100g": 2.6,
+  "default_g": 50,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cress, garden, raw",
+   "رشاد بالجرام",
+   "رشاد خضار"
+  ]
+ },
+ {
+  "name_ar": "رشاد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 23.0,
+  "protein_100g": 1.9,
+  "default_g": 135,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cress, garden, cooked, boiled, drained, without salt",
+   "رشاد",
+   "رشاد مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "زنجبيل مخلل",
+  "category": "خضروات",
+  "kcal_100g": 20.0,
+  "protein_100g": 0.3,
+  "default_g": 25,
+  "serving_label": "ملعقة كبيرة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Ginger root, pickled, canned, with artificial sweetener",
+   "زنجبيل مخلل بالجرام",
+   "زنجبيل مخلل خضار"
+  ]
+ },
+ {
+  "name_ar": "زهر قرع عسلي",
+  "category": "خضروات",
+  "kcal_100g": 15.0,
+  "protein_100g": 1.0,
+  "default_g": 33,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Pumpkin flowers, raw",
+   "زهر قرع",
+   "زهر قرع عسلي بالجرام"
+  ]
+ },
+ {
+  "name_ar": "زهر قرع عسلي مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 15.0,
+  "protein_100g": 1.1,
+  "default_g": 134,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Pumpkin flowers, cooked, boiled, drained, without salt",
+   "زهر قرع عسلي",
+   "زهر قرع مسلوق",
+   "زهر قرع عسلي مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "زهرات بروكلي",
+  "category": "خضروات",
+  "kcal_100g": 28.0,
+  "protein_100g": 3.0,
+  "default_g": 71,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Broccoli, flower clusters, raw",
+   "زهرات بروكلي بالجرام",
+   "زهرات بروكلي خضار"
+  ]
+ },
+ {
+  "name_ar": "ساوركراوت كرنب مخلل معلب",
+  "category": "خضروات",
+  "kcal_100g": 19.0,
+  "protein_100g": 0.9,
+  "default_g": 142,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Sauerkraut, canned, solids and liquids",
+   "ساوركراوت كرنب مخلل",
+   "ساوركراوت ملفوف مخلل معلب",
+   "ساوركراوت كرنب مخلل معلب بالجرام"
+  ]
+ },
+ {
+  "name_ar": "سبانخ خردل",
+  "category": "خضروات",
+  "kcal_100g": 22.0,
+  "protein_100g": 2.2,
+  "default_g": 150,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mustard spinach, (tendergreen), raw",
+   "إسبانخ خردل",
+   "سبانخ خردل بالجرام"
+  ]
+ },
+ {
+  "name_ar": "سبانخ خردل مسلوقة",
+  "category": "خضروات",
+  "kcal_100g": 16.0,
+  "protein_100g": 1.7,
+  "default_g": 180,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mustard spinach, (tendergreen), cooked, boiled, drained, without salt",
+   "سبانخ خردل",
+   "إسبانخ خردل مسلوقة",
+   "سبانخ خردل مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "سبانخ مجمدة مسلوقة",
+  "category": "خضروات",
+  "kcal_100g": 34.0,
+  "protein_100g": 4.0,
+  "default_g": 95,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Spinach, frozen, chopped or leaf, cooked, boiled, drained, without salt",
+   "سبانخ",
+   "إسبانخ مجمدة مسلوقة",
+   "سبانخ مجمده مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "سبانخ مجمدة نية",
+  "category": "خضروات",
+  "kcal_100g": 29.0,
+  "protein_100g": 3.6,
+  "default_g": 156,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Spinach, frozen, chopped or leaf, unprepared (Includes foods for USDA's Food Distribution Program)",
+   "سبانخ",
+   "إسبانخ مجمدة نية",
+   "سبانخ مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "سبانخ معلبة بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 19.0,
+  "protein_100g": 2.1,
+  "default_g": 234,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Spinach, canned, regular pack, solids and liquids",
+   "سبانخ",
+   "إسبانخ معلبة بالسائل",
+   "سبانخ معلبه بالسائل"
+  ]
+ },
+ {
+  "name_ar": "سبانخ معلبة مصفاة",
+  "category": "خضروات",
+  "kcal_100g": 23.0,
+  "protein_100g": 2.8,
+  "default_g": 214,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Spinach, canned, regular pack, drained solids",
+   "سبانخ",
+   "إسبانخ معلبة مصفاة",
+   "سبانخ معلبه مصفاه"
+  ]
+ },
+ {
+  "name_ar": "سبانخ نيوزيلندية",
+  "category": "خضروات",
+  "kcal_100g": 14.0,
+  "protein_100g": 1.5,
+  "default_g": 56,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "New Zealand spinach, raw",
+   "سبانخ",
+   "إسبانخ نيوزيلندية",
+   "سبانخ نيوزيلنديه"
+  ]
+ },
+ {
+  "name_ar": "سبانخ نيوزيلندية مسلوقة",
+  "category": "خضروات",
+  "kcal_100g": 12.0,
+  "protein_100g": 1.3,
+  "default_g": 180,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "New Zealand spinach, cooked, boiled, drained, without salt",
+   "سبانخ",
+   "إسبانخ نيوزيلندية مسلوقة",
+   "سبانخ نيوزيلنديه مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "سلق سويسري",
+  "category": "خضروات",
+  "kcal_100g": 19.0,
+  "protein_100g": 1.8,
+  "default_g": 36,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Chard, swiss, raw",
+   "سلق سويسري بالجرام",
+   "سلق سويسري خضار"
+  ]
+ },
+ {
+  "name_ar": "سلق سويسري مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 20.0,
+  "protein_100g": 1.9,
+  "default_g": 175,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Chard, swiss, cooked, boiled, drained, with salt",
+   "سلق سويسري",
+   "سلق سويسري مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "سوفليه سبانخ",
+  "category": "خضروات",
+  "kcal_100g": 172.0,
+  "protein_100g": 7.9,
+  "default_g": 136,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Spinach souffle",
+   "سوفليه إسبانخ",
+   "سوفليه سبانخ بالجرام"
+  ]
+ },
+ {
+  "name_ar": "سيقان بروكلي",
+  "category": "خضروات",
+  "kcal_100g": 28.0,
+  "protein_100g": 3.0,
+  "default_g": 114,
+  "serving_label": null,
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Broccoli, stalks, raw",
+   "سيقان بروكلي بالجرام",
+   "سيقان بروكلي خضار"
+  ]
+ },
+ {
+  "name_ar": "طحالب كيلب",
+  "category": "خضروات",
+  "kcal_100g": 43.0,
+  "protein_100g": 1.7,
+  "default_g": 10,
+  "serving_label": "ملعقة كبيرة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Seaweed, kelp, raw",
+   "طحالب كيلب بالجرام",
+   "طحالب كيلب خضار"
+  ]
+ },
+ {
+  "name_ar": "طحالب نوري",
+  "category": "خضروات",
+  "kcal_100g": 35.0,
+  "protein_100g": 5.8,
+  "default_g": 26,
+  "serving_label": "ورقة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Seaweed, laver, raw",
+   "طحالب نوري بالجرام",
+   "طحالب نوري خضار"
+  ]
+ },
+ {
+  "name_ar": "طحالب واكامي",
+  "category": "خضروات",
+  "kcal_100g": 45.0,
+  "protein_100g": 3.0,
+  "default_g": 10,
+  "serving_label": "ملعقة كبيرة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Seaweed, wakame, raw",
+   "طحالب واكامي بالجرام",
+   "طحالب واكامي خضار"
+  ]
+ },
+ {
+  "name_ar": "طماطم برتقالية",
+  "category": "خضروات",
+  "kcal_100g": 16.0,
+  "protein_100g": 1.2,
+  "default_g": 158,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Tomatoes, orange, raw",
+   "أوطة برتقالية",
+   "طماطم برتقاليه"
+  ]
+ },
+ {
+  "name_ar": "طماطم خضراء مكسيكية توماتيو",
+  "category": "خضروات",
+  "kcal_100g": 32.0,
+  "protein_100g": 1.0,
+  "default_g": 34,
+  "serving_label": "حبة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Tomatillos, raw",
+   "أوطة خضراء مكسيكية توماتيو",
+   "طماطم خضراء مكسيكيه توماتيو"
+  ]
+ },
+ {
+  "name_ar": "طماطم صفراء",
+  "category": "خضروات",
+  "kcal_100g": 15.0,
+  "protein_100g": 1.0,
+  "default_g": 139,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Tomatoes, yellow, raw",
+   "أوطة صفراء",
+   "طماطم صفراء بالجرام"
+  ]
+ },
+ {
+  "name_ar": "طماطم مجففة بالشمس",
+  "category": "خضروات",
+  "kcal_100g": 258.0,
+  "protein_100g": 14.1,
+  "default_g": 20,
+  "serving_label": "ملعقة كبيرة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Tomatoes, sun-dried",
+   "أوطة مجففة بالشمس",
+   "طماطم مجففه بالشمس"
+  ]
+ },
+ {
+  "name_ar": "طماطم مجففة محفوظة بالزيت",
+  "category": "خضروات",
+  "kcal_100g": 213.0,
+  "protein_100g": 5.1,
+  "default_g": 20,
+  "serving_label": "ملعقة كبيرة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Tomatoes, sun-dried, packed in oil, drained",
+   "أوطة مجففة محفوظة بالزيت",
+   "طماطم مجففه محفوظه بالزيت"
+  ]
+ },
+ {
+  "name_ar": "طماطم مسبكة مطبوخة",
+  "category": "خضروات",
+  "kcal_100g": 79.0,
+  "protein_100g": 2.0,
+  "default_g": 101,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Tomatoes, red, ripe, cooked, stewed",
+   "طماطم مسبكة",
+   "أوطة مسبكة مطبوخة",
+   "طماطم مسبكه مطبوخه"
+  ]
+ },
+ {
+  "name_ar": "طماطم مسبكة معلبة",
+  "category": "خضروات",
+  "kcal_100g": 26.0,
+  "protein_100g": 0.9,
+  "default_g": 255,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Tomatoes, red, ripe, canned, stewed",
+   "طماطم مسبكة",
+   "أوطة مسبكة معلبة",
+   "طماطم مسبكه معلبه"
+  ]
+ },
+ {
+  "name_ar": "طماطم مطبوخة",
+  "category": "خضروات",
+  "kcal_100g": 18.0,
+  "protein_100g": 0.9,
+  "default_g": 240,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Tomatoes, red, ripe, cooked",
+   "طماطم",
+   "أوطة مطبوخة",
+   "طماطم مطبوخه"
+  ]
+ },
+ {
+  "name_ar": "طماطم معلبة بالفلفل الأخضر الحار",
+  "category": "خضروات",
+  "kcal_100g": 15.0,
+  "protein_100g": 0.7,
+  "default_g": 241,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Tomatoes, red, ripe, canned, with green chilies",
+   "طماطم",
+   "أوطة معلبة بالفلفل الأخضر الحار",
+   "طماطم معلبه بالفلفل الاخضر الحار"
+  ]
+ },
+ {
+  "name_ar": "طماطم معلبة بعصير الطماطم",
+  "category": "خضروات",
+  "kcal_100g": 16.0,
+  "protein_100g": 0.8,
+  "default_g": 240,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Tomatoes, red, ripe, canned, packed in tomato juice",
+   "طماطم",
+   "أوطة معلبة بعصير الأوطة",
+   "طماطم معلبه بعصير الطماطم"
+  ]
+ },
+ {
+  "name_ar": "عشبة الليمون",
+  "category": "خضروات",
+  "kcal_100g": 99.0,
+  "protein_100g": 1.8,
+  "default_g": 67,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Lemon grass (citronella), raw",
+   "عشبه الليمون",
+   "عشبة الليمون خضار"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا خضراء بالميكروويف",
+  "category": "خضروات",
+  "kcal_100g": 33.0,
+  "protein_100g": 2.3,
+  "default_g": 116,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beans, snap, green, microwaved",
+   "فاصوليا خضراء",
+   "فاصوليا خضرا بالميكروويف",
+   "فاصوليا خضراء بالميكروويف بالجرام"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا خضراء متبلة معلبة بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 16.0,
+  "protein_100g": 0.8,
+  "default_g": 114,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beans, snap, canned, all styles, seasoned, solids and liquids",
+   "فاصوليا خضراء متبلة",
+   "فاصوليا خضرا متبلة معلبة بالسائل",
+   "فاصوليا خضراء متبله معلبه بالسائل"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا خضراء مجمدة بالميكروويف",
+  "category": "خضروات",
+  "kcal_100g": 33.0,
+  "protein_100g": 2.0,
+  "default_g": 111,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beans, snap, green, frozen, all styles, microwaved",
+   "فاصوليا خضراء",
+   "فاصوليا خضرا مجمدة بالميكروويف",
+   "فاصوليا خضراء مجمده بالميكروويف"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا خضراء مجمدة مسلوقة",
+  "category": "خضروات",
+  "kcal_100g": 28.0,
+  "protein_100g": 1.5,
+  "default_g": 135,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beans, snap, green, frozen, cooked, boiled, drained, with salt",
+   "فاصوليا خضراء",
+   "فاصوليا خضرا مجمدة مسلوقة",
+   "فاصوليا خضراء مجمده مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا خضراء مجمدة نية",
+  "category": "خضروات",
+  "kcal_100g": 33.0,
+  "protein_100g": 1.8,
+  "default_g": 121,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beans, snap, green, frozen, all styles, unprepared (Includes foods for USDA's Food Distribution Program)",
+   "فاصوليا خضراء",
+   "فاصوليا خضرا مجمدة نية",
+   "فاصوليا خضراء مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا خضراء معلبة بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 15.0,
+  "protein_100g": 0.8,
+  "default_g": 120,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beans, snap, green, canned, no salt added, solids and liquids",
+   "فاصوليا خضراء",
+   "فاصوليا خضرا معلبة بالسائل",
+   "فاصوليا خضراء معلبه بالسائل"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا خضراء معلبة مصفاة",
+  "category": "خضروات",
+  "kcal_100g": 22.0,
+  "protein_100g": 1.1,
+  "default_g": 153,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beans, snap, green, canned, no salt added, drained solids",
+   "فاصوليا خضراء",
+   "فاصوليا خضرا معلبة مصفاة",
+   "فاصوليا خضراء معلبه مصفاه"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا صفراء مجمدة مسلوقة",
+  "category": "خضروات",
+  "kcal_100g": 28.0,
+  "protein_100g": 1.5,
+  "default_g": 135,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beans, snap, yellow, frozen, cooked, boiled, drained, without salt",
+   "فاصوليا صفراء",
+   "فاصوليا صفراء مجمده مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا صفراء مجمدة نية",
+  "category": "خضروات",
+  "kcal_100g": 33.0,
+  "protein_100g": 1.8,
+  "default_g": 121,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beans, snap, yellow, frozen, all styles, unprepared",
+   "فاصوليا صفراء",
+   "فاصوليا صفراء مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا صفراء معلبة بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 15.0,
+  "protein_100g": 0.8,
+  "default_g": 120,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beans, snap, yellow, canned, regular pack, solids and liquids",
+   "فاصوليا صفراء",
+   "فاصوليا صفراء معلبه بالسائل"
+  ]
+ },
+ {
+  "name_ar": "فاصوليا صفراء معلبة مصفاة",
+  "category": "خضروات",
+  "kcal_100g": 20.0,
+  "protein_100g": 1.1,
+  "default_g": 153,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beans, snap, yellow, canned, regular pack, drained solids",
+   "فاصوليا صفراء",
+   "فاصوليا صفراء معلبه مصفاه"
+  ]
+ },
+ {
+  "name_ar": "فجل أبيض طويل",
+  "category": "خضروات",
+  "kcal_100g": 14.0,
+  "protein_100g": 1.1,
+  "default_g": 50,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Radishes, white icicle, raw",
+   "فجل ابيض طويل",
+   "فجل أبيض طويل خضار"
+  ]
+ },
+ {
+  "name_ar": "فجل أبيض مجفف",
+  "category": "خضروات",
+  "kcal_100g": 271.0,
+  "protein_100g": 7.9,
+  "default_g": 20,
+  "serving_label": "ملعقة كبيرة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Radishes, oriental, dried",
+   "فجل ابيض مجفف",
+   "فجل أبيض مجفف خضار"
+  ]
+ },
+ {
+  "name_ar": "فجل مخلل هاواي",
+  "category": "خضروات",
+  "kcal_100g": 28.0,
+  "protein_100g": 1.1,
+  "default_g": 150,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Radishes, hawaiian style, pickled",
+   "فجل مخلل هاواي بالجرام",
+   "فجل مخلل هاواي خضار"
+  ]
+ },
+ {
+  "name_ar": "فطر أذن الخشب مجفف",
+  "category": "خضروات",
+  "kcal_100g": 284.0,
+  "protein_100g": 9.2,
+  "default_g": 28,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Fungi, Cloud ears, dried",
+   "فطر اذن الخشب مجفف",
+   "فطر أذن الخشب مجفف خضار"
+  ]
+ },
+ {
+  "name_ar": "فلفل أحمر مجفف بالتجميد",
+  "category": "خضروات",
+  "kcal_100g": 314.0,
+  "protein_100g": 17.9,
+  "default_g": 5,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peppers, sweet, red, freeze-dried",
+   "فلفل احمر مجفف بالتجميد",
+   "فلفل أحمر مجفف بالتجميد خضار"
+  ]
+ },
+ {
+  "name_ar": "فلفل أحمر مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 16.0,
+  "protein_100g": 0.9,
+  "default_g": 135,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peppers, sweet, red, frozen, chopped, boiled, drained, without salt",
+   "فلفل أحمر",
+   "فلفل احمر مجمد مسلوق"
+  ]
+ },
+ {
+  "name_ar": "فلفل أحمر مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 20.0,
+  "protein_100g": 1.1,
+  "default_g": 95,
+  "serving_label": "عبوة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peppers, sweet, red, frozen, chopped, unprepared",
+   "فلفل أحمر",
+   "فلفل احمر مجمد ني"
+  ]
+ },
+ {
+  "name_ar": "فلفل أحمر معلب بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 18.0,
+  "protein_100g": 0.8,
+  "default_g": 140,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peppers, sweet, red, canned, solids and liquids",
+   "فلفل أحمر",
+   "فلفل احمر معلب بالسائل"
+  ]
+ },
+ {
+  "name_ar": "فلفل أخضر مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 18.0,
+  "protein_100g": 0.9,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peppers, sweet, green, frozen, chopped, boiled, drained, without salt",
+   "فلفل أخضر",
+   "فلفل اخضر مجمد مسلوق"
+  ]
+ },
+ {
+  "name_ar": "فلفل أخضر مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 20.0,
+  "protein_100g": 1.1,
+  "default_g": 95,
+  "serving_label": "عبوة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peppers, sweet, green, frozen, chopped, unprepared",
+   "فلفل أخضر",
+   "فلفل اخضر مجمد ني"
+  ]
+ },
+ {
+  "name_ar": "فلفل أخضر معلب بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 18.0,
+  "protein_100g": 0.8,
+  "default_g": 140,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peppers, sweet, green, canned, solids and liquids",
+   "فلفل أخضر",
+   "فلفل اخضر معلب بالسائل"
+  ]
+ },
+ {
+  "name_ar": "فلفل أنشو مجفف",
+  "category": "خضروات",
+  "kcal_100g": 281.0,
+  "protein_100g": 11.9,
+  "default_g": 17,
+  "serving_label": "حبة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peppers, ancho, dried",
+   "فلفل انشو مجفف",
+   "فلفل أنشو مجفف خضار"
+  ]
+ },
+ {
+  "name_ar": "فلفل باسيلا مجفف",
+  "category": "خضروات",
+  "kcal_100g": 345.0,
+  "protein_100g": 12.3,
+  "default_g": 7,
+  "serving_label": "حبة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peppers, pasilla, dried",
+   "فلفل باسيلا مجفف بالجرام",
+   "فلفل باسيلا مجفف خضار"
+  ]
+ },
+ {
+  "name_ar": "فلفل بانانا",
+  "category": "خضروات",
+  "kcal_100g": 27.0,
+  "protein_100g": 1.7,
+  "default_g": 124,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Pepper, banana, raw",
+   "فلفل بانانا بالجرام",
+   "فلفل بانانا خضار"
+  ]
+ },
+ {
+  "name_ar": "فلفل بيمينتو معلب",
+  "category": "خضروات",
+  "kcal_100g": 23.0,
+  "protein_100g": 1.1,
+  "default_g": 12,
+  "serving_label": "ملعقة كبيرة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Pimento, canned",
+   "فلفل بيمينتو",
+   "فلفل بيمينتو معلب بالجرام"
+  ]
+ },
+ {
+  "name_ar": "فلفل حار أحمر",
+  "category": "خضروات",
+  "kcal_100g": 40.0,
+  "protein_100g": 1.9,
+  "default_g": 45,
+  "serving_label": "حبة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peppers, hot chili, red, raw",
+   "فلفل حار احمر",
+   "فلفل حار أحمر خضار"
+  ]
+ },
+ {
+  "name_ar": "فلفل حار أحمر معلب بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 21.0,
+  "protein_100g": 0.9,
+  "default_g": 73,
+  "serving_label": "حبة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peppers, hot chili, red, canned, excluding seeds, solids and liquids",
+   "فلفل حار أحمر",
+   "فلفل حار احمر معلب بالسائل"
+  ]
+ },
+ {
+  "name_ar": "فلفل حار أخضر",
+  "category": "خضروات",
+  "kcal_100g": 40.0,
+  "protein_100g": 2.0,
+  "default_g": 45,
+  "serving_label": "حبة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peppers, hot chili, green, raw",
+   "فلفل حار اخضر",
+   "فلفل حار أخضر خضار"
+  ]
+ },
+ {
+  "name_ar": "فلفل حار أخضر معلب بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 21.0,
+  "protein_100g": 0.7,
+  "default_g": 139,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peppers, chili, green, canned",
+   "فلفل حار أخضر",
+   "فلفل حار اخضر معلب بالسائل"
+  ]
+ },
+ {
+  "name_ar": "فلفل حار مجفف بالشمس",
+  "category": "خضروات",
+  "kcal_100g": 324.0,
+  "protein_100g": 10.6,
+  "default_g": 37,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peppers, hot chile, sun-dried",
+   "فلفل حار مجفف بالشمس بالجرام",
+   "فلفل حار مجفف بالشمس خضار"
+  ]
+ },
+ {
+  "name_ar": "فلفل حار مخلل معلب",
+  "category": "خضروات",
+  "kcal_100g": 22.0,
+  "protein_100g": 0.8,
+  "default_g": 34,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peppers, hot pickled, canned",
+   "فلفل حار مخلل",
+   "فلفل حار مخلل معلب بالجرام"
+  ]
+ },
+ {
+  "name_ar": "فلفل سيرانو",
+  "category": "خضروات",
+  "kcal_100g": 32.0,
+  "protein_100g": 1.7,
+  "default_g": 105,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peppers, serrano, raw",
+   "فلفل سيرانو بالجرام",
+   "فلفل سيرانو خضار"
+  ]
+ },
+ {
+  "name_ar": "فلفل مجري",
+  "category": "خضروات",
+  "kcal_100g": 29.0,
+  "protein_100g": 0.8,
+  "default_g": 27,
+  "serving_label": "حبة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peppers, hungarian, raw",
+   "فلفل مجري بالجرام",
+   "فلفل مجري خضار"
+  ]
+ },
+ {
+  "name_ar": "فلفل هالبينو معلب بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 27.0,
+  "protein_100g": 0.9,
+  "default_g": 136,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Peppers, jalapeno, canned, solids and liquids",
+   "فلفل هالبينو",
+   "هالبينو معلب بالسائل",
+   "فلفل هالبينو معلب بالسائل بالجرام"
+  ]
+ },
+ {
+  "name_ar": "قرع أبيض كالاباش",
+  "category": "خضروات",
+  "kcal_100g": 14.0,
+  "protein_100g": 0.6,
+  "default_g": 58,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Gourd, white-flowered (calabash), raw",
+   "قرع ابيض كالاباش",
+   "قرع أبيض كالاباش خضار"
+  ]
+ },
+ {
+  "name_ar": "قرع أبيض كالاباش مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 15.0,
+  "protein_100g": 0.6,
+  "default_g": 146,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Gourd, white-flowered (calabash), cooked, boiled, drained, without salt",
+   "قرع أبيض كالاباش",
+   "قرع ابيض كالاباش مسلوق"
+  ]
+ },
+ {
+  "name_ar": "قرع بلوطي",
+  "category": "خضروات",
+  "kcal_100g": 40.0,
+  "protein_100g": 0.8,
+  "default_g": 140,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, winter, acorn, raw",
+   "قرع بلوطي بالجرام",
+   "قرع بلوطي خضار"
+  ]
+ },
+ {
+  "name_ar": "قرع بلوطي مشوي بالفرن",
+  "category": "خضروات",
+  "kcal_100g": 56.0,
+  "protein_100g": 1.1,
+  "default_g": 205,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, winter, acorn, cooked, baked, without salt",
+   "قرع بلوطي",
+   "قرع بلوطي مشوي بالفرن بالجرام"
+  ]
+ },
+ {
+  "name_ar": "قرع بلوطي مهروس",
+  "category": "خضروات",
+  "kcal_100g": 34.0,
+  "protein_100g": 0.7,
+  "default_g": 245,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, winter, acorn, cooked, boiled, mashed, without salt",
+   "قرع بلوطي مهروس بالجرام",
+   "قرع بلوطي مهروس خضار"
+  ]
+ },
+ {
+  "name_ar": "قرع جوزي باترنات",
+  "category": "خضروات",
+  "kcal_100g": 45.0,
+  "protein_100g": 1.0,
+  "default_g": 140,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, winter, butternut, raw",
+   "قرع جوزي باترنات بالجرام",
+   "قرع جوزي باترنات خضار"
+  ]
+ },
+ {
+  "name_ar": "قرع جوزي باترنات مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 39.0,
+  "protein_100g": 1.2,
+  "default_g": 240,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, winter, butternut, frozen, cooked, boiled, without salt",
+   "قرع جوزي باترنات",
+   "قرع جوزي باترنات مجمد مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "قرع جوزي باترنات مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 57.0,
+  "protein_100g": 1.8,
+  "default_g": 113,
+  "serving_label": "عبوة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, winter, butternut, frozen, unprepared",
+   "قرع جوزي باترنات",
+   "قرع جوزي باترنات مجمد ني بالجرام"
+  ]
+ },
+ {
+  "name_ar": "قرع جوزي باترنات مشوي بالفرن",
+  "category": "خضروات",
+  "kcal_100g": 40.0,
+  "protein_100g": 0.9,
+  "default_g": 205,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, winter, butternut, cooked, baked, without salt",
+   "قرع جوزي باترنات",
+   "قرع جوزي باترنات مشوي بالفرن بالجرام"
+  ]
+ },
+ {
+  "name_ar": "قرع سباجيتي",
+  "category": "خضروات",
+  "kcal_100g": 31.0,
+  "protein_100g": 0.6,
+  "default_g": 101,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, winter, spaghetti, raw",
+   "قرع سباجيتي بالجرام",
+   "قرع سباجيتي خضار"
+  ]
+ },
+ {
+  "name_ar": "قرع سباجيتي مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 27.0,
+  "protein_100g": 0.7,
+  "default_g": 155,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, winter, spaghetti, cooked, boiled, drained, or baked, without salt",
+   "قرع سباجيتي",
+   "قرع سباجيتي مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "قرع شتوي",
+  "category": "خضروات",
+  "kcal_100g": 34.0,
+  "protein_100g": 0.9,
+  "default_g": 116,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, winter, all varieties, raw",
+   "قرع شتوي بالجرام",
+   "قرع شتوي خضار"
+  ]
+ },
+ {
+  "name_ar": "قرع شتوي مشوي بالفرن",
+  "category": "خضروات",
+  "kcal_100g": 37.0,
+  "protein_100g": 0.9,
+  "default_g": 205,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, winter, all varieties, cooked, baked, with salt",
+   "قرع شتوي",
+   "قرع شتوي مشوي بالفرن بالجرام"
+  ]
+ },
+ {
+  "name_ar": "قرع عسلي معلب",
+  "category": "خضروات",
+  "kcal_100g": 34.0,
+  "protein_100g": 1.1,
+  "default_g": 245,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Pumpkin, canned, without salt",
+   "قرع عسلي",
+   "قرع معلب",
+   "قرع عسلي معلب بالجرام"
+  ]
+ },
+ {
+  "name_ar": "قرع مر كاريلا",
+  "category": "خضروات",
+  "kcal_100g": 17.0,
+  "protein_100g": 1.0,
+  "default_g": 93,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Balsam-pear (bitter gourd), pods, raw",
+   "قرع مر كاريلا بالجرام",
+   "قرع مر كاريلا خضار"
+  ]
+ },
+ {
+  "name_ar": "قرع مر كاريلا مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 19.0,
+  "protein_100g": 0.8,
+  "default_g": 124,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Balsam-pear (bitter gourd), pods, cooked, boiled, drained, without salt",
+   "قرع مر كاريلا",
+   "قرع مر كاريلا مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "قرع هابارد",
+  "category": "خضروات",
+  "kcal_100g": 40.0,
+  "protein_100g": 2.0,
+  "default_g": 116,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, winter, hubbard, raw",
+   "قرع هابارد بالجرام",
+   "قرع هابارد خضار"
+  ]
+ },
+ {
+  "name_ar": "قرع هابارد مشوي بالفرن",
+  "category": "خضروات",
+  "kcal_100g": 50.0,
+  "protein_100g": 2.5,
+  "default_g": 205,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, winter, hubbard, baked, without salt",
+   "قرع هابارد",
+   "قرع هابارد مشوي بالفرن بالجرام"
+  ]
+ },
+ {
+  "name_ar": "قرع هابارد مهروس",
+  "category": "خضروات",
+  "kcal_100g": 30.0,
+  "protein_100g": 1.5,
+  "default_g": 236,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, winter, hubbard, cooked, boiled, mashed, without salt",
+   "قرع هابارد مهروس بالجرام",
+   "قرع هابارد مهروس خضار"
+  ]
+ },
+ {
+  "name_ar": "قرنبيط أخضر",
+  "category": "خضروات",
+  "kcal_100g": 31.0,
+  "protein_100g": 3.0,
+  "default_g": 64,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cauliflower, green, raw",
+   "أرنبيط أخضر",
+   "قرنبيط اخضر"
+  ]
+ },
+ {
+  "name_ar": "قرنبيط أخضر مطبوخ",
+  "category": "خضروات",
+  "kcal_100g": 32.0,
+  "protein_100g": 3.0,
+  "default_g": 90,
+  "serving_label": "حبة",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cauliflower, green, cooked, no salt added",
+   "قرنبيط أخضر",
+   "أرنبيط أخضر مطبوخ",
+   "قرنبيط اخضر مطبوخ"
+  ]
+ },
+ {
+  "name_ar": "قرنبيط مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 17.0,
+  "protein_100g": 1.6,
+  "default_g": 180,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cauliflower, frozen, cooked, boiled, drained, with salt",
+   "قرنبيط",
+   "أرنبيط مجمد مسلوق",
+   "قرنبيط مجمد مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "قرنبيط مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 24.0,
+  "protein_100g": 2.0,
+  "default_g": 66,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cauliflower, frozen, unprepared",
+   "قرنبيط",
+   "أرنبيط مجمد ني",
+   "قرنبيط مجمد ني بالجرام"
+  ]
+ },
+ {
+  "name_ar": "قرون مورينجا",
+  "category": "خضروات",
+  "kcal_100g": 37.0,
+  "protein_100g": 2.1,
+  "default_g": 100,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Drumstick pods, raw",
+   "قرون مورينجا بالجرام",
+   "قرون مورينجا خضار"
+  ]
+ },
+ {
+  "name_ar": "قرون مورينجا مسلوقة",
+  "category": "خضروات",
+  "kcal_100g": 36.0,
+  "protein_100g": 2.1,
+  "default_g": 118,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Drumstick pods, cooked, boiled, drained, with salt",
+   "قرون مورينجا",
+   "قرون مورينجا مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "قشر بطاطس بالميكروويف",
+  "category": "خضروات",
+  "kcal_100g": 132.0,
+  "protein_100g": 4.4,
+  "default_g": 58,
+  "serving_label": "قشرة",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, microwaved, cooked in skin, skin, without salt",
+   "قشر بطاطس",
+   "قشر بطاطا بالميكروويف",
+   "قشر بطاطس بالميكروويف بالجرام"
+  ]
+ },
+ {
+  "name_ar": "قشر بطاطس مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 78.0,
+  "protein_100g": 2.9,
+  "default_g": 34,
+  "serving_label": "قشرة",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, boiled, cooked in skin, skin, without salt",
+   "قشر بطاطس",
+   "قشر بطاطا مسلوق",
+   "قشر بطاطس مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "قشر بطاطس مشوي بالفرن",
+  "category": "خضروات",
+  "kcal_100g": 198.0,
+  "protein_100g": 4.3,
+  "default_g": 58,
+  "serving_label": "قشرة",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, baked, skin, without salt",
+   "قشر بطاطس",
+   "قشر بطاطا مشوي بالفرن",
+   "قشر بطاطس مشوي بالفرن بالجرام"
+  ]
+ },
+ {
+  "name_ar": "قشر بطاطس ني",
+  "category": "خضروات",
+  "kcal_100g": 58.0,
+  "protein_100g": 2.6,
+  "default_g": 38,
+  "serving_label": "قشرة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, raw, skin",
+   "قشر بطاطس",
+   "قشر بطاطا ني",
+   "قشر بطاطس ني بالجرام"
+  ]
+ },
+ {
+  "name_ar": "قلب نخيل معلب",
+  "category": "خضروات",
+  "kcal_100g": 28.0,
+  "protein_100g": 2.5,
+  "default_g": 146,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Hearts of palm, canned",
+   "قلب نخيل",
+   "قلب نخيل معلب بالجرام"
+  ]
+ },
+ {
+  "name_ar": "قلقاس تاهيتي",
+  "category": "خضروات",
+  "kcal_100g": 44.0,
+  "protein_100g": 2.8,
+  "default_g": 125,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Taro, tahitian, raw",
+   "قلقاس بلدي تاهيتي",
+   "قلقاس تاهيتي بالجرام"
+  ]
+ },
+ {
+  "name_ar": "قلقاس تاهيتي مطبوخ",
+  "category": "خضروات",
+  "kcal_100g": 44.0,
+  "protein_100g": 4.2,
+  "default_g": 137,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Taro, tahitian, cooked, with salt",
+   "قلقاس تاهيتي",
+   "قلقاس بلدي تاهيتي مطبوخ",
+   "قلقاس تاهيتي مطبوخ بالجرام"
+  ]
+ },
+ {
+  "name_ar": "قلقاس مطبوخ",
+  "category": "خضروات",
+  "kcal_100g": 142.0,
+  "protein_100g": 0.5,
+  "default_g": 132,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Taro, cooked, without salt",
+   "قلقاس",
+   "قلقاس بلدي مطبوخ",
+   "قلقاس مطبوخ بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كاردون خرشوف بري",
+  "category": "خضروات",
+  "kcal_100g": 17.0,
+  "protein_100g": 0.7,
+  "default_g": 178,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cardoon, raw",
+   "كاردون خرشوف بلدي بري",
+   "كاردون خرشوف بري بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كاردون خرشوف بري مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 20.0,
+  "protein_100g": 0.8,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cardoon, cooked, boiled, drained, with salt",
+   "كاردون خرشوف بري",
+   "كاردون خرشوف بلدي بري مسلوق",
+   "كاردون خرشوف بري مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كاسافا",
+  "category": "خضروات",
+  "kcal_100g": 160.0,
+  "protein_100g": 1.4,
+  "default_g": 206,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cassava, raw",
+   "كاسافا بالجرام",
+   "كاسافا خضار"
+  ]
+ },
+ {
+  "name_ar": "كرات مجفف بالتجميد",
+  "category": "خضروات",
+  "kcal_100g": 321.0,
+  "protein_100g": 15.2,
+  "default_g": 20,
+  "serving_label": "ملعقة كبيرة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Leeks, (bulb and lower-leaf portion), freeze-dried",
+   "كرات مجفف بالتجميد بالجرام",
+   "كرات مجفف بالتجميد خضار"
+  ]
+ },
+ {
+  "name_ar": "كرفس جذري",
+  "category": "خضروات",
+  "kcal_100g": 42.0,
+  "protein_100g": 1.5,
+  "default_g": 156,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Celeriac, raw",
+   "كرفس بلدي جذري",
+   "كرفس جذري بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كرفس جذري مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 27.0,
+  "protein_100g": 1.0,
+  "default_g": 155,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Celeriac, cooked, boiled, drained, with salt",
+   "كرفس جذري",
+   "كرفس بلدي جذري مسلوق",
+   "كرفس جذري مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كرنب",
+  "category": "خضروات",
+  "kcal_100g": 25.0,
+  "protein_100g": 1.3,
+  "default_g": 89,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cabbage, raw",
+   "ملفوف",
+   "كرنب بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كرنب أبو ركبة كولرابي",
+  "category": "خضروات",
+  "kcal_100g": 27.0,
+  "protein_100g": 1.7,
+  "default_g": 135,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Kohlrabi, raw",
+   "ملفوف أبو ركبة كولرابي",
+   "كرنب ابو ركبه كولرابي"
+  ]
+ },
+ {
+  "name_ar": "كرنب أبو ركبة كولرابي مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 29.0,
+  "protein_100g": 1.8,
+  "default_g": 165,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Kohlrabi, cooked, boiled, drained, without salt",
+   "كرنب أبو ركبة كولرابي",
+   "ملفوف أبو ركبة كولرابي مسلوق",
+   "كرنب ابو ركبه كولرابي مسلوق"
+  ]
+ },
+ {
+  "name_ar": "كرنب أخضر ورقي كولارد",
+  "category": "خضروات",
+  "kcal_100g": 32.0,
+  "protein_100g": 3.0,
+  "default_g": 36,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Collards, raw",
+   "ملفوف أخضر ورقي كولارد",
+   "كرنب اخضر ورقي كولارد"
+  ]
+ },
+ {
+  "name_ar": "كرنب أخضر ورقي كولارد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 33.0,
+  "protein_100g": 2.7,
+  "default_g": 190,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Collards, cooked, boiled, drained, with salt",
+   "كرنب أخضر ورقي كولارد",
+   "ملفوف أخضر ورقي كولارد مسلوق",
+   "كرنب اخضر ورقي كولارد مسلوق"
+  ]
+ },
+ {
+  "name_ar": "كرنب أخضر ورقي مقطع مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 36.0,
+  "protein_100g": 3.0,
+  "default_g": 170,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Collards, frozen, chopped, cooked, boiled, drained, with salt",
+   "كرنب أخضر ورقي مقطع",
+   "ملفوف أخضر ورقي مقطع مجمد مسلوق",
+   "كرنب اخضر ورقي مقطع مجمد مسلوق"
+  ]
+ },
+ {
+  "name_ar": "كرنب أخضر ورقي مقطع مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 33.0,
+  "protein_100g": 2.7,
+  "default_g": 95,
+  "serving_label": "عبوة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Collards, frozen, chopped, unprepared",
+   "كرنب أخضر ورقي مقطع",
+   "ملفوف أخضر ورقي مقطع مجمد ني",
+   "كرنب اخضر ورقي مقطع مجمد ني"
+  ]
+ },
+ {
+  "name_ar": "كرنب بروكسل مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 42.0,
+  "protein_100g": 3.6,
+  "default_g": 155,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Brussels sprouts, frozen, cooked, boiled, drained, with salt",
+   "كرنب بروكسل",
+   "ملفوف بروكسل مجمد مسلوق",
+   "كرنب بروكسل مجمد مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كرنب بروكسل مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 41.0,
+  "protein_100g": 3.8,
+  "default_g": 95,
+  "serving_label": "عبوة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Brussels sprouts, frozen, unprepared",
+   "كرنب بروكسل",
+   "ملفوف بروكسل مجمد ني",
+   "كرنب بروكسل مجمد ني بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كرنب خردل مملح",
+  "category": "خضروات",
+  "kcal_100g": 28.0,
+  "protein_100g": 1.1,
+  "default_g": 128,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cabbage, mustard, salted",
+   "ملفوف خردل مملح",
+   "كرنب خردل مملح بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كرنب سافوي",
+  "category": "خضروات",
+  "kcal_100g": 27.0,
+  "protein_100g": 2.0,
+  "default_g": 70,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cabbage, savoy, raw",
+   "ملفوف سافوي",
+   "كرنب سافوي بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كرنب سافوي مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 24.0,
+  "protein_100g": 1.8,
+  "default_g": 145,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cabbage, savoy, cooked, boiled, drained, with salt",
+   "كرنب سافوي",
+   "ملفوف سافوي مسلوق",
+   "كرنب سافوي مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كرنب صيني بوك تشوي",
+  "category": "خضروات",
+  "kcal_100g": 13.0,
+  "protein_100g": 1.5,
+  "default_g": 70,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cabbage, chinese (pak-choi), raw",
+   "ملفوف صيني بوك تشوي",
+   "كرنب صيني بوك تشوي بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كرنب صيني بوك تشوي مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 12.0,
+  "protein_100g": 1.6,
+  "default_g": 170,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cabbage, chinese (pak-choi), cooked, boiled, drained, with salt",
+   "كرنب صيني بوك تشوي",
+   "ملفوف صيني بوك تشوي مسلوق",
+   "كرنب صيني بوك تشوي مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كرنب صيني نابا",
+  "category": "خضروات",
+  "kcal_100g": 16.0,
+  "protein_100g": 1.2,
+  "default_g": 76,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cabbage, chinese (pe-tsai), raw",
+   "ملفوف صيني نابا",
+   "كرنب صيني نابا بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كرنب صيني نابا مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 14.0,
+  "protein_100g": 1.5,
+  "default_g": 119,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cabbage, chinese (pe-tsai), cooked, boiled, drained, with salt",
+   "كرنب صيني نابا",
+   "ملفوف صيني نابا مسلوق",
+   "كرنب صيني نابا مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كرنب مخلل ياباني",
+  "category": "خضروات",
+  "kcal_100g": 30.0,
+  "protein_100g": 1.6,
+  "default_g": 150,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cabbage, japanese style, fresh, pickled",
+   "ملفوف مخلل ياباني",
+   "كرنب مخلل ياباني بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كرنب مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 23.0,
+  "protein_100g": 1.3,
+  "default_g": 75,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cabbage, cooked, boiled, drained, without salt",
+   "كرنب",
+   "ملفوف مسلوق",
+   "كرنب مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كرنب نابا مطبوخ",
+  "category": "خضروات",
+  "kcal_100g": 12.0,
+  "protein_100g": 1.1,
+  "default_g": 109,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cabbage, napa, cooked",
+   "كرنب نابا",
+   "ملفوف نابا مطبوخ",
+   "كرنب نابا مطبوخ بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كستناء ماء",
+  "category": "خضروات",
+  "kcal_100g": 97.0,
+  "protein_100g": 1.4,
+  "default_g": 62,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Waterchestnuts, chinese, (matai), raw",
+   "كستناء ماء بالجرام",
+   "كستناء ماء خضار"
+  ]
+ },
+ {
+  "name_ar": "كستناء ماء معلبة بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 50.0,
+  "protein_100g": 0.9,
+  "default_g": 70,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Waterchestnuts, chinese, canned, solids and liquids",
+   "كستناء ماء",
+   "كستناء ماء معلبه بالسائل"
+  ]
+ },
+ {
+  "name_ar": "كوز ذرة بيضاء مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 94.0,
+  "protein_100g": 3.1,
+  "default_g": 165,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Corn, sweet, white, frozen, kernels on cob, cooked, boiled, drained, without salt",
+   "كوز ذرة بيضاء",
+   "كوز دره بيضاء مجمد مسلوق",
+   "كوز ذره بيضاء مجمد مسلوق"
+  ]
+ },
+ {
+  "name_ar": "كوز ذرة بيضاء مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 98.0,
+  "protein_100g": 3.3,
+  "default_g": 165,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Corn, sweet, white, frozen, kernels on cob, unprepared",
+   "كوز ذرة بيضاء",
+   "كوز دره بيضاء مجمد ني",
+   "كوز ذره بيضاء مجمد ني"
+  ]
+ },
+ {
+  "name_ar": "كوز ذرة حلوة مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 94.0,
+  "protein_100g": 3.1,
+  "default_g": 165,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Corn, sweet, yellow, frozen, kernels on cob, cooked, boiled, drained, without salt",
+   "كوز ذرة حلوة",
+   "كوز دره حلوة مجمد مسلوق",
+   "كوز ذره حلوه مجمد مسلوق"
+  ]
+ },
+ {
+  "name_ar": "كوز ذرة حلوة مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 98.0,
+  "protein_100g": 3.3,
+  "default_g": 165,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Corn, sweet, yellow, frozen, kernels on cob, unprepared",
+   "كوز ذرة حلوة",
+   "كوز دره حلوة مجمد ني",
+   "كوز ذره حلوه مجمد ني"
+  ]
+ },
+ {
+  "name_ar": "كوسة صغيرة بيبي",
+  "category": "خضروات",
+  "kcal_100g": 21.0,
+  "protein_100g": 2.7,
+  "default_g": 16,
+  "serving_label": "حبة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, zucchini, baby, raw",
+   "كوسا صغيرة بيبي",
+   "كوسه صغيره بيبي"
+  ]
+ },
+ {
+  "name_ar": "كوسة صفراء مجمدة مسلوقة",
+  "category": "خضروات",
+  "kcal_100g": 25.0,
+  "protein_100g": 1.3,
+  "default_g": 192,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, summer, crookneck and straightneck, frozen, cooked, boiled, drained, without salt",
+   "كوسة صفراء",
+   "كوسا صفراء مجمدة مسلوقة",
+   "كوسه صفراء مجمده مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "كوسة صفراء مجمدة نية",
+  "category": "خضروات",
+  "kcal_100g": 20.0,
+  "protein_100g": 0.8,
+  "default_g": 130,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, summer, crookneck and straightneck, frozen, unprepared",
+   "كوسة صفراء",
+   "كوسا صفراء مجمدة نية",
+   "كوسه صفراء مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "كوسة صفراء معلبة مصفاة",
+  "category": "خضروات",
+  "kcal_100g": 13.0,
+  "protein_100g": 0.6,
+  "default_g": 210,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, summer, crookneck and straightneck, canned, drained, solid, without salt",
+   "كوسة صفراء",
+   "كوسا صفراء معلبة مصفاة",
+   "كوسه صفراء معلبه مصفاه"
+  ]
+ },
+ {
+  "name_ar": "كوسة صيفية",
+  "category": "خضروات",
+  "kcal_100g": 16.0,
+  "protein_100g": 1.2,
+  "default_g": 113,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, summer, all varieties, raw",
+   "كوسا صيفية",
+   "كوسه صيفيه"
+  ]
+ },
+ {
+  "name_ar": "كوسة صيفية مسلوقة",
+  "category": "خضروات",
+  "kcal_100g": 20.0,
+  "protein_100g": 0.9,
+  "default_g": 180,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, summer, all varieties, cooked, boiled, drained, with salt",
+   "كوسة صيفية",
+   "كوسا صيفية مسلوقة",
+   "كوسه صيفيه مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "كوسة على الطريقة الإيطالية معلبة",
+  "category": "خضروات",
+  "kcal_100g": 29.0,
+  "protein_100g": 1.0,
+  "default_g": 227,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, summer, zucchini, italian style, canned",
+   "كوسة على الطريقة الإيطالية",
+   "كوسا على الطريقة الإيطالية معلبة",
+   "كوسه على الطريقه الايطاليه معلبه"
+  ]
+ },
+ {
+  "name_ar": "كوسة قرصية",
+  "category": "خضروات",
+  "kcal_100g": 18.0,
+  "protein_100g": 1.2,
+  "default_g": 130,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, summer, scallop, raw",
+   "كوسا قرصية",
+   "كوسه قرصيه"
+  ]
+ },
+ {
+  "name_ar": "كوسة قرصية مسلوقة",
+  "category": "خضروات",
+  "kcal_100g": 16.0,
+  "protein_100g": 1.0,
+  "default_g": 240,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, summer, scallop, cooked, boiled, drained, without salt",
+   "كوسة قرصية",
+   "كوسا قرصية مسلوقة",
+   "كوسه قرصيه مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "كوسة مجمدة مسلوقة",
+  "category": "خضروات",
+  "kcal_100g": 17.0,
+  "protein_100g": 1.1,
+  "default_g": 223,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, summer, zucchini, includes skin, frozen, cooked, boiled, drained, without salt",
+   "كوسة",
+   "كوسا مجمدة مسلوقة",
+   "كوسه مجمده مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "كوسة مجمدة نية",
+  "category": "خضروات",
+  "kcal_100g": 17.0,
+  "protein_100g": 1.2,
+  "default_g": 95,
+  "serving_label": "عبوة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Squash, summer, zucchini, includes skin, frozen, unprepared",
+   "كوسة",
+   "كوسا مجمدة نية",
+   "كوسه مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "كيل كرنب مجعد",
+  "category": "خضروات",
+  "kcal_100g": 35.0,
+  "protein_100g": 2.9,
+  "default_g": 21,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Kale, raw",
+   "كيل ملفوف مجعد",
+   "كيل كرنب مجعد بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كيل كرنب مجعد مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 36.0,
+  "protein_100g": 2.9,
+  "default_g": 118,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Kale, frozen, cooked, boiled, drained, without salt",
+   "كيل كرنب مجعد",
+   "كيل ملفوف مجعد مجمد مسلوق",
+   "كيل كرنب مجعد مجمد مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كيل كرنب مجعد مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 28.0,
+  "protein_100g": 2.7,
+  "default_g": 94,
+  "serving_label": "عبوة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Kale, frozen, unprepared",
+   "كيل كرنب مجعد",
+   "كيل ملفوف مجعد مجمد ني",
+   "كيل كرنب مجعد مجمد ني بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كيل كرنب مجعد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 36.0,
+  "protein_100g": 2.9,
+  "default_g": 118,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Kale, cooked, boiled, drained, without salt",
+   "كيل كرنب مجعد",
+   "كيل ملفوف مجعد مسلوق",
+   "كيل كرنب مجعد مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كيمتشي كوري",
+  "category": "خضروات",
+  "kcal_100g": 15.0,
+  "protein_100g": 1.1,
+  "default_g": 150,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cabbage, kimchi",
+   "كيمتشي كوري بالجرام",
+   "كيمتشي كوري خضار"
+  ]
+ },
+ {
+  "name_ar": "لسان الثور",
+  "category": "خضروات",
+  "kcal_100g": 21.0,
+  "protein_100g": 1.8,
+  "default_g": 89,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Borage, raw",
+   "لسان الثور بالجرام",
+   "لسان الثور خضار"
+  ]
+ },
+ {
+  "name_ar": "لسان الثور مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 25.0,
+  "protein_100g": 2.1,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Borage, cooked, boiled, drained, with salt",
+   "لسان الثور",
+   "لسان الثور مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "لفت سويدي روتاباجا",
+  "category": "خضروات",
+  "kcal_100g": 37.0,
+  "protein_100g": 1.1,
+  "default_g": 140,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Rutabagas, raw",
+   "لفت بلدي سويدي روتاباجا",
+   "لفت سويدي روتاباجا بالجرام"
+  ]
+ },
+ {
+  "name_ar": "لفت سويدي روتاباجا مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 30.0,
+  "protein_100g": 0.9,
+  "default_g": 170,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Rutabagas, cooked, boiled, drained, without salt",
+   "لفت سويدي روتاباجا",
+   "لفت بلدي سويدي روتاباجا مسلوق",
+   "لفت سويدي روتاباجا مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "لفت مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 23.0,
+  "protein_100g": 1.5,
+  "default_g": 156,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Turnips, frozen, cooked, boiled, drained, without salt",
+   "لفت",
+   "لفت بلدي مجمد مسلوق",
+   "لفت مجمد مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "لفت مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 16.0,
+  "protein_100g": 1.0,
+  "default_g": 94,
+  "serving_label": "عبوة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Turnips, frozen, unprepared",
+   "لفت",
+   "لفت بلدي مجمد ني",
+   "لفت مجمد ني بالجرام"
+  ]
+ },
+ {
+  "name_ar": "لوبيا طويلة",
+  "category": "خضروات",
+  "kcal_100g": 47.0,
+  "protein_100g": 2.8,
+  "default_g": 91,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Yardlong bean, raw",
+   "لوبيا بلدي طويلة",
+   "لوبيا طويله"
+  ]
+ },
+ {
+  "name_ar": "لوبيا طويلة مسلوقة",
+  "category": "خضروات",
+  "kcal_100g": 47.0,
+  "protein_100g": 2.5,
+  "default_g": 104,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Yardlong bean, cooked, boiled, drained, without salt",
+   "لوبيا طويلة",
+   "لوبيا بلدي طويلة مسلوقة",
+   "لوبيا طويله مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "مشروم أبيض بالميكروويف",
+  "category": "خضروات",
+  "kcal_100g": 35.0,
+  "protein_100g": 3.9,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mushrooms, white, microwaved",
+   "مشروم أبيض",
+   "عيش الغراب أبيض بالميكروويف",
+   "مشروم ابيض بالميكروويف"
+  ]
+ },
+ {
+  "name_ar": "مشروم أبيض سوتيه",
+  "category": "خضروات",
+  "kcal_100g": 26.0,
+  "protein_100g": 3.6,
+  "default_g": 108,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mushrooms, white, stir-fried",
+   "مشروم أبيض",
+   "عيش الغراب أبيض سوتيه",
+   "مشروم ابيض سوتيه"
+  ]
+ },
+ {
+  "name_ar": "مشروم إينوكي",
+  "category": "خضروات",
+  "kcal_100g": 37.0,
+  "protein_100g": 2.7,
+  "default_g": 30,
+  "serving_label": null,
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mushrooms, enoki, raw",
+   "عيش الغراب إينوكي",
+   "مشروم اينوكي"
+  ]
+ },
+ {
+  "name_ar": "مشروم بني كريميني",
+  "category": "خضروات",
+  "kcal_100g": 22.0,
+  "protein_100g": 2.5,
+  "default_g": 87,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mushrooms, brown, italian, or crimini, raw",
+   "عيش الغراب بني كريميني",
+   "مشروم بني كريميني بالجرام"
+  ]
+ },
+ {
+  "name_ar": "مشروم بورتوبيلو مشوي",
+  "category": "خضروات",
+  "kcal_100g": 29.0,
+  "protein_100g": 3.3,
+  "default_g": 121,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mushrooms, portabella, grilled",
+   "مشروم بورتوبيلو",
+   "عيش الغراب بورتوبيلو مشوي",
+   "مشروم بورتوبيلو مشوي بالجرام"
+  ]
+ },
+ {
+  "name_ar": "مشروم شانتيريل",
+  "category": "خضروات",
+  "kcal_100g": 32.0,
+  "protein_100g": 1.5,
+  "default_g": 54,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mushrooms, Chanterelle, raw",
+   "عيش الغراب شانتيريل",
+   "مشروم شانتيريل بالجرام"
+  ]
+ },
+ {
+  "name_ar": "مشروم شيتاكي",
+  "category": "خضروات",
+  "kcal_100g": 34.0,
+  "protein_100g": 2.2,
+  "default_g": 19,
+  "serving_label": "قطعة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mushrooms, shiitake, raw",
+   "عيش الغراب شيتاكي",
+   "مشروم شيتاكي بالجرام"
+  ]
+ },
+ {
+  "name_ar": "مشروم شيتاكي سوتيه",
+  "category": "خضروات",
+  "kcal_100g": 39.0,
+  "protein_100g": 3.5,
+  "default_g": 89,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mushrooms, shiitake, stir-fried",
+   "مشروم شيتاكي",
+   "عيش الغراب شيتاكي سوتيه",
+   "مشروم شيتاكي سوتيه بالجرام"
+  ]
+ },
+ {
+  "name_ar": "مشروم شيتاكي مجفف",
+  "category": "خضروات",
+  "kcal_100g": 296.0,
+  "protein_100g": 9.6,
+  "default_g": 5,
+  "serving_label": "حبة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mushrooms, shiitake, dried",
+   "عيش الغراب شيتاكي مجفف",
+   "مشروم شيتاكي مجفف بالجرام"
+  ]
+ },
+ {
+  "name_ar": "مشروم شيتاكي مطبوخ",
+  "category": "خضروات",
+  "kcal_100g": 56.0,
+  "protein_100g": 1.6,
+  "default_g": 145,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mushrooms, shiitake, cooked, without salt",
+   "مشروم شيتاكي",
+   "عيش الغراب شيتاكي مطبوخ",
+   "مشروم شيتاكي مطبوخ بالجرام"
+  ]
+ },
+ {
+  "name_ar": "مشروم قشي معلب مصفى",
+  "category": "خضروات",
+  "kcal_100g": 32.0,
+  "protein_100g": 3.8,
+  "default_g": 182,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mushrooms, straw, canned, drained solids",
+   "مشروم قشي",
+   "عيش الغراب قشي معلب مصفى",
+   "مشروم قشي معلب مصفى بالجرام"
+  ]
+ },
+ {
+  "name_ar": "مشروم مايتاكي",
+  "category": "خضروات",
+  "kcal_100g": 31.0,
+  "protein_100g": 1.9,
+  "default_g": 70,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mushrooms, maitake, raw",
+   "عيش الغراب مايتاكي",
+   "مشروم مايتاكي بالجرام"
+  ]
+ },
+ {
+  "name_ar": "مشروم محاري",
+  "category": "خضروات",
+  "kcal_100g": 33.0,
+  "protein_100g": 3.3,
+  "default_g": 148,
+  "serving_label": "حبة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mushrooms, oyster, raw",
+   "عيش الغراب محاري",
+   "مشروم محاري بالجرام"
+  ]
+ },
+ {
+  "name_ar": "مشروم معلب مصفى",
+  "category": "خضروات",
+  "kcal_100g": 25.0,
+  "protein_100g": 1.9,
+  "default_g": 156,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mushrooms, canned, drained solids",
+   "مشروم",
+   "عيش الغراب معلب مصفى",
+   "مشروم معلب مصفى بالجرام"
+  ]
+ },
+ {
+  "name_ar": "مشروم موريل",
+  "category": "خضروات",
+  "kcal_100g": 31.0,
+  "protein_100g": 3.1,
+  "default_g": 66,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mushrooms, morel, raw",
+   "عيش الغراب موريل",
+   "مشروم موريل بالجرام"
+  ]
+ },
+ {
+  "name_ar": "هليون مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 18.0,
+  "protein_100g": 3.0,
+  "default_g": 180,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Asparagus, frozen, cooked, boiled, drained, with salt",
+   "هليون",
+   "أسبراجوس مجمد مسلوق",
+   "هليون مجمد مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "هليون مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 24.0,
+  "protein_100g": 3.2,
+  "default_g": 58,
+  "serving_label": "حبة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Asparagus, frozen, unprepared",
+   "هليون",
+   "أسبراجوس مجمد ني",
+   "هليون مجمد ني بالجرام"
+  ]
+ },
+ {
+  "name_ar": "هليون معلب بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 15.0,
+  "protein_100g": 1.8,
+  "default_g": 122,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Asparagus, canned, regular pack, solids and liquids",
+   "هليون",
+   "أسبراجوس معلب بالسائل",
+   "هليون معلب بالسائل بالجرام"
+  ]
+ },
+ {
+  "name_ar": "هليون معلب مصفى",
+  "category": "خضروات",
+  "kcal_100g": 19.0,
+  "protein_100g": 2.1,
+  "default_g": 242,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Asparagus, canned, drained solids",
+   "هليون",
+   "أسبراجوس معلب مصفى",
+   "هليون معلب مصفى بالجرام"
+  ]
+ },
+ {
+  "name_ar": "هندباء إسكارول مسلوقة",
+  "category": "خضروات",
+  "kcal_100g": 15.0,
+  "protein_100g": 1.1,
+  "default_g": 150,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Escarole, cooked, boiled, drained, no salt added",
+   "هندباء إسكارول",
+   "هندباء اسكارول مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "هندباء إنديف",
+  "category": "خضروات",
+  "kcal_100g": 17.0,
+  "protein_100g": 1.2,
+  "default_g": 25,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Endive, raw",
+   "هندباء انديف",
+   "هندباء إنديف خضار"
+  ]
+ },
+ {
+  "name_ar": "هندباء بيضاء ويتلوف",
+  "category": "خضروات",
+  "kcal_100g": 17.0,
+  "protein_100g": 0.9,
+  "default_g": 53,
+  "serving_label": "حبة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Chicory, witloof, raw",
+   "هندباء بيضاء ويتلوف بالجرام",
+   "هندباء بيضاء ويتلوف خضار"
+  ]
+ },
+ {
+  "name_ar": "هيكاما",
+  "category": "خضروات",
+  "kcal_100g": 38.0,
+  "protein_100g": 0.7,
+  "default_g": 120,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Yambean (jicama), raw",
+   "هيكاما بالجرام",
+   "هيكاما خضار"
+  ]
+ },
+ {
+  "name_ar": "هيكاما مسلوقة",
+  "category": "خضروات",
+  "kcal_100g": 36.0,
+  "protein_100g": 0.7,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Yambean (jicama), cooked, boiled, drained, with salt",
+   "هيكاما",
+   "هيكاما مسلوقه"
+  ]
+ },
+ {
+  "name_ar": "ورق بروكلي",
+  "category": "خضروات",
+  "kcal_100g": 28.0,
+  "protein_100g": 3.0,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Broccoli, leaves, raw",
+   "ورق بروكلي بالجرام",
+   "ورق بروكلي خضار"
+  ]
+ },
+ {
+  "name_ar": "ورق بصل أخضر",
+  "category": "خضروات",
+  "kcal_100g": 27.0,
+  "protein_100g": 1.0,
+  "default_g": 30,
+  "serving_label": null,
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Onions, young green, tops only",
+   "ورق بصل أخضر بلدي",
+   "ورق بصل اخضر"
+  ]
+ },
+ {
+  "name_ar": "ورق بطاطا حلوة",
+  "category": "خضروات",
+  "kcal_100g": 42.0,
+  "protein_100g": 2.5,
+  "default_g": 35,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Sweet potato leaves, raw",
+   "ورق بطاطا حلوه",
+   "ورق بطاطا حلوة خضار"
+  ]
+ },
+ {
+  "name_ar": "ورق بطاطا حلوة على البخار",
+  "category": "خضروات",
+  "kcal_100g": 35.0,
+  "protein_100g": 2.2,
+  "default_g": 64,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Sweet potato leaves, cooked, steamed, without salt",
+   "ورق بطاطا حلوة",
+   "ورق بطاطا حلوه على البخار"
+  ]
+ },
+ {
+  "name_ar": "ورق بنجر",
+  "category": "خضروات",
+  "kcal_100g": 22.0,
+  "protein_100g": 2.2,
+  "default_g": 38,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beet greens, raw",
+   "ورق بنجر أحمر",
+   "ورق بنجر بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ورق بنجر مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 27.0,
+  "protein_100g": 2.6,
+  "default_g": 144,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Beet greens, cooked, boiled, drained, with salt",
+   "ورق بنجر",
+   "ورق بنجر أحمر مسلوق",
+   "ورق بنجر مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ورق خردل",
+  "category": "خضروات",
+  "kcal_100g": 27.0,
+  "protein_100g": 2.9,
+  "default_g": 56,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mustard greens, raw",
+   "ورق خردل بالجرام",
+   "ورق خردل خضار"
+  ]
+ },
+ {
+  "name_ar": "ورق خردل مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 19.0,
+  "protein_100g": 2.3,
+  "default_g": 150,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mustard greens, frozen, cooked, boiled, drained, without salt",
+   "ورق خردل",
+   "ورق خردل مجمد مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ورق خردل مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 20.0,
+  "protein_100g": 2.5,
+  "default_g": 146,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mustard greens, frozen, unprepared",
+   "ورق خردل",
+   "ورق خردل مجمد ني بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ورق خردل مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 26.0,
+  "protein_100g": 2.6,
+  "default_g": 140,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Mustard greens, cooked, boiled, drained, without salt",
+   "ورق خردل",
+   "ورق خردل مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ورق عنب معلب",
+  "category": "خضروات",
+  "kcal_100g": 69.0,
+  "protein_100g": 4.3,
+  "default_g": 30,
+  "serving_label": null,
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Grape leaves, canned",
+   "ورق عنب",
+   "ورق عنب معلب بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ورق قرع عسلي",
+  "category": "خضروات",
+  "kcal_100g": 19.0,
+  "protein_100g": 3.1,
+  "default_g": 39,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Pumpkin leaves, raw",
+   "ورق قرع",
+   "ورق قرع عسلي بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ورق قرع عسلي مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 21.0,
+  "protein_100g": 2.7,
+  "default_g": 71,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Pumpkin leaves, cooked, boiled, drained, without salt",
+   "ورق قرع عسلي",
+   "ورق قرع مسلوق",
+   "ورق قرع عسلي مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ورق قطيفة أمارانث",
+  "category": "خضروات",
+  "kcal_100g": 23.0,
+  "protein_100g": 2.5,
+  "default_g": 28,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Amaranth leaves, raw",
+   "ورق قطيفه امارانث",
+   "ورق قطيفة أمارانث خضار"
+  ]
+ },
+ {
+  "name_ar": "ورق قطيفة أمارانث مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 21.0,
+  "protein_100g": 2.1,
+  "default_g": 132,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Amaranth leaves, cooked, boiled, drained, with salt",
+   "ورق قطيفة أمارانث",
+   "ورق قطيفه امارانث مسلوق"
+  ]
+ },
+ {
+  "name_ar": "ورق قلقاس",
+  "category": "خضروات",
+  "kcal_100g": 42.0,
+  "protein_100g": 5.0,
+  "default_g": 28,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Taro leaves, raw",
+   "ورق قلقاس بلدي",
+   "ورق قلقاس بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ورق قلقاس على البخار",
+  "category": "خضروات",
+  "kcal_100g": 24.0,
+  "protein_100g": 2.7,
+  "default_g": 145,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Taro leaves, cooked, steamed, without salt",
+   "ورق قلقاس",
+   "ورق قلقاس بلدي على البخار",
+   "ورق قلقاس على البخار بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ورق لفت",
+  "category": "خضروات",
+  "kcal_100g": 32.0,
+  "protein_100g": 1.5,
+  "default_g": 55,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Turnip greens, raw",
+   "ورق لفت بلدي",
+   "ورق لفت بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ورق لفت مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 29.0,
+  "protein_100g": 3.4,
+  "default_g": 82,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Turnip greens, frozen, cooked, boiled, drained, with salt",
+   "ورق لفت",
+   "ورق لفت بلدي مجمد مسلوق",
+   "ورق لفت مجمد مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ورق لفت مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 22.0,
+  "protein_100g": 2.5,
+  "default_g": 82,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Turnip greens, frozen, unprepared",
+   "ورق لفت",
+   "ورق لفت بلدي مجمد ني",
+   "ورق لفت مجمد ني بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ورق لفت مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 20.0,
+  "protein_100g": 1.1,
+  "default_g": 144,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Turnip greens, cooked, boiled, drained, with salt",
+   "ورق لفت",
+   "ورق لفت بلدي مسلوق",
+   "ورق لفت مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ورق لفت معلب بالسائل",
+  "category": "خضروات",
+  "kcal_100g": 14.0,
+  "protein_100g": 1.4,
+  "default_g": 117,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Turnip greens, canned, solids and liquids",
+   "ورق لفت",
+   "ورق لفت بلدي معلب بالسائل",
+   "ورق لفت معلب بالسائل بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ورق لفت معلب قليل الملح",
+  "category": "خضروات",
+  "kcal_100g": 19.0,
+  "protein_100g": 1.4,
+  "default_g": 144,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Turnip greens, canned, no salt added",
+   "ورق لفت",
+   "ورق لفت بلدي معلب قليل الملح",
+   "ورق لفت معلب قليل الملح بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ورق لفت ولفت مجمد مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 35.0,
+  "protein_100g": 3.0,
+  "default_g": 163,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Turnip greens and turnips, frozen, cooked, boiled, drained, without salt",
+   "ورق لفت ولفت",
+   "ورق لفت بلدي ولفت بلدي مجمد مسلوق",
+   "ورق لفت ولفت مجمد مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ورق لفت ولفت مجمد ني",
+  "category": "خضروات",
+  "kcal_100g": 21.0,
+  "protein_100g": 2.5,
+  "default_g": 95,
+  "serving_label": "عبوة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Turnip greens and turnips, frozen, unprepared",
+   "ورق لفت ولفت",
+   "ورق لفت بلدي ولفت بلدي مجمد ني",
+   "ورق لفت ولفت مجمد ني بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ورق لوبيا",
+  "category": "خضروات",
+  "kcal_100g": 29.0,
+  "protein_100g": 4.1,
+  "default_g": 36,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cowpeas, leafy tips, raw",
+   "ورق لوبيا بلدي",
+   "ورق لوبيا بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ورق لوبيا مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 22.0,
+  "protein_100g": 4.7,
+  "default_g": 53,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Cowpeas, leafy tips, cooked, boiled, drained, without salt",
+   "ورق لوبيا",
+   "ورق لوبيا بلدي مسلوق",
+   "ورق لوبيا مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ورق مورينجا",
+  "category": "خضروات",
+  "kcal_100g": 64.0,
+  "protein_100g": 9.4,
+  "default_g": 21,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Drumstick leaves, raw",
+   "ورق مورينجا بالجرام",
+   "ورق مورينجا خضار"
+  ]
+ },
+ {
+  "name_ar": "ورق مورينجا مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 60.0,
+  "protein_100g": 5.3,
+  "default_g": 42,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Drumstick leaves, cooked, boiled, drained, without salt",
+   "ورق مورينجا",
+   "ورق مورينجا مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ورق هندباء",
+  "category": "خضروات",
+  "kcal_100g": 23.0,
+  "protein_100g": 1.7,
+  "default_g": 29,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Chicory greens, raw",
+   "ورق هندباء بالجرام",
+   "ورق هندباء خضار"
+  ]
+ },
+ {
+  "name_ar": "ورق هندباء برية",
+  "category": "خضروات",
+  "kcal_100g": 45.0,
+  "protein_100g": 2.7,
+  "default_g": 55,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Dandelion greens, raw",
+   "ورق هندباء بريه",
+   "ورق هندباء برية خضار"
+  ]
+ },
+ {
+  "name_ar": "ورق هندباء برية مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 33.0,
+  "protein_100g": 2.0,
+  "default_g": 105,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Dandelion greens, cooked, boiled, drained, without salt",
+   "ورق هندباء برية",
+   "ورق هندباء بريه مسلوق"
+  ]
+ },
+ {
+  "name_ar": "يام",
+  "category": "خضروات",
+  "kcal_100g": 118.0,
+  "protein_100g": 1.5,
+  "default_g": 150,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Yam, raw",
+   "يام بالجرام",
+   "يام خضار"
+  ]
+ },
+ {
+  "name_ar": "يام مسلوق",
+  "category": "خضروات",
+  "kcal_100g": 116.0,
+  "protein_100g": 1.5,
+  "default_g": 136,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Yam, cooked, boiled, drained, or baked, without salt",
+   "يام",
+   "يام مسلوق بالجرام"
+  ]
+ },
+ {
+  "name_ar": "ياوتيا",
+  "category": "خضروات",
+  "kcal_100g": 98.0,
+  "protein_100g": 1.5,
+  "default_g": 135,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Yautia (tannier), raw",
+   "ياوتيا بالجرام",
+   "ياوتيا خضار"
+  ]
+ },
+ {
+  "name_ar": "سلطة بطاطس بيتي بالمايونيز",
+  "category": "شوربة وسلطات وتسبيكات",
+  "kcal_100g": 143.0,
+  "protein_100g": 2.7,
+  "default_g": 250,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potato salad, home-prepared",
+   "سلطة بطاطس",
+   "سلطة بطاطا بيتي بالمايونيز",
+   "سلطه بطاطس بيتي بالمايونيز"
+  ]
+ },
+ {
+  "name_ar": "صوص مخلل خيار حلو",
+  "category": "شوربة وسلطات وتسبيكات",
+  "kcal_100g": 130.0,
+  "protein_100g": 0.4,
+  "default_g": 15,
+  "serving_label": "ملعقة كبيرة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Pickle relish, sweet",
+   "صوص مخلل خيار بلدي حلو",
+   "صوص مخلل خيار حلو بالجرام"
+  ]
+ },
+ {
+  "name_ar": "صوص مخلل خيار للبرجر",
+  "category": "شوربة وسلطات وتسبيكات",
+  "kcal_100g": 129.0,
+  "protein_100g": 0.6,
+  "default_g": 15,
+  "serving_label": "ملعقة كبيرة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Pickle relish, hamburger",
+   "صوص مخلل خيار بلدي للبرجر",
+   "صوص مخلل خيار للبرجر بالجرام"
+  ]
+ },
+ {
+  "name_ar": "صوص مخلل خيار للهوت دوج",
+  "category": "شوربة وسلطات وتسبيكات",
+  "kcal_100g": 91.0,
+  "protein_100g": 1.5,
+  "default_g": 15,
+  "serving_label": "ملعقة كبيرة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Pickle relish, hot dog",
+   "صوص مخلل خيار بلدي للهوت دوج",
+   "صوص مخلل خيار للهوت دوج بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كاتشب قليل الصوديوم",
+  "category": "شوربة وسلطات وتسبيكات",
+  "kcal_100g": 101.0,
+  "protein_100g": 1.0,
+  "default_g": 17,
+  "serving_label": "ملعقة كبيرة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Catsup, low sodium",
+   "كاتشب قليل الصوديوم بالجرام",
+   "كاتشب قليل الصوديوم خضار"
+  ]
+ },
+ {
+  "name_ar": "عصير جزر معلب",
+  "category": "مشروبات",
+  "kcal_100g": 40.0,
+  "protein_100g": 0.9,
+  "default_g": 236,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Carrot juice, canned",
+   "عصير جزر",
+   "عصير جزر بلدي معلب",
+   "عصير جزر معلب بالجرام"
+  ]
+ },
+ {
+  "name_ar": "عصير خضروات خضراء بولتهاوس فارمز",
+  "category": "مشروبات",
+  "kcal_100g": 31.0,
+  "protein_100g": 0.5,
+  "default_g": 269,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": "Bolthouse Farms",
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Vegetable juice, BOLTHOUSE FARMS, DAILY GREENS",
+   "عصير خضروات خضراء بولتهاوس فارمز بالجرام",
+   "عصير خضروات خضراء بولتهاوس فارمز خضار"
+  ]
+ },
+ {
+  "name_ar": "عصير طماطم معلب",
+  "category": "مشروبات",
+  "kcal_100g": 17.0,
+  "protein_100g": 0.8,
+  "default_g": 243,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Tomato juice, canned, with salt added",
+   "عصير طماطم",
+   "عصير أوطة معلب",
+   "عصير طماطم معلب بالجرام"
+  ]
+ },
+ {
+  "name_ar": "عصير طماطم وخضروات قليل الصوديوم",
+  "category": "مشروبات",
+  "kcal_100g": 22.0,
+  "protein_100g": 0.6,
+  "default_g": 242,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Tomato and vegetable juice, low sodium",
+   "عصير أوطة وخضروات قليل الصوديوم",
+   "عصير طماطم وخضروات قليل الصوديوم بالجرام"
+  ]
+ },
+ {
+  "name_ar": "كوكتيل عصير خضروات قليل الصوديوم",
+  "category": "مشروبات",
+  "kcal_100g": 19.0,
+  "protein_100g": 0.9,
+  "default_g": 254,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Vegetable juice cocktail, low sodium, canned",
+   "كوكتيل عصير خضروات قليل الصوديوم بالجرام",
+   "كوكتيل عصير خضروات قليل الصوديوم خضار"
+  ]
+ },
+ {
+  "name_ar": "كوكتيل عصير خضروات معلب",
+  "category": "مشروبات",
+  "kcal_100g": 22.0,
+  "protein_100g": 0.9,
+  "default_g": 253,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Vegetable juice cocktail, canned",
+   "كوكتيل عصير خضروات",
+   "كوكتيل عصير خضروات معلب بالجرام"
+  ]
+ },
+ {
+  "name_ar": "سبيرولينا طازجة",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 26.0,
+  "protein_100g": 5.9,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Seaweed, spirulina, raw",
+   "سبيرولينا طازجه",
+   "سبيرولينا طازجة خضار"
+  ]
+ },
+ {
+  "name_ar": "سبيرولينا مجففة",
+  "category": "مكملات ورياضة",
+  "kcal_100g": 290.0,
+  "protein_100g": 57.5,
+  "default_g": 20,
+  "serving_label": "ملعقة كبيرة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Seaweed, spirulina, dried",
+   "سبيرولينا مجففه",
+   "سبيرولينا مجففة خضار"
+  ]
+ },
+ {
+  "name_ar": "بطاطا حلوة مقلية كروس كت مجمدة نية",
+  "category": "منتجات معبأة",
+  "kcal_100g": 209.0,
+  "protein_100g": 1.7,
+  "default_g": 85,
+  "serving_label": "طبق صغير",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Sweet Potatoes, french fried, crosscut, frozen, unprepared",
+   "بطاطا حلوة",
+   "بطاطا حلوه مقليه كروس كت مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "بطاطا حلوة مقلية مجمدة نية",
+  "category": "منتجات معبأة",
+  "kcal_100g": 182.0,
+  "protein_100g": 2.2,
+  "default_g": 51,
+  "serving_label": "طبق صغير",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Sweet Potatoes, french fried, frozen as packaged, salt added in processing",
+   "بطاطا حلوة",
+   "بطاطا حلوه مقليه مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس أوبراين بالفلفل والبصل مجمدة نية",
+  "category": "منتجات معبأة",
+  "kcal_100g": 76.0,
+  "protein_100g": 1.8,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, o'brien, frozen, unprepared",
+   "بطاطس أوبراين بالفلفل والبصل",
+   "بطاطا أوبراين بالفلفل والبصل مجمدة نية",
+   "بطاطس اوبراين بالفلفل والبصل مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس صفراء مشوية مجمدة نية",
+  "category": "منتجات معبأة",
+  "kcal_100g": 119.0,
+  "protein_100g": 2.0,
+  "default_g": 85,
+  "serving_label": "طبق صغير",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, yellow fleshed, roasted, salt added in processing, frozen, unprepared",
+   "بطاطس صفراء",
+   "بطاطا صفراء مشوية مجمدة نية",
+   "بطاطس صفراء مشويه مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس صفراء مقلية مجمدة نية",
+  "category": "منتجات معبأة",
+  "kcal_100g": 162.0,
+  "protein_100g": 2.5,
+  "default_g": 85,
+  "serving_label": "طبق صغير",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, yellow fleshed, french fried, frozen, unprepared",
+   "بطاطس صفراء",
+   "بطاطا صفراء مقلية مجمدة نية",
+   "بطاطس صفراء مقليه مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس صفراء هاش براون مجمدة نية",
+  "category": "منتجات معبأة",
+  "kcal_100g": 81.0,
+  "protein_100g": 2.0,
+  "default_g": 85,
+  "serving_label": "طبق صغير",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, yellow fleshed, hash brown, shredded, salt added in processing, frozen, unprepared",
+   "بطاطس صفراء هاش براون",
+   "بطاطا صفراء هاش براون مجمدة نية",
+   "بطاطس صفراء هاش براون مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مشوية مجمدة نية",
+  "category": "منتجات معبأة",
+  "kcal_100g": 127.0,
+  "protein_100g": 2.2,
+  "default_g": 85,
+  "serving_label": "طبق صغير",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, roasted, salt added in processing, frozen, unprepared",
+   "بطاطس",
+   "بطاطا مشوية مجمدة نية",
+   "بطاطس مشويه مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مقلية رفيعة شوسرينج مجمدة نية",
+  "category": "منتجات معبأة",
+  "kcal_100g": 163.0,
+  "protein_100g": 2.2,
+  "default_g": 30,
+  "serving_label": "طبق صغير",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, french fried, shoestring, salt added in processing, frozen, as purchased",
+   "بطاطس",
+   "بطاطا مقلية رفيعة شوسرينج مجمدة نية",
+   "بطاطس مقليه رفيعه شوسرينج مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مقلية ستيك مجمدة نية",
+  "category": "منتجات معبأة",
+  "kcal_100g": 130.0,
+  "protein_100g": 2.2,
+  "default_g": 153,
+  "serving_label": "طبق صغير",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, french fried, steak fries, salt added in processing, frozen, as purchased",
+   "بطاطس",
+   "بطاطا مقلية ستيك مجمدة نية",
+   "بطاطس مقليه ستيك مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مقلية كروس كت مجمدة نية",
+  "category": "منتجات معبأة",
+  "kcal_100g": 187.0,
+  "protein_100g": 2.7,
+  "default_g": 85,
+  "serving_label": "طبق صغير",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, french fried, cross cut, frozen, unprepared",
+   "بطاطس",
+   "بطاطا مقلية كروس كت مجمدة نية",
+   "بطاطس مقليه كروس كت مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مقلية كرينكل مجمدة نية",
+  "category": "منتجات معبأة",
+  "kcal_100g": 146.0,
+  "protein_100g": 2.3,
+  "default_g": 82,
+  "serving_label": "طبق صغير",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, french fried, crinkle or regular cut, salt added in processing, frozen, as purchased",
+   "بطاطس",
+   "بطاطا مقلية كرينكل مجمدة نية",
+   "بطاطس مقليه كرينكل مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مقلية كوتاج مجمدة نية",
+  "category": "منتجات معبأة",
+  "kcal_100g": 153.0,
+  "protein_100g": 2.4,
+  "default_g": 65,
+  "serving_label": "طبق صغير",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, french fried, cottage-cut, salt not added in processing, frozen, as purchased",
+   "بطاطس",
+   "بطاطا مقلية كوتاج مجمدة نية",
+   "بطاطس مقليه كوتاج مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مقلية مجمدة نية",
+  "category": "منتجات معبأة",
+  "kcal_100g": 147.0,
+  "protein_100g": 2.2,
+  "default_g": 89,
+  "serving_label": "طبق صغير",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, french fried, all types, salt added in processing, frozen, unprepared",
+   "بطاطس",
+   "بطاطا مقلية مجمدة نية",
+   "بطاطس مقليه مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مهروسة جاهزة للأكل",
+  "category": "منتجات معبأة",
+  "kcal_100g": 106.0,
+  "protein_100g": 2.0,
+  "default_g": 229,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, mashed, ready-to-eat",
+   "بطاطس مهروسة",
+   "بطاطا مهروسة جاهزة للأكل",
+   "بطاطس مهروسه جاهزه للاكل"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مهروسة سريعة حبيبات جافة بالحليب",
+  "category": "منتجات معبأة",
+  "kcal_100g": 357.0,
+  "protein_100g": 10.9,
+  "default_g": 40,
+  "serving_label": "طبق صغير",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, mashed, dehydrated, granules with milk, dry form",
+   "بطاطا مهروسة سريعة حبيبات جافة بالحليب",
+   "بطاطس مهروسه سريعه حبيبات جافه بالحليب"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مهروسة سريعة حبيبات جافة بدون حليب",
+  "category": "منتجات معبأة",
+  "kcal_100g": 372.0,
+  "protein_100g": 8.2,
+  "default_g": 40,
+  "serving_label": "طبق صغير",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, mashed, dehydrated, granules without milk, dry form",
+   "بطاطا مهروسة سريعة حبيبات جافة بدون حليب",
+   "بطاطس مهروسه سريعه حبيبات جافه بدون حليب"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مهروسة سريعة رقائق جافة",
+  "category": "منتجات معبأة",
+  "kcal_100g": 354.0,
+  "protein_100g": 8.3,
+  "default_g": 40,
+  "serving_label": "طبق صغير",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, mashed, dehydrated, flakes without milk, dry form",
+   "بطاطا مهروسة سريعة رقائق جافة",
+   "بطاطس مهروسه سريعه رقائق جافه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس هاش براون بصوص الزبدة مجمدة نية",
+  "category": "منتجات معبأة",
+  "kcal_100g": 135.0,
+  "protein_100g": 1.9,
+  "default_g": 170,
+  "serving_label": "عبوة",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, hash brown, frozen, with butter sauce, unprepared",
+   "بطاطس هاش براون بصوص الزبدة",
+   "بطاطا هاش براون بصوص الزبدة مجمدة نية",
+   "بطاطس هاش براون بصوص الزبده مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس هاش براون مبردة نية",
+  "category": "منتجات معبأة",
+  "kcal_100g": 84.0,
+  "protein_100g": 1.8,
+  "default_g": 159,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, hash brown, refrigerated, unprepared",
+   "بطاطس هاش براون مبردة",
+   "بطاطا هاش براون مبردة نية",
+   "بطاطس هاش براون مبرده نيه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس هاش براون مجمدة نية",
+  "category": "منتجات معبأة",
+  "kcal_100g": 82.0,
+  "protein_100g": 2.1,
+  "default_g": 105,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, hash brown, frozen, plain, unprepared",
+   "بطاطس هاش براون",
+   "بطاطا هاش براون مجمدة نية",
+   "بطاطس هاش براون مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس ودجز مجمدة نية",
+  "category": "منتجات معبأة",
+  "kcal_100g": 129.0,
+  "protein_100g": 2.7,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potato wedges, frozen (Includes foods for USDA's Food Distribution Program)",
+   "بطاطس ودجز",
+   "بطاطا ودجز مجمدة نية",
+   "بطاطس ودجز مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "بودرة طماطم",
+  "category": "منتجات معبأة",
+  "kcal_100g": 302.0,
+  "protein_100g": 12.9,
+  "default_g": 20,
+  "serving_label": "ملعقة كبيرة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Tomato powder",
+   "بودرة أوطة",
+   "بودره طماطم"
+  ]
+ },
+ {
+  "name_ar": "بيوريه طماطم معلب",
+  "category": "منتجات معبأة",
+  "kcal_100g": 38.0,
+  "protein_100g": 1.6,
+  "default_g": 250,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Tomato products, canned, puree, without salt added",
+   "بيوريه طماطم",
+   "بيوريه أوطة معلب",
+   "بيوريه طماطم معلب بالجرام"
+  ]
+ },
+ {
+  "name_ar": "حلقات بصل مقرمشة مجمدة نية",
+  "category": "منتجات معبأة",
+  "kcal_100g": 258.0,
+  "protein_100g": 3.1,
+  "default_g": 85,
+  "serving_label": "طبق صغير",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Onion rings, breaded, par fried, frozen, unprepared",
+   "حلقات بصل مقرمشة",
+   "حلقات بصل مقرمشه مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "خلطة بطاطس جراتان جافة",
+  "category": "منتجات معبأة",
+  "kcal_100g": 314.0,
+  "protein_100g": 8.9,
+  "default_g": 26,
+  "serving_label": "عبوة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, au gratin, dry mix, unprepared",
+   "خلطة بطاطا جراتان جافة",
+   "خلطه بطاطس جراتان جافه"
+  ]
+ },
+ {
+  "name_ar": "خلطة بطاطس سكالوب جافة",
+  "category": "منتجات معبأة",
+  "kcal_100g": 358.0,
+  "protein_100g": 7.8,
+  "default_g": 26,
+  "serving_label": "عبوة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, scalloped, dry mix, unprepared",
+   "خلطة بطاطا سكالوب جافة",
+   "خلطه بطاطس سكالوب جافه"
+  ]
+ },
+ {
+  "name_ar": "خليط فطيرة قرع عسلي معلب",
+  "category": "منتجات معبأة",
+  "kcal_100g": 104.0,
+  "protein_100g": 1.1,
+  "default_g": 270,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Pumpkin pie mix, canned",
+   "خليط فطيرة قرع عسلي",
+   "خليط فطيرة قرع معلب",
+   "خليط فطيره قرع عسلي معلب"
+  ]
+ },
+ {
+  "name_ar": "صلصة طماطم معلبة",
+  "category": "منتجات معبأة",
+  "kcal_100g": 24.0,
+  "protein_100g": 1.2,
+  "default_g": 245,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Tomato sauce, canned, no salt added",
+   "صلصة طماطم",
+   "صلصة أوطة معلبة",
+   "صلصه طماطم معلبه"
+  ]
+ },
+ {
+  "name_ar": "صلصة طماطم معلبة بالأعشاب والجبنة",
+  "category": "منتجات معبأة",
+  "kcal_100g": 59.0,
+  "protein_100g": 2.1,
+  "default_g": 122,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Tomato products, canned, sauce, with herbs and cheese",
+   "صلصة طماطم",
+   "صلصة أوطة معلبة بالأعشاب والجبنة",
+   "صلصه طماطم معلبه بالاعشاب والجبنه"
+  ]
+ },
+ {
+  "name_ar": "صلصة طماطم معلبة بالبصل",
+  "category": "منتجات معبأة",
+  "kcal_100g": 42.0,
+  "protein_100g": 1.6,
+  "default_g": 245,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Tomato products, canned, sauce, with onions",
+   "صلصة طماطم",
+   "صلصة أوطة معلبة بالبصل",
+   "صلصه طماطم معلبه بالبصل"
+  ]
+ },
+ {
+  "name_ar": "صلصة طماطم معلبة بالبصل والفلفل والكرفس",
+  "category": "منتجات معبأة",
+  "kcal_100g": 41.0,
+  "protein_100g": 0.9,
+  "default_g": 250,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Tomato products, canned, sauce, with onions, green peppers, and celery",
+   "صلصة طماطم",
+   "صلصة أوطة معلبة بالبصل والفلفل والكرفس",
+   "صلصه طماطم معلبه بالبصل والفلفل والكرفس"
+  ]
+ },
+ {
+  "name_ar": "صلصة طماطم معلبة بالمشروم",
+  "category": "منتجات معبأة",
+  "kcal_100g": 35.0,
+  "protein_100g": 1.4,
+  "default_g": 245,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Tomato products, canned, sauce, with mushrooms",
+   "صلصة طماطم",
+   "صلصة أوطة معلبة بالمشروم",
+   "صلصه طماطم معلبه بالمشروم"
+  ]
+ },
+ {
+  "name_ar": "صلصة طماطم معلبة بقطع الطماطم",
+  "category": "منتجات معبأة",
+  "kcal_100g": 32.0,
+  "protein_100g": 1.3,
+  "default_g": 244,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Tomato products, canned, sauce, with tomato tidbits",
+   "صلصة طماطم",
+   "صلصة أوطة معلبة بقطع الأوطة",
+   "صلصه طماطم معلبه بقطع الطماطم"
+  ]
+ },
+ {
+  "name_ar": "صلصة طماطم معلبة على الطريقة الإسبانية",
+  "category": "منتجات معبأة",
+  "kcal_100g": 33.0,
+  "protein_100g": 1.4,
+  "default_g": 244,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Tomato products, canned, sauce, spanish style",
+   "صلصة طماطم",
+   "صلصة أوطة معلبة على الطريقة الإسبانية",
+   "صلصه طماطم معلبه على الطريقه الاسبانيه"
+  ]
+ },
+ {
+  "name_ar": "طماطم مهروسة معلبة",
+  "category": "منتجات معبأة",
+  "kcal_100g": 32.0,
+  "protein_100g": 1.6,
+  "default_g": 121,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Tomatoes, crushed, canned",
+   "طماطم مهروسة",
+   "أوطة مهروسة معلبة",
+   "طماطم مهروسه معلبه"
+  ]
+ },
+ {
+  "name_ar": "كرات بطاطا حلوة مجمدة نية",
+  "category": "منتجات معبأة",
+  "kcal_100g": 161.0,
+  "protein_100g": 1.4,
+  "default_g": 85,
+  "serving_label": "طبق صغير",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Sweet Potato puffs, frozen, unprepared",
+   "كرات بطاطا حلوة",
+   "كرات بطاطا حلوه مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "كرات بطاطس مجمدة نية",
+  "category": "منتجات معبأة",
+  "kcal_100g": 178.0,
+  "protein_100g": 1.9,
+  "default_g": 120,
+  "serving_label": "كوب",
+  "state": "raw",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potato puffs, frozen, unprepared",
+   "كرات بطاطس",
+   "كرات بطاطا مجمدة نية",
+   "كرات بطاطس مجمده نيه"
+  ]
+ },
+ {
+  "name_ar": "معجون طماطم مركز معلب",
+  "category": "منتجات معبأة",
+  "kcal_100g": 82.0,
+  "protein_100g": 4.3,
+  "default_g": 66,
+  "serving_label": "كوب",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)",
+   "معجون طماطم مركز",
+   "معجون أوطة مركز معلب",
+   "معجون طماطم مركز معلب بالجرام"
+  ]
+ },
+ {
+  "name_ar": "معجون مستخلص الخميرة",
+  "category": "منتجات معبأة",
+  "kcal_100g": 185.0,
+  "protein_100g": 23.9,
+  "default_g": 6,
+  "serving_label": "ملعقة صغيرة",
+  "state": "ready",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Yeast extract spread",
+   "معجون مستخلص الخميره",
+   "معجون مستخلص الخميرة خضار"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مقلية بالفرن",
+  "category": "وجبات سريعة وشارع",
+  "kcal_100g": 333.0,
+  "protein_100g": 3.5,
+  "default_g": 50,
+  "serving_label": "طبق صغير",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, frozen, french fried, par fried, extruded, prepared, heated in oven, without salt",
+   "بطاطس",
+   "بطاطا مقلية بالفرن",
+   "بطاطس مقليه بالفرن"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مقلية رفيعة شوسرينج بالفرن",
+  "category": "وجبات سريعة وشارع",
+  "kcal_100g": 194.0,
+  "protein_100g": 2.9,
+  "default_g": 21,
+  "serving_label": "طبق صغير",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, french fried, shoestring, salt added in processing, frozen, oven-heated",
+   "بطاطس",
+   "بطاطا مقلية رفيعة شوسرينج بالفرن",
+   "بطاطس مقليه رفيعه شوسرينج بالفرن"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مقلية ستيك بالفرن",
+  "category": "وجبات سريعة وشارع",
+  "kcal_100g": 148.0,
+  "protein_100g": 2.6,
+  "default_g": 133,
+  "serving_label": "طبق صغير",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, french fried, steak fries, salt added in processing, frozen, oven-heated",
+   "بطاطس",
+   "بطاطا مقلية ستيك بالفرن",
+   "بطاطس مقليه ستيك بالفرن"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مقلية كرينكل بالفرن",
+  "category": "وجبات سريعة وشارع",
+  "kcal_100g": 161.0,
+  "protein_100g": 2.5,
+  "default_g": 69,
+  "serving_label": "طبق صغير",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, french fried, crinkle or regular cut, salt added in processing, frozen, oven-heated",
+   "بطاطس",
+   "بطاطا مقلية كرينكل بالفرن",
+   "بطاطس مقليه كرينكل بالفرن"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مقلية كوتاج بالفرن",
+  "category": "وجبات سريعة وشارع",
+  "kcal_100g": 218.0,
+  "protein_100g": 3.4,
+  "default_g": 50,
+  "serving_label": "طبق صغير",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, french fried, cottage-cut, salt not added in processing, frozen, oven-heated",
+   "بطاطس",
+   "بطاطا مقلية كوتاج بالفرن",
+   "بطاطس مقليه كوتاج بالفرن"
+  ]
+ },
+ {
+  "name_ar": "بطاطس مقلية مجمدة بالفرن",
+  "category": "وجبات سريعة وشارع",
+  "kcal_100g": 158.0,
+  "protein_100g": 2.8,
+  "default_g": 76,
+  "serving_label": "طبق صغير",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, french fried, all types, salt added in processing, frozen, home-prepared, oven heated",
+   "بطاطس",
+   "بطاطا مقلية مجمدة بالفرن",
+   "بطاطس مقليه مجمده بالفرن"
+  ]
+ },
+ {
+  "name_ar": "بطاطس هاش براون بصوص الزبدة مطبوخة",
+  "category": "وجبات سريعة وشارع",
+  "kcal_100g": 178.0,
+  "protein_100g": 2.5,
+  "default_g": 100,
+  "serving_label": null,
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, hash brown, frozen, with butter sauce, prepared",
+   "بطاطس هاش براون بصوص الزبدة",
+   "بطاطا هاش براون بصوص الزبدة مطبوخة",
+   "بطاطس هاش براون بصوص الزبده مطبوخه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس هاش براون بيتي مقلية",
+  "category": "وجبات سريعة وشارع",
+  "kcal_100g": 265.0,
+  "protein_100g": 3.0,
+  "default_g": 156,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, hash brown, home-prepared",
+   "بطاطس هاش براون",
+   "بطاطا هاش براون بيتي مقلية",
+   "بطاطس هاش براون بيتي مقليه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس هاش براون مجمدة مقلية",
+  "category": "وجبات سريعة وشارع",
+  "kcal_100g": 219.0,
+  "protein_100g": 2.6,
+  "default_g": 150,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, hash brown, frozen, plain, prepared, pan fried in canola oil",
+   "بطاطس هاش براون",
+   "بطاطا هاش براون مجمدة مقلية",
+   "بطاطس هاش براون مجمده مقليه"
+  ]
+ },
+ {
+  "name_ar": "بطاطس هاش براون مقلية",
+  "category": "وجبات سريعة وشارع",
+  "kcal_100g": 242.0,
+  "protein_100g": 3.2,
+  "default_g": 130,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potatoes, hash brown, refrigerated, prepared, pan-fried in canola oil",
+   "بطاطس هاش براون",
+   "بطاطا هاش براون مقلية",
+   "بطاطس هاش براون مقليه"
+  ]
+ },
+ {
+  "name_ar": "حلقات بصل مقرمشة بالفرن",
+  "category": "وجبات سريعة وشارع",
+  "kcal_100g": 276.0,
+  "protein_100g": 4.1,
+  "default_g": 48,
+  "serving_label": "كوب",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Onion rings, breaded, par fried, frozen, prepared, heated in oven",
+   "حلقات بصل مقرمشة",
+   "حلقات بصل مقرمشه بالفرن"
+  ]
+ },
+ {
+  "name_ar": "فطائر بطاطس مقلية",
+  "category": "وجبات سريعة وشارع",
+  "kcal_100g": 268.0,
+  "protein_100g": 6.1,
+  "default_g": 22,
+  "serving_label": null,
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potato pancakes",
+   "فطائر بطاطس",
+   "فطائر بطاطا مقلية",
+   "فطائر بطاطس مقليه"
+  ]
+ },
+ {
+  "name_ar": "كرات بطاطس بالفرن",
+  "category": "وجبات سريعة وشارع",
+  "kcal_100g": 192.0,
+  "protein_100g": 2.1,
+  "default_g": 79,
+  "serving_label": "طبق صغير",
+  "state": "cooked",
+  "brand": null,
+  "source": "USDA",
+  "confidence": 3,
+  "aliases": [
+   "Potato puffs, frozen, oven-heated",
+   "كرات بطاطس",
+   "كرات بطاطا بالفرن",
+   "كرات بطاطس بالفرن بالجرام"
+  ]
+ }
+]

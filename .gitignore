@@ -1,0 +1,31 @@
+# Dependencies & build output
+node_modules/
+dist/
+app/android/app/build/
+app/android/build/
+app/android/.gradle/
+.gradle/
+.vite/
+
+# Local toolchain & sandbox workarounds (not needed on a normal machine)
+toolchain/
+.scratch/
+tools/loopback_shim.so
+__pycache__/
+
+# Release artefacts (APKs are distributed separately, not via git)
+deliverables/
+*.apk
+*.aab
+*.zip
+
+# Signing secrets — NEVER commit
+*.keystore
+*.jks
+keystore.properties
+keystore_BACKUP/
+
+# Personal / local files
+real_meals_input.txt
+.DS_Store
+*.log
