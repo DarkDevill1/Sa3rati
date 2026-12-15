@@ -31,7 +31,11 @@ android {
     }
     buildTypes {
         release {
-            signingConfig signingConfigs.release
+            // Only sign when keystore.properties is present, so a clean checkout
+            // can still build an unsigned release APK.
+            if (rootProject.file('keystore.properties').exists()) {
+                signingConfig signingConfigs.release
+            }
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }
